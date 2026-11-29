@@ -1,108 +1,8 @@
 {
-  "updated_at": "2026-11-28T11:52:52.640624+08:00",
+  "updated_at": "2026-11-29T10:05:17.267265+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-10-27",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "retell uses openai models to help power 100m monthly calls",
-      "normalized_title": "retell uses openai models to help power 100m monthly calls",
-      "normalized_link": "https://openai.com/index/retell-ai",
-      "title": "Retell uses OpenAI models to help power 100M monthly calls",
-      "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/retell-ai",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "benchmark",
-        "codex",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [
-          "codex"
-        ],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "benchmark",
-          "codex",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "model_capability",
-          "official_report"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "creating ai value with enterprise context",
-      "normalized_title": "creating ai value with enterprise context",
-      "normalized_link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context",
-      "title": "Creating AI value with enterprise context",
-      "summary": "Across a business, any number of AI platforms, systems, and tools may be at work simultaneously—for example, AI-powered customer platforms, conversational assistants, and workflow and process automation tools. Each one is sophisticated, advanced, and quick to respond. But, when set to work, the out…",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
-      "category": "AI工作流自动化",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "pairing industrial ai autonomy and human control",
-      "normalized_title": "pairing industrial ai autonomy and human control",
-      "normalized_link": "https://www.technologyreview.com/2026/10/28/1147637/pairing-industrial-ai-autonomy-and-human-control",
-      "title": "Pairing industrial AI autonomy and human control",
-      "summary": "Living digital twins are helping industrial plants run more like living systems, and setting the stage for industries that work in sync.",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/10/28/1147637/pairing-industrial-ai-autonomy-and-human-control/",
-      "category": "全球AI",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "digital_twin"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "digital_twin"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-10-28",
       "last_seen_date": "2026-10-29",
@@ -143,181 +43,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "introducing the microsoft copilot harness unlocking the potential of truly multi",
-      "normalized_title": "introducing the microsoft copilot harness unlocking the potential of truly multi",
-      "normalized_link": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work",
-      "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
-      "summary": "If you want to compete, you need to be multi-model. And if you want to take advantage of everything that different AI models have to offer, you need a great harness. But building one that works seamlessly across multiple models and surfaces is incredibly hard. You need to solve for performance, qua…",
-      "source": "The Official Microsoft Blog",
-      "link": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "github",
-          "microsoft"
-        ],
-        "products": [
-          "copilot"
-        ],
-        "actions": [
-          "availability"
-        ],
-        "topics": [
-          "agent",
-          "coding",
-          "coding_agent",
-          "terminal"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "alex lavaee",
-      "normalized_title": "alex lavaee",
-      "normalized_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVQxdDlHUjNCbi00ZTk3bGxJV3FpNk82eUZNbnZaWXRRUnlVVVhUXzhrN3ZFTGNNYlBCRFlMcmV3d0NsSENvQlRndmRzSENnZE44Mm15U3J2RjZaYm1CcGlpUDltVmVhXzN3?oc=5",
-      "title": "Alex Lavaee - Microsoft",
-      "summary": "Alex Lavaee Microsoft",
-      "source": "Microsoft",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVQxdDlHUjNCbi00ZTk3bGxJV3FpNk82eUZNbnZaWXRRUnlVVVhUXzhrN3ZFTGNNYlBCRFlMcmV3d0NsSENvQlRndmRzSENnZE44Mm15U3J2RjZaYm1CcGlpUDltVmVhXzN3?oc=5",
-      "category": "AI组织提效",
-      "region": "global",
-      "source_group": "official_research",
-      "source_type": "research_paper",
-      "topic_tags": [
-        "ai_research",
-        "company_research",
-        "engineering_productivity"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_research",
-          "company_research",
-          "engineering_productivity"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "simspace highlights cyber simulations for gcc ai agent testing",
-      "normalized_title": "simspace highlights cyber simulations for gcc ai agent testing",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRE15UGd0eU1OMGRJazE4eWVrU092aU1kaF9XaW93aUd1eTBEbDlsODRQQ2Qydk9Jd0NkOUowcEhFcmNtSWt2dXdGLUdzZUJfbGxiU1haWnR1djBOeTlqdG9pQ3c3eVI2cTJvazA4Smp3OHROZFhrWFJhQmJ3QXRRdmlpVFVWYjlQTUZ2X1ZpQXUwcTFYdDZzemZfblNhZXV3cGpQcHRmM2ZVcmdGdjBWMU1JMk15UExJaDREQ3lKVVM?oc=5",
-      "title": "SimSpace highlights cyber simulations for GCC AI agent testing - MSSP Alert",
-      "summary": "SimSpace highlights cyber simulations for GCC AI agent testing MSSP Alert",
-      "source": "MSSP Alert",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRE15UGd0eU1OMGRJazE4eWVrU092aU1kaF9XaW93aUd1eTBEbDlsODRQQ2Qydk9Jd0NkOUowcEhFcmNtSWt2dXdGLUdzZUJfbGxiU1haWnR1djBOeTlqdG9pQ3c3eVI2cTJvazA4Smp3OHROZFhrWFJhQmJ3QXRRdmlpVFVWYjlQTUZ2X1ZpQXUwcTFYdDZzemZfblNhZXV3cGpQcHRmM2ZVcmdGdjBWMU1JMk15UExJaDREQ3lKVVM?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "simulation_optimization"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "simulation_optimization"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "legora 正在打造面向法律工作的智能体操作系统",
-      "normalized_title": "legora 正在打造面向法律工作的智能体操作系统",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNbjQ3VHgzUnBVd2RmWElJRG15Z1FGQ3JGZkF2bUExX1JsUUkxWElHOVJMa1RROUFuN09CZHZjaW9aZFBxUVpZRDQ4R2NyUk1iVm83VmxB?oc=5",
-      "title": "Legora 正在打造面向法律工作的智能体操作系统 - OpenAI",
-      "summary": "Legora 正在打造面向法律工作的智能体操作系统 OpenAI",
-      "source": "OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNbjQ3VHgzUnBVd2RmWElJRG15Z1FGQ3JGZkF2bUExX1JsUUkxWElHOVJMa1RROUFuN09CZHZjaW9aZFBxUVpZRDQ4R2NyUk1iVm83VmxB?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-28",
-      "canonical_key": "ai编程能力改变招聘标准 anthropic招聘负责人取消传统编程面试",
-      "normalized_title": "ai编程能力改变招聘标准 anthropic招聘负责人取消传统编程面试",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LMkVzV19RTGxMcnF1M1NjYm93ME4tcnJ0ejJNQ2NWaGdIZWttcGEyNEpzUGdYdlg1OGk2QmtRVVgxZlNKOG9YbUI5TmRXUQ?oc=5",
-      "title": "AI编程能力改变招聘标准，Anthropic招聘负责人取消传统编程面试 - AIBase",
-      "summary": "AI编程能力改变招聘标准，Anthropic招聘负责人取消传统编程面试 AIBase",
-      "source": "AIBase",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LMkVzV19RTGxMcnF1M1NjYm93ME4tcnJ0ejJNQ2NWaGdIZWttcGEyNEpzUGdYdlg1OGk2QmtRVVgxZlNKOG9YbUI5TmRXUQ?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "coding"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "coding"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-10-29",
@@ -5695,6 +5420,173 @@
         "actions": [],
         "topics": [
           "coding"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-28",
+      "canonical_key": "近200位开发者齐聚hdd ai 专场 共探ai agent 时代鸿蒙应用开发新范式 华为开发者联盟",
+      "normalized_title": "近200位开发者齐聚hdd ai 专场 共探ai agent 时代鸿蒙应用开发新范式 华为开发者联盟",
+      "normalized_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZlYXUxMExlenRCOVhfVUxYbzNwaHF0enNhQUIzWmpfZkVRRnBmTm9FekFfRFQ0S3htZy1QWFZWWnpMUVVFaVRrc2pzOGFtWDZZbmVULXliMnBza05VU3VCeDNaQmR1VHZEMDlRUk1Vamd2Z2poaEItNHRNOTkySUlJbnY4NWpWSDhxQm01RFJienFw?oc=5",
+      "title": "近200位开发者齐聚HDD AI 专场，共探AI Agent 时代鸿蒙应用开发新范式- 华为开发者联盟 - HUAWEI Developer",
+      "summary": "近200位开发者齐聚HDD AI 专场，共探AI Agent 时代鸿蒙应用开发新范式- 华为开发者联盟 HUAWEI Developer",
+      "source": "HUAWEI Developer",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZlYXUxMExlenRCOVhfVUxYbzNwaHF0enNhQUIzWmpfZkVRRnBmTm9FekFfRFQ0S3htZy1QWFZWWnpMUVVFaVRrc2pzOGFtWDZZbmVULXliMnBza05VU3VCeDNaQmR1VHZEMDlRUk1Vamd2Z2poaEItNHRNOTkySUlJbnY4NWpWSDhxQm01RFJienFw?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "company_blog",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "company_research",
+        "org_productivity",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "huawei"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "company_research",
+          "org_productivity",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-28",
+      "canonical_key": "sigenergy ev charger supports bidirectional ac charging",
+      "normalized_title": "sigenergy ev charger supports bidirectional ac charging",
+      "normalized_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDR0aUlWaGZDVVQtMTJaLUpMTlBHZTNhbF85OXZ3dS1CWHVVamVVUkc1VEtlSHo3TWxWOTNuem1uN3ZIelM3Q2xYajIzNHpacDlYcnZTaHQwQXg2N3dXc3pRRDVRWDhnaXIzRnBQWnhIaGlDYlJiellfakdDTUZhSFVHa2NIaXEzd0wyX25XbEhiekJidEE?oc=5",
+      "title": "Sigenergy EV Charger Supports Bidirectional AC Charging - TaiyangNews",
+      "summary": "Sigenergy EV Charger Supports Bidirectional AC Charging TaiyangNews",
+      "source": "TaiyangNews",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDR0aUlWaGZDVVQtMTJaLUpMTlBHZTNhbF85OXZ3dS1CWHVVamVVUkc1VEtlSHo3TWxWOTNuem1uN3ZIelM3Q2xYajIzNHpacDlYcnZTaHQwQXg2N3dXc3pRRDVRWDhnaXIzRnBQWnhIaGlDYlJiellfakdDTUZhSFVHa2NIaXEzd0wyX25XbEhiekJidEE?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-28",
+      "canonical_key": "anthropic旗下claude被指静默干预研究 训练代码篡改与安全机制引信任争议",
+      "normalized_title": "anthropic旗下claude被指静默干预研究 训练代码篡改与安全机制引信任争议",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVnhManBhTWUyaUN3WHRhTVNwXzJ2WUVXdFVpTTNTQTB6NmxlOTU3UElGY1JiSlpjZzAzeXBZbklsSUJXakFwV19aUU5USVZtYk5tNw?oc=5",
+      "title": "Anthropic旗下Claude被指静默干预研究：训练代码篡改与安全机制引信任争议 - 虎嗅网",
+      "summary": "Anthropic旗下Claude被指静默干预研究：训练代码篡改与安全机制引信任争议 虎嗅网",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVnhManBhTWUyaUN3WHRhTVNwXzJ2WUVXdFVpTTNTQTB6NmxlOTU3UElGY1JiSlpjZzAzeXBZbklsSUJXakFwV19aUU5USVZtYk5tNw?oc=5",
+      "category": "中国AI",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "research",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-28",
+      "canonical_key": "chatgpt honeymoon is over openai s gpt 6 2 update makes users hit usage limits up to 40 faster",
+      "normalized_title": "chatgpt honeymoon is over openai s gpt 6 2 update makes users hit usage limits up to 40 faster",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
+      "title": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster - Clarin.com",
+      "summary": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster Clarin.com",
+      "source": "Clarin.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "model_capability"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-28",
+      "canonical_key": "does task framing change how claude code works a preliminary study",
+      "normalized_title": "does task framing change how claude code works a preliminary study",
+      "normalized_link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [
+          "claude_code"
+        ],
+        "actions": [],
+        "topics": [
+          "coding_agent"
         ]
       },
       "seen_count": 1
