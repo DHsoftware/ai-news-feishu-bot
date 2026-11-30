@@ -1,254 +1,8 @@
 {
-  "updated_at": "2026-11-29T11:00:55.239932+08:00",
+  "updated_at": "2026-11-30T10:42:52.319084+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-10-28",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "thin light and built for everything nvidia rtx spark windows laptops gain new models agent tools and games",
-      "normalized_title": "thin light and built for everything nvidia rtx spark windows laptops gain new models agent tools and games",
-      "normalized_link": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games",
-      "title": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games",
-      "summary": "NVIDIA RTX Spark powers thin and light laptops built for everything that developers, creators and gamers do. RTX Spark laptops are now available from ASUS, Dell, HP, Lenovo, Microsoft and MSI. These powerful systems combine an NVIDIA Blackwell RTX GPU and an NVIDIA Grace CPU in a single superchip w…",
-      "source": "NVIDIA Blog",
-      "link": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "chip",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft",
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "availability",
-          "update"
-        ],
-        "topics": [
-          "agent",
-          "ai_research",
-          "chip",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "serval s jake stauch says code agents will beat servicenow and the guardrails are the business",
-      "normalized_title": "serval s jake stauch says code agents will beat servicenow and the guardrails are the business",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3MzY0dHFJYzIwT2pId1BTc29ZUE9fUVlMdllPeHNuWktFN1RkQXZpazJlS2twVXZhNS13TmFFWEpnZDdxbEFIOVBRdXBsVUFlOVB6OGpDTlVSNGc?oc=5",
-      "title": "Serval's Jake Stauch Says Code Agents Will Beat ServiceNow, and the Guardrails Are the Business - BigGo Finance",
-      "summary": "Serval's Jake Stauch Says Code Agents Will Beat ServiceNow, and the Guardrails Are the Business BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3MzY0dHFJYzIwT2pId1BTc29ZUE9fUVlMdllPeHNuWktFN1RkQXZpazJlS2twVXZhNS13TmFFWEpnZDdxbEFIOVBRdXBsVUFlOVB6OGpDTlVSNGc?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "coding_agent",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "coding_agent",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "unlocking tensor core performance for machine learning interatomic potentials",
-      "normalized_title": "unlocking tensor core performance for machine learning interatomic potentials",
-      "normalized_link": "https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials",
-      "title": "Unlocking Tensor Core Performance for Machine Learning Interatomic Potentials",
-      "summary": "Atomistic simulations help researchers understand how molecules and materials behave, from chemical reactions and phase transitions to mechanical failure. These... Atomistic simulations help researchers understand how molecules and materials behave, from chemical reactions and phase transitions to…",
-      "source": "NVIDIA Technical Blog",
-      "link": "https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials/",
-      "category": "官方研究",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "ai_research",
-        "company_research",
-        "simulation_optimization",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_research",
-          "company_research",
-          "simulation_optimization",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "ai智能体究竟有哪些值得警惕之处 以及我们如何重获人类的自主主导权",
-      "normalized_title": "ai智能体究竟有哪些值得警惕之处 以及我们如何重获人类的自主主导权",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tcWJfYWlXTi15WXA3aWdyYlJKM2g0VjlNSDNNMHBQMy1hclJsNllyaUNaR21nZW1YY0FYY3otS19DdUlianFmSFV1UjYyTDdxS013RDlNR1NfbHZmMVhpeA?oc=5",
-      "title": "AI智能体究竟有哪些值得警惕之处，以及我们如何重获人类的自主主导权 - ThePaper.cn",
-      "summary": "AI智能体究竟有哪些值得警惕之处，以及我们如何重获人类的自主主导权 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tcWJfYWlXTi15WXA3aWdyYlJKM2g0VjlNSDNNMHBQMy1hclJsNllyaUNaR21nZW1YY0FYY3otS19DdUlianFmSFV1UjYyTDdxS013RDlNR1NfbHZmMVhpeA?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "openai据悉计划采购谷歌ai芯片 进一步降低对英伟达的依赖",
-      "normalized_title": "openai据悉计划采购谷歌ai芯片 进一步降低对英伟达的依赖",
-      "normalized_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTE9FSzljVkR6aDl4U2c1dWtkcjZWQkVaMGlJOGJjc0RocnVmTVRQNFlRUS1BVklNS092bDU5anFPMXk3Q3JiV2dXS3hETDNsSEhLSG9pZ3V5VXdUSE52NzE3cVVXeHU4bG83QzRoUUJoTzROaDRVcGVaajJKVVdSd09zNkszU2xfS04wLTFYSExVWHpQd0hmaTJVaHlOUjVUQy1odUp6MEJaUW9GVE9sMm44Tlc4YXA3YnZxSFBmY1VyZDh4bTM4YXJ5T281cW5CNlN5Q0ZLbnBNUllN?oc=5",
-      "title": "OpenAI据悉计划采购谷歌AI芯片，进一步降低对英伟达的依赖 - 新浪财经",
-      "summary": "OpenAI据悉计划采购谷歌AI芯片，进一步降低对英伟达的依赖 新浪财经",
-      "source": "新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTE9FSzljVkR6aDl4U2c1dWtkcjZWQkVaMGlJOGJjc0RocnVmTVRQNFlRUS1BVklNS092bDU5anFPMXk3Q3JiV2dXS3hETDNsSEhLSG9pZ3V5VXdUSE52NzE3cVVXeHU4bG83QzRoUUJoTzROaDRVcGVaajJKVVdSd09zNkszU2xfS04wLTFYSExVWHpQd0hmaTJVaHlOUjVUQy1odUp6MEJaUW9GVE9sMm44Tlc4YXA3YnZxSFBmY1VyZDh4bTM4YXJ5T281cW5CNlN5Q0ZLbnBNUllN?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "google",
-          "nvidia",
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "芯片设计中的左移 数字孪生 ai智能体与信任缺口 新闻和统计",
-      "normalized_title": "芯片设计中的左移 数字孪生 ai智能体与信任缺口 新闻和统计",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbjZkN1hORHk4bmNkX1pHYkhtWVVVUHh3bTZyTU1HZmwwUUktUjBadVcweHRDeE5CbG8xZnREeWF0NUw4Nll6WmR6VndCMnE1b0tBN2VpVndGUVVIMWRNRVZ5NVVVLUNvUWhpTi11dnM4VzBweWh0TnZXM0xseHdaLUlib1FScG5sajBzYkRCR3psTWl5RktERDQwcFEtbkdDMDkzdGp1OTVPQjFUMzkzVUZkVzRCYlRXVzI4?oc=5",
-      "title": "芯片设计中的左移：数字孪生、AI智能体与信任缺口 - 新闻和统计 - IndexBox",
-      "summary": "芯片设计中的左移：数字孪生、AI智能体与信任缺口 - 新闻和统计 IndexBox",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbjZkN1hORHk4bmNkX1pHYkhtWVVVUHh3bTZyTU1HZmwwUUktUjBadVcweHRDeE5CbG8xZnREeWF0NUw4Nll6WmR6VndCMnE1b0tBN2VpVndGUVVIMWRNRVZ5NVVVLUNvUWhpTi11dnM4VzBweWh0TnZXM0xseHdaLUlib1FScG5sajBzYkRCR3psTWl5RktERDQwcFEtbkdDMDkzdGp1OTVPQjFUMzkzVUZkVzRCYlRXVzI4?oc=5",
-      "category": "OBC/DCDC",
-      "region": "china",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "chip",
-        "dcdc",
-        "digital_twin",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "chip",
-          "dcdc",
-          "digital_twin",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-10-29",
-      "canonical_key": "消息称openai计划购买谷歌的ai芯片 此前已租用",
-      "normalized_title": "消息称openai计划购买谷歌的ai芯片 此前已租用",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83XzMySXJ5cTlSVDlKakpINFdUQ1JRWkJEcmRUTldWTl9TRmdLREw4cDRWSTZjUm5reWNIYzZ6c2kybjMtOURXMHczYWZJM1V6ZlE?oc=5",
-      "title": "消息称OpenAI计划购买谷歌的AI芯片，此前已租用 - 凤凰网",
-      "summary": "消息称OpenAI计划购买谷歌的AI芯片，此前已租用 凤凰网",
-      "source": "凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83XzMySXJ5cTlSVDlKakpINFdUQ1JRWkJEcmRUTldWTl9TRmdLREw4cDRWSTZjUm5reWNIYzZ6c2kybjMtOURXMHczYWZJM1V6ZlE?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "google",
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-10-30",
       "last_seen_date": "2026-10-31",
@@ -5590,6 +5344,200 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "ai编码进入开源社区 debian投票背后的责任契约与代码审查",
+      "normalized_title": "ai编码进入开源社区 debian投票背后的责任契约与代码审查",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVdYTVpfQ21QLUV0X3hVelJLNHNQZ0dtb2R1MFNWTkthWnJFVkQ2bm53WkN0SmFGTlFfcHpNSUo3Z2pmWjlxUzBzWDRmM05lUUJvMXRwS0hJM1hCRmVz?oc=5",
+      "title": "AI编码进入开源社区：Debian投票背后的责任契约与代码审查 - CSDN",
+      "summary": "AI编码进入开源社区：Debian投票背后的责任契约与代码审查 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVdYTVpfQ21QLUV0X3hVelJLNHNQZ0dtb2R1MFNWTkthWnJFVkQ2bm53WkN0SmFGTlFfcHpNSUo3Z2pmWjlxUzBzWDRmM05lUUJvMXRwS0hJM1hCRmVz?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ai_code_review",
+        "coding",
+        "coding_agent",
+        "opensource"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ai_code_review",
+          "coding",
+          "coding_agent",
+          "opensource"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "sofigate bets on end to end ai transformation with new nordic unit",
+      "normalized_title": "sofigate bets on end to end ai transformation with new nordic unit",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVQ3dndJcGJwbGp3OGZRZFhzVWhrNWdYQUFPUGR2T1RReC0wc092NGhRSGpDaDMxdHFaTm1lWWFLbU1IdGVxLTR2ZkQ1dFJoNDhNbmNBLTBsYy1CbzhENXlqaDN5RHpoU3hYZWcyQUU5dnpfMGlFb0FsRmUwd0U1MEtVcURqLWxVQTRaVWVRdFFxaURHei1FOTVKWjZCbW5vbU1v?oc=5",
+      "title": "Sofigate Bets on End-to-End AI Transformation With New Nordic Unit - The Futurum Group",
+      "summary": "Sofigate Bets on End-to-End AI Transformation With New Nordic Unit The Futurum Group",
+      "source": "The Futurum Group",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVQ3dndJcGJwbGp3OGZRZFhzVWhrNWdYQUFPUGR2T1RReC0wc092NGhRSGpDaDMxdHFaTm1lWWFLbU1IdGVxLTR2ZkQ1dFJoNDhNbmNBLTBsYy1CbzhENXlqaDN5RHpoU3hYZWcyQUU5dnpfMGlFb0FsRmUwd0U1MEtVcURqLWxVQTRaVWVRdFFxaURHei1FOTVKWjZCbW5vbU1v?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ai_transformation",
+        "coding",
+        "coding_agent",
+        "org_productivity"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ai_transformation",
+          "coding",
+          "coding_agent",
+          "org_productivity"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "openai与思科推出工具让ai智能体安全阻断漏洞利用",
+      "normalized_title": "openai与思科推出工具让ai智能体安全阻断漏洞利用",
+      "normalized_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ER1QzN3U4cTVQblhYaUROckNQQTFpdTNtWVN5Y3UtdjllVFBSdXNtbGhZanl6MWJ6M1RXV1R6Z0hkemc0QWphTzBMbjBjUThmMFgxNGhPd1dEeGJzTGp0NGExV3I3RUtZVUtnYWY2Nmw?oc=5",
+      "title": "OpenAI与思科推出工具让AI智能体安全阻断漏洞利用 - 至顶网",
+      "summary": "OpenAI与思科推出工具让AI智能体安全阻断漏洞利用 至顶网",
+      "source": "至顶网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ER1QzN3U4cTVQblhYaUROckNQQTFpdTNtWVN5Y3UtdjllVFBSdXNtbGhZanl6MWJ6M1RXV1R6Z0hkemc0QWphTzBMbjBjUThmMFgxNGhPd1dEeGJzTGp0NGExV3I3RUtZVUtnYWY2Nmw?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
+      "normalized_title": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
+      "normalized_link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "summary": "The HyperX Omen 15 has a few affordable-ish offerings, in both Intel and AMD versions. | Photo: Antonio G. Di Benedetto / The Verge Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices b…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "category": "AI芯片",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "chip"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "chip"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "anthropic introduces claude ship to review fix and approve pull requests by policy",
+      "normalized_title": "anthropic introduces claude ship to review fix and approve pull requests by policy",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy - infoq.com",
+      "summary": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy infoq.com",
+      "source": "infoq.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "regulation"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "policy_regulation",
+          "regulation"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
