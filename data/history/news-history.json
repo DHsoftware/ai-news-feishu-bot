@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:42:52.319084+08:00",
+  "updated_at": "2026-11-30T11:22:55.439558+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5495,7 +5495,7 @@
           "chip"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-29",
@@ -5535,6 +5535,143 @@
           "coding_agent",
           "policy_regulation",
           "regulation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "阿里开源qoder编码智能体 本地部署ai程序员与阿里云百炼接入指南",
+      "normalized_title": "阿里开源qoder编码智能体 本地部署ai程序员与阿里云百炼接入指南",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RURuQ2QxLW5IWlNUVXZzbnp2WkZHeFd1Q1pSXzBwckFWTFMxTUlsTS1rMFRzYU54U1BUcE1UMExYWFBNd0I1Rll3R2RBSVVqTEhaZ1RwUFUzRkFEQkVibA?oc=5",
+      "title": "阿里开源Qoder编码智能体：本地部署AI程序员与阿里云百炼接入指南 - CSDN",
+      "summary": "阿里开源Qoder编码智能体：本地部署AI程序员与阿里云百炼接入指南 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RURuQ2QxLW5IWlNUVXZzbnp2WkZHeFd1Q1pSXzBwckFWTFMxTUlsTS1rMFRzYU54U1BUcE1UMExYWFBNd0I1Rll3R2RBSVVqTEhaZ1RwUFUzRkFEQkVibA?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "cloud",
+        "coding",
+        "coding_agent",
+        "opensource"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource",
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "cloud",
+          "coding",
+          "coding_agent",
+          "opensource"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "个人开发者效率革命 ai编程助手 自动化脚本与代码质量实战指南",
+      "normalized_title": "个人开发者效率革命 ai编程助手 自动化脚本与代码质量实战指南",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85YVpvNE9rZ3JfYlByMk5LZFlENVVWOXltNXNTZHgzTGhjdm1QXzVOeEx3ZVdlV1RhWEY2V0VvaUhhT3BZVFlwUGhfb2l0TWt4ZVdtQi1IdnB3b2liRkNvTQ?oc=5",
+      "title": "个人开发者效率革命：AI编程助手、自动化脚本与代码质量实战指南 - CSDN",
+      "summary": "个人开发者效率革命：AI编程助手、自动化脚本与代码质量实战指南 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85YVpvNE9rZ3JfYlByMk5LZFlENVVWOXltNXNTZHgzTGhjdm1QXzVOeEx3ZVdlV1RhWEY2V0VvaUhhT3BZVFlwUGhfb2l0TWt4ZVdtQi1IdnB3b2liRkNvTQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "developer_productivity"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "developer_productivity"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "nvidia reportedly cuts gaming gpu supply by another 20",
+      "normalized_title": "nvidia reportedly cuts gaming gpu supply by another 20",
+      "normalized_link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "category": "AI芯片",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "chip"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "chip"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "canonical_key": "2026 kindle paperwhite review page turn buttons are back for a price",
+      "normalized_title": "2026 kindle paperwhite review page turn buttons are back for a price",
+      "normalized_link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "summary": "Supply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and even basic gadgets haven't been immune. That's why you can spend $385 on a Raspberry Pi, or why the cheapest Amazon Kindle in 2026 costs more than the midrange one from a few years…",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "category": "研究论文",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "research"
+      ],
+      "event_signature": {
+        "entities": [
+          "amazon"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "research"
         ]
       },
       "seen_count": 1
