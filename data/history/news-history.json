@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:55:41.474252+08:00",
+  "updated_at": "2026-12-01T18:49:02.454110+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5580,7 +5580,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-30",
@@ -5619,7 +5619,7 @@
           "org_productivity"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-30",
@@ -5720,6 +5720,123 @@
           "company_research",
           "official_report",
           "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "america s industrial expansion accelerates with nvidia and partners supporting chip production jobs and local suppliers",
+      "normalized_title": "america s industrial expansion accelerates with nvidia and partners supporting chip production jobs and local suppliers",
+      "normalized_link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve…",
+      "source": "NVIDIA Blog",
+      "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "company_research",
+        "security",
+        "simulation_optimization",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "partnership",
+          "production"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "company_research",
+          "security",
+          "simulation_optimization",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "b ai 11月生态月报 中外旗舰推理模型密集上新 全端基建与自动化算力体验再进阶",
+      "normalized_title": "b ai 11月生态月报 中外旗舰推理模型密集上新 全端基建与自动化算力体验再进阶",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1g0YUJscDhHWGlJel85SnlYbU5ucVJPRFRlbl9ieVpPV3Z1S0VxRjZibWZwQ08wMnkzc0xlTkRFSmE4ckE0Y2JJTGFWRUMxSFM3RHpfMXdoaTFtbzNaOEo2SExSMkNfcVBXRDVYeUJXLWRuZ3VGZHpUV2VkVC04RGxQUHhuVnZBWjZ4elV2dU1TMFNuQ1NSSVNqdnBnajF3emNtRE43VlZ3Z2FJcHZhWmhLZ1BXbDZw?oc=5",
+      "title": "B.AI 11月生态月报｜中外旗舰推理模型密集上新，全端基建与自动化算力体验再进阶 - 深潮TechFlow",
+      "summary": "B.AI 11月生态月报｜中外旗舰推理模型密集上新，全端基建与自动化算力体验再进阶 深潮TechFlow",
+      "source": "深潮TechFlow",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1g0YUJscDhHWGlJel85SnlYbU5ucVJPRFRlbl9ieVpPV3Z1S0VxRjZibWZwQ08wMnkzc0xlTkRFSmE4ckE0Y2JJTGFWRUMxSFM3RHpfMXdoaTFtbzNaOEo2SExSMkNfcVBXRDVYeUJXLWRuZ3VGZHpUV2VkVC04RGxQUHhuVnZBWjZ4elV2dU1TMFNuQ1NSSVNqdnBnajF3emNtRE43VlZ3Z2FJcHZhWmhLZ1BXbDZw?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "chip",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "chip",
+          "coding",
+          "coding_agent",
+          "inference"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "nvidia strengthens ai chip export controls as jensen huang heads to congress",
+      "normalized_title": "nvidia strengthens ai chip export controls as jensen huang heads to congress",
+      "normalized_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress - CNBC",
+      "summary": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress CNBC",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "chip",
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "chip",
+          "dcdc",
+          "obc",
+          "power_electronics"
         ]
       },
       "seen_count": 1
