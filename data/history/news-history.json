@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T11:22:55.439558+08:00",
+  "updated_at": "2026-12-01T17:55:41.474252+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -80,143 +80,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-10-30",
-      "last_seen_date": "2026-10-30",
-      "canonical_key": "ai data centers are trading copper for control",
-      "normalized_title": "ai data centers are trading copper for control",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOY3FhbjhTcHhZWXkyUGJhNzFQNDkwdWY1amZzQkdQMl80dmU3VFV0XzVXNjFvOHRIS180REdlcG9yVDRDakFickF3MU4?oc=5",
-      "title": "AI data centers are trading copper for control - STMicroelectronics",
-      "summary": "AI data centers are trading copper for control STMicroelectronics",
-      "source": "STMicroelectronics",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOY3FhbjhTcHhZWXkyUGJhNzFQNDkwdWY1amZzQkdQMl80dmU3VFV0XzVXNjFvOHRIS180REdlcG9yVDRDakFickF3MU4?oc=5",
-      "category": "功率电子",
-      "region": "global",
-      "source_group": "technical_report",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "company_research",
-        "power_electronics",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "st"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "company_research",
-          "power_electronics",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-30",
-      "last_seen_date": "2026-10-30",
-      "canonical_key": "从卖芯片到为ai基建担保 英伟达 nvda us 欲出手背书新云势力nscale 护航anthropic算力扩张提供者智通财经",
-      "normalized_title": "从卖芯片到为ai基建担保 英伟达 nvda us 欲出手背书新云势力nscale 护航anthropic算力扩张提供者智通财经",
-      "normalized_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTbkN6YlZuQmpNYmtIWTU1OUVUZld1eXVvRmthMzBlRTg4ejBQQzQzS3RlWGpVbk5zUTQzVVI0T3U0dllBTXd4N3ljdjVoSk1vem9uaTVBak5tU3BMNWlFQVhYTjY0S2lXY2M3Vmp3aDE?oc=5",
-      "title": "从卖芯片到为AI基建担保! 英伟达(NVDA.US)欲出手背书新云势力Nscale 护航Anthropic算力扩张提供者智通财经 - 英为财情 Investing.com",
-      "summary": "从卖芯片到为AI基建担保! 英伟达(NVDA.US)欲出手背书新云势力Nscale 护航Anthropic算力扩张提供者智通财经 英为财情 Investing.com",
-      "source": "英为财情 Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTbkN6YlZuQmpNYmtIWTU1OUVUZld1eXVvRmthMzBlRTg4ejBQQzQzS3RlWGpVbk5zUTQzVVI0T3U0dllBTXd4N3ljdjVoSk1vem9uaTVBak5tU3BMNWlFQVhYTjY0S2lXY2M3Vmp3aDE?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip",
-        "cloud"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic",
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip",
-          "cloud"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-10-30",
-      "last_seen_date": "2026-10-30",
-      "canonical_key": "the biggest names in ai are backing a new way to opt out of scraping",
-      "normalized_title": "the biggest names in ai are backing a new way to opt out of scraping",
-      "normalized_link": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-      "title": "The biggest names in AI are backing a new way to opt out of scraping",
-      "summary": "OpenAI, Google, Microsoft, and Anthropic say they will adopt a new standard that publishers can use to opt out of being scraped by AI, as reported earlier by Search Engine Roundtable . With this control, publishers can apply their AI training preferences across multiple AI companies, instead of set…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-      "category": "AI芯片",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "chip",
-        "regulation",
-        "robotics"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic",
-          "google",
-          "microsoft",
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip",
-          "policy_regulation",
-          "regulation",
-          "robotics"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-10-30",
-      "last_seen_date": "2026-10-30",
-      "canonical_key": "cadence maestro puts domain trained ai agents to work for chip design",
-      "normalized_title": "cadence maestro puts domain trained ai agents to work for chip design",
-      "normalized_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjJHZzBaelhWQTNnek9xSjlZX0pKZHZRSjlGTjNCbDk2OTF3OEljQWk3UUQ1c0pxQzJSVjhyaVVLalhxQkJ2dFJGTzdsdWo5WEdZSHlGdzZseEU5M25INWxIbEVJVXBPdGFabjcydmQ2VWhsZTNQWEY3MENFVDdNTncza3VRTmczTEVUZ0JBcU5JRU5pZlZ0RXgzWllOc2pMaW9MZldCaW1FLTFEYUhr?oc=5",
-      "title": "Cadence Maestro puts domain-trained AI agents to work for chip design - CIO",
-      "summary": "Cadence Maestro puts domain-trained AI agents to work for chip design CIO",
-      "source": "CIO",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjJHZzBaelhWQTNnek9xSjlZX0pKZHZRSjlGTjNCbDk2OTF3OEljQWk3UUQ1c0pxQzJSVjhyaVVLalhxQkJ2dFJGTzdsdWo5WEdZSHlGdzZseEU5M25INWxIbEVJVXBPdGFabjcydmQ2VWhsZTNQWEY3MENFVDdNTncza3VRTmczTEVUZ0JBcU5JRU5pZlZ0RXgzWllOc2pMaW9MZldCaW1FLTFEYUhr?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-10-30",
@@ -5672,6 +5535,191 @@
         "actions": [],
         "topics": [
           "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "private vulnerability reporting is reshaping open source security on github",
+      "normalized_title": "private vulnerability reporting is reshaping open source security on github",
+      "normalized_link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports…",
+      "source": "The GitHub Blog",
+      "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "coding_agent",
+        "company_research",
+        "opensource",
+        "security",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "github"
+        ],
+        "products": [],
+        "actions": [
+          "availability",
+          "opensource",
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "coding_agent",
+          "company_research",
+          "opensource",
+          "security",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "清华大学新闻与传播学院联合阿里巴巴发布报告 智能体经济重塑就业图景ai价值不应止于降本增效",
+      "normalized_title": "清华大学新闻与传播学院联合阿里巴巴发布报告 智能体经济重塑就业图景ai价值不应止于降本增效",
+      "normalized_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SzBZcFdFQlAyVDBsa3pkVE1CQndYcVBGZEoxQkhudWUyVGxpZm1MelIyUDFVSjVLRlhjTGhPSGtYZEo3SzZvRHVhWUtlcGJNbjc0VGlJMjZETGM2Z1RXbVpaa2xfUm9fRk5TQUNselI?oc=5",
+      "title": "清华大学新闻与传播学院联合阿里巴巴发布报告：智能体经济重塑就业图景AI价值不应止于降本增效 - 中国科技网",
+      "summary": "清华大学新闻与传播学院联合阿里巴巴发布报告：智能体经济重塑就业图景AI价值不应止于降本增效 中国科技网",
+      "source": "中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SzBZcFdFQlAyVDBsa3pkVE1CQndYcVBGZEoxQkhudWUyVGxpZm1MelIyUDFVSjVLRlhjTGhPSGtYZEo3SzZvRHVhWUtlcGJNbjc0VGlJMjZETGM2Z1RXbVpaa2xfUm9fRk5TQUNselI?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "org_productivity"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "org_productivity"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "siemens combines ai agents with physics based simulation",
+      "normalized_title": "siemens combines ai agents with physics based simulation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdUVEODl3amZQTjVzSXZZSkdLMUNxMnRZYzdrWUtnZk5aQ3VXTDRROUFraVpkbnBZTkd2VThvc21uMGx5QnBUd1VuWFFUNHdjR3pGVEVYRlhqWHlUNzJ5eU1DNXJOVHEweGp3VWsyRjNndWJhdlY2eExOMlZlbWRZbVhta3VLaUg3a211bEsyUTRVRmJnR19YbE9jeDRwUnFCTFZPTE9xR2poWHd2UTJwU2dwQXhLT244aXZrWC1OMmZ2akZSaXF1ZnRVRQ?oc=5",
+      "title": "Siemens combines AI agents with physics-based simulation - Electronics Weekly",
+      "summary": "Siemens combines AI agents with physics-based simulation Electronics Weekly",
+      "source": "Electronics Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdUVEODl3amZQTjVzSXZZSkdLMUNxMnRZYzdrWUtnZk5aQ3VXTDRROUFraVpkbnBZTkd2VThvc21uMGx5QnBUd1VuWFFUNHdjR3pGVEVYRlhqWHlUNzJ5eU1DNXJOVHEweGp3VWsyRjNndWJhdlY2eExOMlZlbWRZbVhta3VLaUg3a211bEsyUTRVRmJnR19YbE9jeDRwUnFCTFZPTE9xR2poWHd2UTJwU2dwQXhLT244aXZrWC1OMmZ2akZSaXF1ZnRVRQ?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "dcdc",
+        "obc",
+        "power_electronics",
+        "simulation_optimization"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "dcdc",
+          "obc",
+          "power_electronics",
+          "simulation_optimization"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "刚转投openai claude code 前核心成员反思 过去一年 我对ai 编程的很多判断都错了",
+      "normalized_title": "刚转投openai claude code 前核心成员反思 过去一年 我对ai 编程的很多判断都错了",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yZWw2TlR3ZXc0aTFCaTJOVjhsZklWUFVLM2haRnR2SUsxUnhOMlpJRjNOeXZMcWx6N25IY2VsZlY0VFZHVFoyLTJ1RkJzZ3BiQ0VIWQ?oc=5",
+      "title": "刚转投OpenAI，Claude Code 前核心成员反思：过去一年，我对AI 编程的很多判断都错了 - 虎嗅网",
+      "summary": "刚转投OpenAI，Claude Code 前核心成员反思：过去一年，我对AI 编程的很多判断都错了 虎嗅网",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yZWw2TlR3ZXc0aTFCaTJOVjhsZklWUFVLM2haRnR2SUsxUnhOMlpJRjNOeXZMcWx6N25IY2VsZlY0VFZHVFoyLTJ1RkJzZ3BiQ0VIWQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [
+          "claude_code"
+        ],
+        "actions": [],
+        "topics": [
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-11-30",
+      "last_seen_date": "2026-11-30",
+      "canonical_key": "people must remain in control of the future",
+      "normalized_title": "people must remain in control of the future",
+      "normalized_link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "官方研究",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "ai_research",
+        "company_research",
+        "official_report",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_research",
+          "company_research",
+          "official_report",
+          "security"
         ]
       },
       "seen_count": 1
