@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:47:34.436964+08:00",
+  "updated_at": "2026-12-03T01:24:43.721030+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5553,7 +5553,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-02",
@@ -5592,7 +5592,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-02",
@@ -5660,6 +5660,90 @@
         "actions": [],
         "topics": [
           "agent"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "阿里云发布多款ai coding产品 瞄准企业研发交付效率",
+      "normalized_title": "阿里云发布多款ai coding产品 瞄准企业研发交付效率",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFcmNhX2N6OURDak1RNWk2b25WRkFjUFVxX0dwa1ZEZ0h0TWRwS3ZVajJoak5ia1NOQUR6c3BrLUdxWkUycTdlbmNJYmxOeEtmdE9tdlRxRXc1SXRO?oc=5",
+      "title": "阿里云发布多款AI Coding产品，瞄准企业研发交付效率 - https://www.caiwennews.com/",
+      "summary": "阿里云发布多款AI Coding产品，瞄准企业研发交付效率 https://www.caiwennews.com/",
+      "source": "https://www.caiwennews.com/",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFcmNhX2N6OURDak1RNWk2b25WRkFjUFVxX0dwa1ZEZ0h0TWRwS3ZVajJoak5ia1NOQUR6c3BrLUdxWkUycTdlbmNJYmxOeEtmdE9tdlRxRXc1SXRO?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "cloud",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "ai_transformation",
+          "cloud",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "nvidia s ian buck america s si infrastructure is being built at home and headed to orbit",
+      "normalized_title": "nvidia s ian buck america s si infrastructure is being built at home and headed to orbit",
+      "normalized_link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-…",
+      "source": "NVIDIA Blog",
+      "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_research",
+        "chip",
+        "company_research",
+        "security",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [
+          "rubin",
+          "vera"
+        ],
+        "actions": [
+          "partnership",
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "ai_research",
+          "chip",
+          "company_research",
+          "inference",
+          "research",
+          "security",
+          "technical_blog"
         ]
       },
       "seen_count": 1

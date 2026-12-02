@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:47:34.436964+08:00",
+  "updated_at": "2026-12-03T01:24:43.721030+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -594,7 +594,7 @@
           "workflow"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     }
   ]
 }
