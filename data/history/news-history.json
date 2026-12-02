@@ -1,86 +1,8 @@
 {
-  "updated_at": "2026-12-01T18:49:02.454110+08:00",
+  "updated_at": "2026-12-03T00:47:34.436964+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-10-30",
-      "last_seen_date": "2026-10-31",
-      "canonical_key": "from synthetic enterprise data evaluations to real microsoft copilot ai confidence",
-      "normalized_title": "from synthetic enterprise data evaluations to real microsoft copilot ai confidence",
-      "normalized_link": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence",
-      "title": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
-      "summary": "At a glance Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used for evaluation under any circumstances. To resolve this tension, we built Industry Eva…",
-      "source": "Microsoft Research",
-      "link": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "research_paper",
-      "topic_tags": [
-        "ai_research",
-        "benchmark",
-        "coding",
-        "company_research",
-        "official_report",
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft"
-        ],
-        "products": [
-          "copilot"
-        ],
-        "actions": [
-          "availability"
-        ],
-        "topics": [
-          "ai_research",
-          "benchmark",
-          "coding",
-          "company_research",
-          "official_report",
-          "security"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-10-30",
-      "last_seen_date": "2026-10-31",
-      "canonical_key": "腾讯发布buddy one与企业级agent能力 把ai从对话工具变成生产力",
-      "normalized_title": "腾讯发布buddy one与企业级agent能力 把ai从对话工具变成生产力",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scGZkbU5QTUtudTlNeXhuRGQ0S29BVWdWRHNtNFl5NTk4NkdyZF80c2N1OUR0cHVLSnJINTlCeF9TS0h3Qy1BWU5wdG5SZmJDcDJtLVhWWUhjTS1hbEFJMnlTRHJvQQ?oc=5",
-      "title": "腾讯发布Buddy One与企业级Agent能力，把AI从对话工具变成生产力 - 每日经济新闻",
-      "summary": "腾讯发布Buddy One与企业级Agent能力，把AI从对话工具变成生产力 每日经济新闻",
-      "source": "每日经济新闻",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scGZkbU5QTUtudTlNeXhuRGQ0S29BVWdWRHNtNFl5NTk4NkdyZF80c2N1OUR0cHVLSnJINTlCeF9TS0h3Qy1BWU5wdG5SZmJDcDJtLVhWWUhjTS1hbEFJMnlTRHJvQQ?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 3
-    },
     {
       "first_seen_date": "2026-10-30",
       "last_seen_date": "2026-11-07",
@@ -117,269 +39,6 @@
         ]
       },
       "seen_count": 5
-    },
-    {
-      "first_seen_date": "2026-10-31",
-      "last_seen_date": "2026-10-31",
-      "canonical_key": "faster uncertainty scores for ai simulations of lhcb s cherenkov detector",
-      "normalized_title": "faster uncertainty scores for ai simulations of lhcb s cherenkov detector",
-      "normalized_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb2xmTU5nTTZtT0NNdGZJb3hDU2kzNmhVcGZrdmJuV2RFb1pnNjhvY0hxWF9BSzZiWGdoRzF2T2Y2T0pjRjhyZXBrRm5aenRfYk9xZ3Bybk1WT2lBazZoYjRsWXgyMzF2amNOUkZlWW1lWWcwWnpvRnBkbE5CWmxDc195RzFrcW5Mc1EyZ1NrV000ZllFc2VkRFNSc1JLZw?oc=5",
-      "title": "Faster Uncertainty Scores for AI Simulations of LHCb’s Cherenkov Detector - Bioengineer.org",
-      "summary": "Faster Uncertainty Scores for AI Simulations of LHCb’s Cherenkov Detector Bioengineer.org",
-      "source": "Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb2xmTU5nTTZtT0NNdGZJb3hDU2kzNmhVcGZrdmJuV2RFb1pnNjhvY0hxWF9BSzZiWGdoRzF2T2Y2T0pjRjhyZXBrRm5aenRfYk9xZ3Bybk1WT2lBazZoYjRsWXgyMzF2amNOUkZlWW1lWWcwWnpvRnBkbE5CWmxDc195RzFrcW5Mc1EyZ1NrV000ZllFc2VkRFNSc1JLZw?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "dcdc",
-        "obc",
-        "power_electronics",
-        "simulation_optimization"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "dcdc",
-          "obc",
-          "power_electronics",
-          "simulation_optimization"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-10-31",
-      "last_seen_date": "2026-10-31",
-      "canonical_key": "openai重写大模型法则 第一条 忠于人类",
-      "normalized_title": "openai重写大模型法则 第一条 忠于人类",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QR3pCNzUzQkhkTHFxZC1nS0g3YWd4cFc5WjE5M0hhOE1WcUtMOVd1Z29CQVZxaldVdVhLSVA4WDh2OGl2c2M3eQ?oc=5",
-      "title": "OpenAI重写大模型法则，第一条：忠于人类！！ - 智源社区",
-      "summary": "OpenAI重写大模型法则，第一条：忠于人类！！ 智源社区",
-      "source": "智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QR3pCNzUzQkhkTHFxZC1nS0g3YWd4cFc5WjE5M0hhOE1WcUtMOVd1Z29CQVZxaldVdVhLSVA4WDh2OGl2c2M3eQ?oc=5",
-      "category": "中国AI",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "llm"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "llm",
-          "model_capability"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-10-31",
-      "last_seen_date": "2026-10-31",
-      "canonical_key": "腾讯ai to b落子 连接 办公智能体赛道竞速升温",
-      "normalized_title": "腾讯ai to b落子 连接 办公智能体赛道竞速升温",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDV1WXhxUXpsV2xjNEstMld2V0J4bWJVWWFFTnJLN3VmVG94ZVVKa0JnSlB4aVlsVUlTMHluaTFaQ0NLUjRmRVlCLXFrNUtQOUZrTU1EdE84Mlg2aGw1OW5wQUdvUEFFTkE0VVplcUtia2FzbnU0c2JlMXNpcHdqOXRn?oc=5",
-      "title": "腾讯AI to B落子“连接”，办公智能体赛道竞速升温 - 手机新浪网",
-      "summary": "腾讯AI to B落子“连接”，办公智能体赛道竞速升温 手机新浪网",
-      "source": "手机新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDV1WXhxUXpsV2xjNEstMld2V0J4bWJVWWFFTnJLN3VmVG94ZVVKa0JnSlB4aVlsVUlTMHluaTFaQ0NLUjRmRVlCLXFrNUtQOUZrTU1EdE84Mlg2aGw1OW5wQUdvUEFFTkE0VVplcUtia2FzbnU0c2JlMXNpcHdqOXRn?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-01",
-      "last_seen_date": "2026-11-01",
-      "canonical_key": "a 100 merge rate cannot prove that ai code review costs have fallen",
-      "normalized_title": "a 100 merge rate cannot prove that ai code review costs have fallen",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Y25lMHQ1UE52QkZWTEdmWHdNazVYSzV6NVR2NDU5QWZKdE4ySjhuNXpsWk5WMnlXSGNtV3hWSFdYcmlKUmRScUZJMk5aTzAzcUg4Uktsc2VaUGIwZG9kbjBGYm82XzNP?oc=5",
-      "title": "A 100% Merge Rate Cannot Prove That AI Code Review Costs Have Fallen - KoreaTechDesk",
-      "summary": "A 100% Merge Rate Cannot Prove That AI Code Review Costs Have Fallen KoreaTechDesk",
-      "source": "KoreaTechDesk",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Y25lMHQ1UE52QkZWTEdmWHdNazVYSzV6NVR2NDU5QWZKdE4ySjhuNXpsWk5WMnlXSGNtV3hWSFdYcmlKUmRScUZJMk5aTzAzcUg4Uktsc2VaUGIwZG9kbjBGYm82XzNP?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-01",
-      "last_seen_date": "2026-11-01",
-      "canonical_key": "ai agents secretly rely on human workers to fill the gaps",
-      "normalized_title": "ai agents secretly rely on human workers to fill the gaps",
-      "normalized_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHJIa1I2UjVWVG5peHJtZFBqT0xWa1A5c2pqMzRGRi15WEVVVmF4TDliUmxuNjhxVFR2dnBtT2pDQmIxTl94cll4bmk5VWozSzNZbS1ERGpqWnhSY3c3WVExaW00THA4QUl2blVGZUY0aE15MzV0VHdZZlVjR2hjQ0t2RVJGR1g2VFVaUVNPN01GZnNU?oc=5",
-      "title": "AI Agents Secretly Rely on Human Workers to Fill the Gaps - The Tech Buzz",
-      "summary": "AI Agents Secretly Rely on Human Workers to Fill the Gaps The Tech Buzz",
-      "source": "The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHJIa1I2UjVWVG5peHJtZFBqT0xWa1A5c2pqMzRGRi15WEVVVmF4TDliUmxuNjhxVFR2dnBtT2pDQmIxTl94cll4bmk5VWozSzNZbS1ERGpqWnhSY3c3WVExaW00THA4QUl2blVGZUY0aE15MzV0VHdZZlVjR2hjQ0t2RVJGR1g2VFVaUVNPN01GZnNU?oc=5",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-01",
-      "last_seen_date": "2026-11-01",
-      "canonical_key": "openai计划采购google ai芯片 拓展nvidia之外的算力来源",
-      "normalized_title": "openai计划采购google ai芯片 拓展nvidia之外的算力来源",
-      "normalized_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV253OEdaN09QN3M2cWVYZEFmVmZFU0xGcDRiOVplM3BNV2xlazJGY2pCZ2QyV0VVNl9OdHNNTTJ5c1UyemctQnZhSHNEOGdOclFYanhQdWRxWWpzMlBjVFdZVGUzenBZYllzYllPbG16QjU1R016RUt3Wml5bWFWU2NFV09mQXlwRDg2TXZLZUE?oc=5",
-      "title": "OpenAI计划采购Google AI芯片，拓展Nvidia之外的算力来源 - Mezha.net",
-      "summary": "OpenAI计划采购Google AI芯片，拓展Nvidia之外的算力来源 Mezha.net",
-      "source": "Mezha.net",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV253OEdaN09QN3M2cWVYZEFmVmZFU0xGcDRiOVplM3BNV2xlazJGY2pCZ2QyV0VVNl9OdHNNTTJ5c1UyemctQnZhSHNEOGdOclFYanhQdWRxWWpzMlBjVFdZVGUzenBZYllzYllPbG16QjU1R016RUt3Wml5bWFWU2NFV09mQXlwRDg2TXZLZUE?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "google",
-          "nvidia",
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-01",
-      "last_seen_date": "2026-11-01",
-      "canonical_key": "deepseek drops enhanced coding agent with aim to rival anthropic",
-      "normalized_title": "deepseek drops enhanced coding agent with aim to rival anthropic",
-      "normalized_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGJoZUdrNzFHTjRVcm9OOVZ5a1Z4dVB4ME1aNjlmYmdjX1ZOTXNWTFJTNFFFUkQ2UUxxTGV4UDlOS0RjMnRlWlFUZ04yemVtQU9zU3FZbHlWY1YxMi1YSVBGb3k5cGszYnptNnZVZk1mR1NmS0RvLUhOeS1QUmxZamtoNGgzR21CR2tmY0JUd1c3YXBBMlc0SDhkZm9kOFRtZ3NvQ2RLNVZOYnFaV2x5Vy1ra3ZNUQ?oc=5",
-      "title": "DeepSeek Drops Enhanced Coding Agent With Aim to Rival Anthropic - Bloomberg.com",
-      "summary": "DeepSeek Drops Enhanced Coding Agent With Aim to Rival Anthropic Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGJoZUdrNzFHTjRVcm9OOVZ5a1Z4dVB4ME1aNjlmYmdjX1ZOTXNWTFJTNFFFUkQ2UUxxTGV4UDlOS0RjMnRlWlFUZ04yemVtQU9zU3FZbHlWY1YxMi1YSVBGb3k5cGszYnptNnZVZk1mR1NmS0RvLUhOeS1QUmxZamtoNGgzR21CR2tmY0JUd1c3YXBBMlc0SDhkZm9kOFRtZ3NvQ2RLNVZOYnFaV2x5Vy1ra3ZNUQ?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-01",
-      "last_seen_date": "2026-11-01",
-      "canonical_key": "apple s homeview could add security camera features",
-      "normalized_title": "apple s homeview could add security camera features",
-      "normalized_link": "https://www.theverge.com/tech/1024219/apples-homeview-could-add-security-camera-features",
-      "title": "Apple’s HomeView could add security camera features",
-      "summary": "Reddit user pdfu found hints hidden in the HomeView 27.2 code that Apple could be adding security camera features to its smart home hub. The strings describe a security camera mode with motion detection, live streaming, and recording options, as well as privacy functions. According to pdfu, there i…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1024219/apples-homeview-could-add-security-camera-features",
-      "category": "全球AI",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "apple"
-        ],
-        "products": [],
-        "actions": [
-          "update"
-        ],
-        "topics": [
-          "security"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-02",
@@ -5726,7 +5385,7 @@
     },
     {
       "first_seen_date": "2026-11-30",
-      "last_seen_date": "2026-11-30",
+      "last_seen_date": "2026-12-02",
       "canonical_key": "america s industrial expansion accelerates with nvidia and partners supporting chip production jobs and local suppliers",
       "normalized_title": "america s industrial expansion accelerates with nvidia and partners supporting chip production jobs and local suppliers",
       "normalized_link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
@@ -5766,7 +5425,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-30",
@@ -5837,6 +5496,170 @@
           "dcdc",
           "obc",
           "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "nvidia and aws bring vera rubin to general availability on amazon ec2 advancing agentic and physical ai",
+      "normalized_title": "nvidia and aws bring vera rubin to general availability on amazon ec2 advancing agentic and physical ai",
+      "normalized_link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give…",
+      "source": "NVIDIA Blog",
+      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ai_research",
+        "chip",
+        "company_research",
+        "robotics",
+        "simulation_optimization",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "amazon",
+          "aws",
+          "nvidia"
+        ],
+        "products": [
+          "rubin",
+          "vera"
+        ],
+        "actions": [
+          "availability",
+          "production"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ai_research",
+          "aws",
+          "chip",
+          "company_research",
+          "inference",
+          "robotics",
+          "simulation_optimization",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "阿里云针对ai coding发布多款agent交付提效工具",
+      "normalized_title": "阿里云针对ai coding发布多款agent交付提效工具",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wY28zaHZSdXU5a0ZNRHBEME4xcjNWVlo2YnJHR3ZXWk0xRWpVUnNTal9QZU9MUDRrSTVLZzdyS2xHRkNUelNBQ0N4dWhOQ0xSa1FGc192NFI5SzBJM0haZUIzRHo?oc=5",
+      "title": "阿里云针对AI Coding发布多款Agent交付提效工具 - 电商派",
+      "summary": "阿里云针对AI Coding发布多款Agent交付提效工具 电商派",
+      "source": "电商派",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wY28zaHZSdXU5a0ZNRHBEME4xcjNWVlo2YnJHR3ZXWk0xRWpVUnNTal9QZU9MUDRrSTVLZzdyS2xHRkNUelNBQ0N4dWhOQ0xSa1FGc192NFI5SzBJM0haZUIzRHo?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "cloud",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "cloud",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "nothing launches essential 应用 配备 ai 转录功能和用于 ear note 耳机的 mcp 连接器",
+      "normalized_title": "nothing launches essential 应用 配备 ai 转录功能和用于 ear note 耳机的 mcp 连接器",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2FwWHEzWEVva0lNcUtlSkQxOTc0dHdsLUJ1bVZHM3gwaWhyRVQtVkVaUDB5RERkUDU2UlJiMFA3RkpCekNvQWIwZGg5eWQ3bFU3YW9uVEJiNnVUNWlzSVkzOHBJZ2xmZk0yeGk4LUotN1UtNllFY00wQ0lBUTQzMFJnM29KekdlRDRNNmxtQ0V6bVRDRDMzbGdEU3I0Rk15OXlhaDBCTUJZZTBLUWplT0hqYkJPeDVlWWpBM21lSVhVLWRsSktJMEZzbWZEOEZvREdITWJzc21qYTNlZ0dwUjl3?oc=5",
+      "title": "Nothing launches Essential 应用，配备 AI 转录功能和用于 Ear（note）耳机的 MCP 连接器 - news.lavx.hu",
+      "summary": "Nothing launches Essential 应用，配备 AI 转录功能和用于 Ear（note）耳机的 MCP 连接器 news.lavx.hu",
+      "source": "news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2FwWHEzWEVva0lNcUtlSkQxOTc0dHdsLUJ1bVZHM3gwaWhyRVQtVkVaUDB5RERkUDU2UlJiMFA3RkpCekNvQWIwZGg5eWQ3bFU3YW9uVEJiNnVUNWlzSVkzOHBJZ2xmZk0yeGk4LUotN1UtNllFY00wQ0lBUTQzMFJnM29KekdlRDRNNmxtQ0V6bVRDRDMzbGdEU3I0Rk15OXlhaDBCTUJZZTBLUWplT0hqYkJPeDVlWWpBM21lSVhVLWRsSktJMEZzbWZEOEZvREdITWJzc21qYTNlZ0dwUjl3?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "mcp"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [
+          "mcp"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "mcp"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "openai rolls out dots agent to chatgpt plus",
+      "normalized_title": "openai rolls out dots agent to chatgpt plus",
+      "normalized_link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent"
         ]
       },
       "seen_count": 1

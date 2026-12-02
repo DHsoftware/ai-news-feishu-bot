@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:49:02.454110+08:00",
+  "updated_at": "2026-12-03T00:47:34.436964+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -542,6 +542,59 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "canonical_key": "codex cli release 0 172 0",
+      "normalized_title": "codex cli release 0 172 0",
+      "normalized_link": "https://developers.openai.com/codex/changelog",
+      "title": "Codex CLI Release: 0.172.0",
+      "summary": "New Features Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal. ( #62332 ) Press Tab to complete arguments for supported slash commands. For example, /mcp lo completes to /mcp login . ( #62343 ) Jump between task groups in the agen…",
+      "source": "OpenAI Developers",
+      "link": "https://developers.openai.com/codex/changelog/#github-release-456141969",
+      "source_type": "official_doc",
+      "source_quality": "high",
+      "summary_quality": "high",
+      "concept_hint": "Tool Calling",
+      "is_official_source": true,
+      "language": "en",
+      "region": "global",
+      "tags": [
+        "agent",
+        "cli",
+        "code_review",
+        "codex",
+        "mcp",
+        "official",
+        "tools",
+        "workflow"
+      ],
+      "event_signature": {
+        "entities": [
+          "amazon"
+        ],
+        "products": [
+          "codex",
+          "mcp"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "bedrock",
+          "cli",
+          "code_review",
+          "codex",
+          "mcp",
+          "official",
+          "terminal",
+          "tools",
+          "workflow"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
