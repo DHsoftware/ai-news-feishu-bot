@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:59:26.847655+08:00",
+  "updated_at": "2026-12-04T05:30:54.040318+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5617,7 +5617,7 @@
           "official_report"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-03",
@@ -5654,7 +5654,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-03",
@@ -5687,7 +5687,7 @@
           "power_electronics"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-03",
@@ -5720,7 +5720,7 @@
           "official_report"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-03",
@@ -5755,6 +5755,38 @@
           "ai_transformation",
           "org_productivity",
           "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03",
+      "canonical_key": "亚马逊推出免费ai编程工具ergo 与其投资的anthropic展开竞争",
+      "normalized_title": "亚马逊推出免费ai编程工具ergo 与其投资的anthropic展开竞争",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQUhRaWxXanBBSzFLdHFXZUlXWTFwaXpmaVRDUjlZNEZJY1N1NUVVdHNLT09VUWo4RHF2QzJjWm9kbVFIZHNhY0ZyX1o5cENvOUgxemJuSEg4VVlTNWY2RVZicEdVOHJMNWIyYU1oWjJMTUtiY3ZNMTdUWkQwekg3d3lQSUFJbFJBZTBzcTZocERtTFFWNGZHX0tMM2hkUWczX0xHMWJBZmNaa0pSTUIxWFdJM1hMeW51bEhWQTRsdkVRLUxjanlCeG1R?oc=5",
+      "title": "亚马逊推出免费AI编程工具Ergo，与其投资的Anthropic展开竞争 - CoinDesk",
+      "summary": "亚马逊推出免费AI编程工具Ergo，与其投资的Anthropic展开竞争 CoinDesk",
+      "source": "CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQUhRaWxXanBBSzFLdHFXZUlXWTFwaXpmaVRDUjlZNEZJY1N1NUVVdHNLT09VUWo4RHF2QzJjWm9kbVFIZHNhY0ZyX1o5cENvOUgxemJuSEg4VVlTNWY2RVZicEdVOHJMNWIyYU1oWjJMTUtiY3ZNMTdUWkQwekg3d3lQSUFJbFJBZTBzcTZocERtTFFWNGZHX0tMM2hkUWczX0xHMWJBZmNaa0pSTUIxWFdJM1hMeW51bEhWQTRsdkVRLUxjanlCeG1R?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "auto_china",
+      "source_type": "",
+      "topic_tags": [
+        "coding"
+      ],
+      "event_signature": {
+        "entities": [
+          "amazon",
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "coding"
         ]
       },
       "seen_count": 1
