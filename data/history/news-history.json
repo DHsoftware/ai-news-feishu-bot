@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:30:54.040318+08:00",
+  "updated_at": "2026-12-04T18:39:31.728836+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5654,7 +5654,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-03",
@@ -5720,7 +5720,7 @@
           "official_report"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-03",
@@ -5787,6 +5787,80 @@
         ],
         "topics": [
           "coding"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03",
+      "canonical_key": "containing ai agents with honeytokens",
+      "normalized_title": "containing ai agents with honeytokens",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+      "title": "Containing AI agents with honeytokens - Anthropic",
+      "summary": "Containing AI agents with honeytokens Anthropic",
+      "source": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "company_research",
+        "official_report"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "company_research",
+          "official_report"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03",
+      "canonical_key": "palladyne ai tests autonomous collaboration of 300 drones in simulation",
+      "normalized_title": "palladyne ai tests autonomous collaboration of 300 drones in simulation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUlTTFpoMFNpQVQ0bUNXeGFWdzRuWk5LWWZvQzBNZXNMaVhXT1lXQlBMck83QW1ONG9KenVxbDVnVUlXWWJaLTJUMHlKalUtOFRydnNFcDBDWi1ZRVA2ejhGYlVpaGtkdUNKZkgtY3dFQVVNVDBqajIzZ2tuWkdHSno3dUlVTEVSWGJwWDc5ekJRVG1odmZpazFzcjd5MTk3OGVyd29IYWI5NFEwNGVrQ1pLQTRjcGFPTWJjQ1ZSWU5nOENmLXd3?oc=5",
+      "title": "Palladyne AI tests autonomous collaboration of 300 drones in simulation - Robotics & Automation News",
+      "summary": "Palladyne AI tests autonomous collaboration of 300 drones in simulation Robotics & Automation News",
+      "source": "Robotics & Automation News",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUlTTFpoMFNpQVQ0bUNXeGFWdzRuWk5LWWZvQzBNZXNMaVhXT1lXQlBMck83QW1ONG9KenVxbDVnVUlXWWJaLTJUMHlKalUtOFRydnNFcDBDWi1ZRVA2ejhGYlVpaGtkdUNKZkgtY3dFQVVNVDBqajIzZ2tuWkdHSno3dUlVTEVSWGJwWDc5ekJRVG1odmZpazFzcjd5MTk3OGVyd29IYWI5NFEwNGVrQ1pLQTRjcGFPTWJjQ1ZSWU5nOENmLXd3?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "robotics",
+        "simulation_optimization"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "robotics",
+          "simulation_optimization"
         ]
       },
       "seen_count": 1
