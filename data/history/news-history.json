@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:54:38.950119+08:00",
+  "updated_at": "2026-12-05T11:37:29.340683+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5748,7 +5748,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-04",
@@ -5787,7 +5787,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-04",
@@ -5825,7 +5825,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-04",
@@ -5863,7 +5863,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-04",
@@ -5892,7 +5892,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     }
   ]
 }
