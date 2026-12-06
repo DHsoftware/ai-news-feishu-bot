@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:37:29.340683+08:00",
+  "updated_at": "2026-12-06T10:20:38.384456+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -41,47 +41,6 @@
       "seen_count": 5
     },
     {
-      "first_seen_date": "2026-11-03",
-      "last_seen_date": "2026-11-04",
-      "canonical_key": "n8n 开源 ai 工作流自动化革命 全面评测",
-      "normalized_title": "n8n 开源 ai 工作流自动化革命 全面评测",
-      "normalized_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0NFV3Rlc094SmNTUHpkMWxYcnl3cmpXbGEwTWQtc2lNUmVOZ2VJT09lZjk1c1pUeXFRWWI5MGNad1FfdHJFWHplWVVBaEh1YllKeUxGdXJlVVNrdjE4Um8teENwczBuNWVvY1dNeXV6dWNmS0RMLUsyZzFMak1tNEJLaVV6cnd4ME9ZbW5WYnE0MnQza01R?oc=5",
-      "title": "n8n：开源 AI 工作流自动化革命——全面评测。 - quasa.io",
-      "summary": "n8n：开源 AI 工作流自动化革命——全面评测。 quasa.io",
-      "source": "quasa.io",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0NFV3Rlc094SmNTUHpkMWxYcnl3cmpXbGEwTWQtc2lNUmVOZ2VJT09lZjk1c1pUeXFRWWI5MGNad1FfdHJFWHplWVVBaEh1YllKeUxGdXJlVVNrdjE4Um8teENwczBuNWVvY1dNeXV6dWNmS0RMLUsyZzFMak1tNEJLaVV6cnd4ME9ZbW5WYnE0MnQza01R?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "opensource",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "opensource",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
       "first_seen_date": "2026-11-04",
       "last_seen_date": "2026-11-05",
       "canonical_key": "use nvidia nemo to turn agent failures into tests and harness fixes",
@@ -119,163 +78,6 @@
         ]
       },
       "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-04",
-      "last_seen_date": "2026-11-04",
-      "canonical_key": "cities worldwide build and scale ai services with nvidia physical and agentic ai",
-      "normalized_title": "cities worldwide build and scale ai services with nvidia physical and agentic ai",
-      "normalized_link": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications",
-      "title": "Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI",
-      "summary": "Cities generate enormous amounts of data from cameras, sensors and operational systems, but turning it into useful action — for planning, maintenance and public services — remains a challenge. Physical and agentic AI offer new ways to close that gap, from digital twins for infrastructure planning t…",
-      "source": "NVIDIA Blog",
-      "link": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_research",
-        "company_research",
-        "digital_twin",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "partnership",
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_research",
-          "company_research",
-          "digital_twin",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-04",
-      "last_seen_date": "2026-11-04",
-      "canonical_key": "智能体身份注册与解析平台在乌镇发布 蚂蚁参与首批运行平台建设",
-      "normalized_title": "智能体身份注册与解析平台在乌镇发布 蚂蚁参与首批运行平台建设",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ldFhyVVVRTlNmWHlGT1Vmam1MYVBhczJhR25FTkFSSFYxekVDN2JyRXNMaUN5SXgxdGNpUDVTZ2stMVRKb2FWQVRSTGItNG03?oc=5",
-      "title": "智能体身份注册与解析平台在乌镇发布，蚂蚁参与首批运行平台建设 - 凤凰网财经",
-      "summary": "智能体身份注册与解析平台在乌镇发布，蚂蚁参与首批运行平台建设 凤凰网财经 中国信通院、华为、腾讯、阿里等联合发布公约：共同抵制利用智能体实施算法压榨、黑灰产等行为 ThePaper.cn 《智能体发展自律公约》发布 促进行业规范与发展 中华网",
-      "source": "凤凰网财经",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ldFhyVVVRTlNmWHlGT1Vmam1MYVBhczJhR25FTkFSSFYxekVDN2JyRXNMaUN5SXgxdGNpUDVTZ2stMVRKb2FWQVRSTGItNG03?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research"
-      ],
-      "event_signature": {
-        "entities": [
-          "huawei"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-04",
-      "last_seen_date": "2026-11-04",
-      "canonical_key": "meta acquires ai coding startup conductor",
-      "normalized_title": "meta acquires ai coding startup conductor",
-      "normalized_link": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor",
-      "title": "Meta acquires AI coding startup Conductor",
-      "summary": "The startup allows software engineers to deploy teams of agents to work on various aspects of a project simultaneously.",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "coding"
-      ],
-      "event_signature": {
-        "entities": [
-          "meta"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "coding"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-04",
-      "last_seen_date": "2026-11-04",
-      "canonical_key": "中国信通院 华为 腾讯 阿里等联合发布公约 共同抵制利用智能体实施算法压榨 黑灰产等行为",
-      "normalized_title": "中国信通院 华为 腾讯 阿里等联合发布公约 共同抵制利用智能体实施算法压榨 黑灰产等行为",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNQndtN0RQaGVIRkRYck9oWDd3SnNBM1k4TWc4S01Wd1FQVlB1WGZaU1FCcVJ0YWR2S0w2X2xpemtKMXdJV0NWcHRyRDl2YW0xSDIxTVdPUGgzZlliQk00VQ?oc=5",
-      "title": "中国信通院、华为、腾讯、阿里等联合发布公约：共同抵制利用智能体实施算法压榨、黑灰产等行为 - ThePaper.cn",
-      "summary": "中国信通院、华为、腾讯、阿里等联合发布公约：共同抵制利用智能体实施算法压榨、黑灰产等行为 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNQndtN0RQaGVIRkRYck9oWDd3SnNBM1k4TWc4S01Wd1FQVlB1WGZaU1FCcVJ0YWR2S0w2X2xpemtKMXdJV0NWcHRyRDl2YW0xSDIxTVdPUGgzZlliQk00VQ?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research"
-      ],
-      "event_signature": {
-        "entities": [
-          "huawei"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-11-05",
@@ -5893,6 +5695,189 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05",
+      "canonical_key": "continuous process level evaluation for evolving enterprise ai agent skills for neurips 2026",
+      "normalized_title": "continuous process level evaluation for evolving enterprise ai agent skills for neurips 2026",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTQ5TjlKMkRzZ2cyMEFpT0h2WmdhUDVueUtuRGozN2Z3VDR0NGdtcmxuU2syZ1pPYUphN21IZHNESTRKWGJWYkNEdzVvN0FzRVZVNzhCRERqZGJzNEZDRjQ3QjVnR2pZc2tXYm9jSVlBYWtZWndWV3pKamdYY0dPa2o4UzU0bVRYZWsxQXB5NW9tdHpyRXVFcS1UcjBzTHpiZk84OXpJWnZXcElVTlJ0V2VGaw?oc=5",
+      "title": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills for NeurIPS 2026 - IBM Research",
+      "summary": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills for NeurIPS 2026 IBM Research",
+      "source": "IBM Research",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTQ5TjlKMkRzZ2cyMEFpT0h2WmdhUDVueUtuRGozN2Z3VDR0NGdtcmxuU2syZ1pPYUphN21IZHNESTRKWGJWYkNEdzVvN0FzRVZVNzhCRERqZGJzNEZDRjQ3QjVnR2pZc2tXYm9jSVlBYWtZWndWV3pKamdYY0dPa2o4UzU0bVRYZWsxQXB5NW9tdHpyRXVFcS1UcjBzTHpiZk84OXpJWnZXcElVTlJ0V2VGaw?oc=5",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "company_research",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "company_research",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05",
+      "canonical_key": "factory ai software engineering agents code generation workflow automation",
+      "normalized_title": "factory ai software engineering agents code generation workflow automation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOFdnWmxHRnVXWUhyQVpJNGJ5ajg2WFZUT2o5bGVoZHZ1b0JVR0diTkJ1aXUzZHNTc3hvSVRlSlpOQjY1M0o4X3V5V3FTTHA0M2VoMml3a0poT0M4M2hFSnJleU9sT2pMWWVfc3B5M3pEWlRzb09sRl9IY2NpN3dveXhHZmhLYTBzZU1RNjZIdEItUjRDaXFsQk9fdThydw?oc=5",
+      "title": "Factory – AI Software Engineering Agents, Code Generation & Workflow Automation - Quasa.io",
+      "summary": "Factory – AI Software Engineering Agents, Code Generation & Workflow Automation Quasa.io",
+      "source": "Quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOFdnWmxHRnVXWUhyQVpJNGJ5ajg2WFZUT2o5bGVoZHZ1b0JVR0diTkJ1aXUzZHNTc3hvSVRlSlpOQjY1M0o4X3V5V3FTTHA0M2VoMml3a0poT0M4M2hFSnJleU9sT2pMWWVfc3B5M3pEWlRzb09sRl9IY2NpN3dveXhHZmhLYTBzZU1RNjZIdEItUjRDaXFsQk9fdThydw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "coding",
+        "coding_agent",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "coding",
+          "coding_agent",
+          "org_productivity",
+          "software_engineering",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05",
+      "canonical_key": "how nvidia nim tuning delivers 2x throughput for open models",
+      "normalized_title": "how nvidia nim tuning delivers 2x throughput for open models",
+      "normalized_link": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,... When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible ch…",
+      "source": "NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "category": "官方研究",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "ai_research",
+        "chip",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "production",
+          "release"
+        ],
+        "topics": [
+          "ai_research",
+          "chip",
+          "company_research",
+          "inference",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05",
+      "canonical_key": "nvidia researchers find gpt 6 astra agent tops existing methods in 15 of 16 benchmarks",
+      "normalized_title": "nvidia researchers find gpt 6 astra agent tops existing methods in 15 of 16 benchmarks",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BWDdpUHhpUDJYWm5lclcwcjByYXpyQkJ4WUY5TERqQUUwWnNqZnJ5elBWSUJlQzN3eDc2VkNQMEs4MVd0ME5NVllOcnlpQXo4d1NpSWxWMFA2VXh0QW5HbFN0S3dzbThZUmdSWWVfM2I1YXhoQzJmSFZ3?oc=5",
+      "title": "Nvidia researchers find GPT-6 Astra agent tops existing methods in 15 of 16 benchmarks - Crypto Briefing",
+      "summary": "Nvidia researchers find GPT-6 Astra agent tops existing methods in 15 of 16 benchmarks Crypto Briefing",
+      "source": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BWDdpUHhpUDJYWm5lclcwcjByYXpyQkJ4WUY5TERqQUUwWnNqZnJ5elBWSUJlQzN3eDc2VkNQMEs4MVd0ME5NVllOcnlpQXo4d1NpSWxWMFA2VXh0QW5HbFN0S3dzbThZUmdSWWVfM2I1YXhoQzJmSFZ3?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "benchmark",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "benchmark",
+          "coding",
+          "coding_agent",
+          "model_capability"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05",
+      "canonical_key": "the bitter lesson for agent memory",
+      "normalized_title": "the bitter lesson for agent memory",
+      "normalized_link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "The bitter lesson for agent memory",
+      "summary": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
+      "source": "Hacker News",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "benchmark",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "benchmark",
+          "research"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
