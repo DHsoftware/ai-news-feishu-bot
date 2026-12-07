@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:11:45.522511+08:00",
+  "updated_at": "2026-12-07T10:33:25.105046+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -39,179 +39,6 @@
         ]
       },
       "seen_count": 5
-    },
-    {
-      "first_seen_date": "2026-11-04",
-      "last_seen_date": "2026-11-05",
-      "canonical_key": "use nvidia nemo to turn agent failures into tests and harness fixes",
-      "normalized_title": "use nvidia nemo to turn agent failures into tests and harness fixes",
-      "normalized_link": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes",
-      "title": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
-      "summary": "Turn production evidence into prioritized issues and custom evaluations that help you improve prompts, tools, models, memory, skills, and harness code. When you... Turn production evidence into prioritized issues and custom evaluations that help you improve prompts, tools, models, memory, skills, a…",
-      "source": "NVIDIA Technical Blog",
-      "link": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "benchmark",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "production"
-        ],
-        "topics": [
-          "agent",
-          "ai_research",
-          "benchmark",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-11-05",
-      "canonical_key": "uipath named a leader in everest group s 2026 agentic process automation platform and full suite apap peak matrix assessments",
-      "normalized_title": "uipath named a leader in everest group s 2026 agentic process automation platform and full suite apap peak matrix assessments",
-      "normalized_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGMyZnRZX3lydWxMRWhsRVNYUVIzWENuSF9wRFMxNW1aNnVyUjl4OWFNSlFJdXVkNTNaRDZmaGlrRjdndENFdGJldVFGdW1Jam50OGVrclZKYi0wRnRrS3VDeU5MSXhHQWJ4blBoU0F6LWd1aDR6VzhUUTVHZWYtQ1NaYWxNVUpYcXZ5ckFWNUhBUXg0NXppcUVIdVBlZlE?oc=5",
-      "title": "UiPath Named a Leader in Everest Group's 2026 Agentic Process Automation Platform and Full Suite APAP PEAK Matrix® Assessments - Yahoo Finance",
-      "summary": "UiPath Named a Leader in Everest Group's 2026 Agentic Process Automation Platform and Full Suite APAP PEAK Matrix® Assessments Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGMyZnRZX3lydWxMRWhsRVNYUVIzWENuSF9wRFMxNW1aNnVyUjl4OWFNSlFJdXVkNTNaRDZmaGlrRjdndENFdGJldVFGdW1Jam50OGVrclZKYi0wRnRrS3VDeU5MSXhHQWJ4blBoU0F6LWd1aDR6VzhUUTVHZWYtQ1NaYWxNVUpYcXZ5ckFWNUhBUXg0NXppcUVIdVBlZlE?oc=5",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-11-05",
-      "canonical_key": "48v fpa slashes thermal losses when powering ai",
-      "normalized_title": "48v fpa slashes thermal losses when powering ai",
-      "normalized_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2d4bGEyZFVOOUl3Vzc5VHpMUW9CZ3ZkalNkUG9xQVZxLWFkMUxZWnl6Q243WmtVdjBCMWlRY0tVVzlUVVRPc05GMlRaYWxTRFIxQk9BZUdPTWlUeXliWGRHMjN1TnVDdV9mRk13WmgwRFczQmVlYVo4eF92NVlNLW9xWjZ5U2kyeVNIZW8yN2lIQm16Q2ZpSTZrY25uTW00a2x6Z1hVOUg3WDNOYzh5c014amFNNUhDWFlXMlRZUnd0VC1tQ29Uenc4dVAwdw?oc=5",
-      "title": "48V FPA slashes thermal losses when powering AI - Vicor Corporation",
-      "summary": "48V FPA slashes thermal losses when powering AI Vicor Corporation",
-      "source": "Vicor Corporation",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2d4bGEyZFVOOUl3Vzc5VHpMUW9CZ3ZkalNkUG9xQVZxLWFkMUxZWnl6Q243WmtVdjBCMWlRY0tVVzlUVVRPc05GMlRaYWxTRFIxQk9BZUdPTWlUeXliWGRHMjN1TnVDdV9mRk13WmgwRFczQmVlYVo4eF92NVlNLW9xWjZ5U2kyeVNIZW8yN2lIQm16Q2ZpSTZrY25uTW00a2x6Z1hVOUg3WDNOYzh5c014amFNNUhDWFlXMlRZUnd0VC1tQ29Uenc4dVAwdw?oc=5",
-      "category": "功率电子",
-      "region": "global",
-      "source_group": "technical_report",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "company_research",
-        "power_electronics",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "company_research",
-          "power_electronics",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-11-05",
-      "canonical_key": "claude code 产品负责人 cut wu 官宣加入 openai",
-      "normalized_title": "claude code 产品负责人 cut wu 官宣加入 openai",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VmhSQWRZZU1PWkdLTXJ2anJKdUl6ZUF3LXNqNVdIWjZFRzBKRDB4M25sUkFNc1o1eXZ5OVBHMjBuSExybW0zUExCMzlFenVpeWprZDdCejE1SllfRlE?oc=5",
-      "title": "Claude Code 产品负责人 Cut Wu 官宣加入 OpenAI - InfoQ.cn",
-      "summary": "Claude Code 产品负责人 Cut Wu 官宣加入 OpenAI InfoQ.cn",
-      "source": "InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VmhSQWRZZU1PWkdLTXJ2anJKdUl6ZUF3LXNqNVdIWjZFRzBKRDB4M25sUkFNc1o1eXZ5OVBHMjBuSExybW0zUExCMzlFenVpeWprZDdCejE1SllfRlE?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [
-          "claude_code"
-        ],
-        "actions": [],
-        "topics": [
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-11-05",
-      "canonical_key": "openai adds gif creation to chatgpt in images 2 6 update",
-      "normalized_title": "openai adds gif creation to chatgpt in images 2 6 update",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJaFJyTjVZOUtlTEdqY0FXYjZKNGVfdEpFcnFqQjhfLXJqX1lDbUJPMFZYYW56eVhnVFZKZHBnR25MT3dtWmVfUDJ0dnBUYmpTcEJ1X19aSUsxajQ?oc=5",
-      "title": "OpenAI Adds GIF Creation to ChatGPT in Images 2.6 Update - www.tokenpost.com",
-      "summary": "OpenAI Adds GIF Creation to ChatGPT in Images 2.6 Update www.tokenpost.com",
-      "source": "www.tokenpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJaFJyTjVZOUtlTEdqY0FXYjZKNGVfdEpFcnFqQjhfLXJqX1lDbUJPMFZYYW56eVhnVFZKZHBnR25MT3dtWmVfUDJ0dnBUYmpTcEJ1X19aSUsxajQ?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [
-          "update"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-06",
@@ -5950,6 +5777,172 @@
           "ai_agent",
           "coding",
           "coding_agent",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06",
+      "canonical_key": "google at neurips 2026 sydney",
+      "normalized_title": "google at neurips 2026 sydney",
+      "normalized_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTRScE1iX2s1bHFUYzhzZHgyRjZXWWRMcC16cDZJWjYzY0RQRjh6d3pFdmlsMEpvRHFRWnhoaWEzb0VQdS1UM1E3a3lQb1hXRjBvX3B4a0d4MkNlazVnMmZIR1dsT2xUTmY5TjB6MEpndXZyQjZqMXM5MUpJYU1TVVFXdw?oc=5",
+      "title": "Google at NeurIPS 2026 - Sydney - Google Research",
+      "summary": "Google at NeurIPS 2026 - Sydney Google Research",
+      "source": "Google Research",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTRScE1iX2s1bHFUYzhzZHgyRjZXWWRMcC16cDZJWjYzY0RQRjh6d3pFdmlsMEpvRHFRWnhoaWEzb0VQdS1UM1E3a3lQb1hXRjBvX3B4a0d4MkNlazVnMmZIR1dsT2xUTmY5TjB6MEpndXZyQjZqMXM5MUpJYU1TVVFXdw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_research",
+        "coding_agent",
+        "company_research",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [
+          "google"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_research",
+          "coding_agent",
+          "company_research",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06",
+      "canonical_key": "ai编程提效边界 从代码生成到软件交付的信息论视角",
+      "normalized_title": "ai编程提效边界 从代码生成到软件交付的信息论视角",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMkpoMUxNSVpwdGVEZ1pOdmZNS1FqSDR1Z1kybzhNZVNJdDJNc2Nla1pUNkFlOW5LR2Rza0d4QUY5YzN3WmpyX2NJUzBFZFlBd1VoZVNhdWNsY2RGaU9z?oc=5",
+      "title": "AI编程提效边界：从代码生成到软件交付的信息论视角 - CSDN",
+      "summary": "AI编程提效边界：从代码生成到软件交付的信息论视角 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMkpoMUxNSVpwdGVEZ1pOdmZNS1FqSDR1Z1kybzhNZVNJdDJNc2Nla1pUNkFlOW5LR2Rza0d4QUY5YzN3WmpyX2NJUzBFZFlBd1VoZVNhdWNsY2RGaU9z?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_transformation",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06",
+      "canonical_key": "apple could build an app store for ai agents",
+      "normalized_title": "apple could build an app store for ai agents",
+      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "apple"
+        ],
+        "products": [],
+        "actions": [
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06",
+      "canonical_key": "pebble s 75 ring puts ai agents at your fingertips",
+      "normalized_title": "pebble s 75 ring puts ai agents at your fingertips",
+      "normalized_link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06",
+      "canonical_key": "openai and anthropic found weaknesses in internet cryptography",
+      "normalized_title": "openai and anthropic found weaknesses in internet cryptography",
+      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to th…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "category": "全球AI",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic",
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
           "security"
         ]
       },

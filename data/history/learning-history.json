@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:11:45.522511+08:00",
+  "updated_at": "2026-12-07T10:33:25.105046+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -41,7 +41,7 @@
     },
     {
       "first_seen_date": "2026-06-09",
-      "last_seen_date": "2026-11-21",
+      "last_seen_date": "2026-12-06",
       "canonical_key": "guardrails and human review",
       "normalized_title": "guardrails and human review",
       "normalized_link": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals",
@@ -81,7 +81,7 @@
           "safety"
         ]
       },
-      "seen_count": 24
+      "seen_count": 25
     },
     {
       "first_seen_date": "2026-06-11",
