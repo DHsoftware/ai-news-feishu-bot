@@ -1,15 +1,15 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-07T10:33:25.105046+08:00",
+  "generated_at": "2026-12-07T11:24:07.535188+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 228,
-    "failed_count": 2,
+    "success_count": 222,
+    "failed_count": 8,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 213
+    "china_success_count": 207
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -34,11 +34,11 @@
     "similarity_threshold": 0.82,
     "history_size_before": 164,
     "history_size_after": 164,
-    "history_duplicate_count": 9
+    "history_duplicate_count": 10
   },
-  "raw_item_count": 5200,
-  "deduped_item_count": 3895,
-  "filtered_item_count": 172,
+  "raw_item_count": 5049,
+  "deduped_item_count": 3772,
+  "filtered_item_count": 159,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -186,14 +186,14 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 1305,
-    "history_duplicate": 9,
-    "weak_relevance": 115,
+    "duplicate": 1277,
+    "history_duplicate": 10,
+    "weak_relevance": 120,
     "same_source_limit": 0,
     "china_limit": 0,
     "auto_china_limit": 0,
-    "old_news": 3608,
-    "same_entity_limit": 218,
+    "old_news": 3493,
+    "same_entity_limit": 190,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,
