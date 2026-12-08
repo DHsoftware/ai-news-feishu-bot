@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:24:07.535188+08:00",
+  "updated_at": "2026-12-08T15:06:43.509403+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -39,80 +39,6 @@
         ]
       },
       "seen_count": 5
-    },
-    {
-      "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-06",
-      "canonical_key": "measuring how ai agents handle everyday wet",
-      "normalized_title": "measuring how ai agents handle everyday wet",
-      "normalized_link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_research",
-        "benchmark",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_research",
-          "benchmark",
-          "company_research",
-          "official_report"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-06",
-      "canonical_key": "true to accelerate ai deployment across network operations and business functions in 2027",
-      "normalized_title": "true to accelerate ai deployment across network operations and business functions in 2027",
-      "normalized_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaUZ3MGxlREktVXJvdDF2UUZrQTJjR0VyQWZkU25scW81VTZ4RlcyNk9yMlEtUUN2dnBXalhhU1VPSG1jd2J5YWFrVU82aEk4UDMwNUdiSDhLUjl6S2F4alZ3SVkwWmRFNHZPTTRNR3VoUHBsNXM1RHZTdjZhbEhVbDYydUJRVDJsYnQtZnpOcFR2d0lXTjFfZy1MdWJsOHFYTzZDZ0NsNjN4RDItVDVhT1JENG5xaVUzMnlkbUg5bFp3RHBTc2xzQmpZV2s?oc=5",
-      "title": "True to accelerate AI deployment across network operations and business functions in 2027 - Telecompaper",
-      "summary": "True to accelerate AI deployment across network operations and business functions in 2027 Telecompaper",
-      "source": "Telecompaper",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaUZ3MGxlREktVXJvdDF2UUZrQTJjR0VyQWZkU25scW81VTZ4RlcyNk9yMlEtUUN2dnBXalhhU1VPSG1jd2J5YWFrVU82aEk4UDMwNUdiSDhLUjl6S2F4alZ3SVkwWmRFNHZPTTRNR3VoUHBsNXM1RHZTdjZhbEhVbDYydUJRVDJsYnQtZnpOcFR2d0lXTjFfZy1MdWJsOHFYTzZDZ0NsNjN4RDItVDVhT1JENG5xaVUzMnlkbUg5bFp3RHBTc2xzQmpZV2s?oc=5",
-      "category": "AI组织提效",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "org_productivity",
-        "research",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "org_productivity",
-          "research",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-06",
@@ -199,39 +125,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-06",
-      "canonical_key": "离职消息公布仅一天 claude code前负责人cat wu宣布加盟openai",
-      "normalized_title": "离职消息公布仅一天 claude code前负责人cat wu宣布加盟openai",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tUk5oRlBTeW9IWTBwaWpvbjBMV0cyZnNsZmdiU2hYQmRPQkhJMDlGaEN4UklQVjBlc1lPWUJrODhsQzFfSk42RmVhR0I3dHNaUWc?oc=5",
-      "title": "离职消息公布仅一天，Claude Code前负责人Cat Wu宣布加盟OpenAI - 凤凰网",
-      "summary": "离职消息公布仅一天，Claude Code前负责人Cat Wu宣布加盟OpenAI 凤凰网",
-      "source": "凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tUk5oRlBTeW9IWTBwaWpvbjBMV0cyZnNsZmdiU2hYQmRPQkhJMDlGaEN4UklQVjBlc1lPWUJrODhsQzFfSk42RmVhR0I3dHNaUWc?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [
-          "claude_code"
-        ],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-07",
@@ -5947,6 +5840,177 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "can coding agents accelerate social science",
+      "normalized_title": "can coding agents accelerate social science",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "title": "Can coding agents accelerate social science? - Anthropic",
+      "summary": "Can coding agents accelerate social science? Anthropic",
+      "source": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "coding_agent",
+        "company_research",
+        "official_report"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "coding_agent",
+          "company_research",
+          "official_report"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "rockwell automation advances industrial ai with offline agents secure runtimes and edge based code generation",
+      "normalized_title": "rockwell automation advances industrial ai with offline agents secure runtimes and edge based code generation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMlpZRlAxcURubXdMVHlrQU5Nam85cVlsLTRJLVRuQXdjWTFuSWFnY0Z5dE1ncFE2aU5ISDlad0MtMmpLc2NuaXdpU2Z5VGlrU3BaYXh3QkJmaTJMNzJNUFdXWlUyMENQUG16N3ZuNzVMeEUzb09vNE50cDhNSnY5S1VBVE5jR2FSWHZjVFZBMlVsRHZOM3FFdlluR2lONVVHUXhVSm1aT2ZvRlNtOVlLQmNGNUwyMTNLVzY4c3lSM1A0Y3A0dXkyZ2hJbHl3SGx4UzdyOV9TMmpHdw?oc=5",
+      "title": "Rockwell Automation advances industrial AI with offline agents, secure runtimes and edge-based code generation - Industrial Cyber",
+      "summary": "Rockwell Automation advances industrial AI with offline agents, secure runtimes and edge-based code generation Industrial Cyber",
+      "source": "Industrial Cyber",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMlpZRlAxcURubXdMVHlrQU5Nam85cVlsLTRJLVRuQXdjWTFuSWFnY0Z5dE1ncFE2aU5ISDlad0MtMmpLc2NuaXdpU2Z5VGlrU3BaYXh3QkJmaTJMNzJNUFdXWlUyMENQUG16N3ZuNzVMeEUzb09vNE50cDhNSnY5S1VBVE5jR2FSWHZjVFZBMlVsRHZOM3FFdlluR2lONVVHUXhVSm1aT2ZvRlNtOVlLQmNGNUwyMTNLVzY4c3lSM1A0Y3A0dXkyZ2hJbHl3SGx4UzdyOV9TMmpHdw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "ai security framework detects intrusions with 97 accuracy in benchmark tests",
+      "normalized_title": "ai security framework detects intrusions with 97 accuracy in benchmark tests",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDhYdmw0aTlTRGc3YW02VzB5NEdUS1JkTjAzTEswbkpKRG85MTRNRzJkRDZYd2dCb0hxR1RJV1pzbTdwWlFINDZ0YUx0d09GR2o5eFJjby1CN0VjZUJieVpwbFIycWt3Z3llUS1od05TWGlvbUlPU1E0Z0xFOFRIc1lvQlpqdm9NdmNObk9GcUJ5VndKZ2JuMVFXN3QycjNqcXlV?oc=5",
+      "title": "AI security framework detects intrusions with 97% accuracy in benchmark tests - Bioengineer.org",
+      "summary": "AI security framework detects intrusions with 97% accuracy in benchmark tests Bioengineer.org",
+      "source": "Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDhYdmw0aTlTRGc3YW02VzB5NEdUS1JkTjAzTEswbkpKRG85MTRNRzJkRDZYd2dCb0hxR1RJV1pzbTdwWlFINDZ0YUx0d09GR2o5eFJjby1CN0VjZUJieVpwbFIycWt3Z3llUS1od05TWGlvbUlPU1E0Z0xFOFRIc1lvQlpqdm9NdmNObk9GcUJ5VndKZ2JuMVFXN3QycjNqcXlV?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "benchmark",
+        "dcdc",
+        "obc",
+        "power_electronics",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "benchmark",
+          "dcdc",
+          "obc",
+          "power_electronics",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "openai研究员辞职刷屏 ai正把人类关进动物园",
+      "normalized_title": "openai研究员辞职刷屏 ai正把人类关进动物园",
+      "normalized_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DNXV4cjlOUTVCVU81cTBUQ2stUHV2MGxxcmQ2dnhVWjFidHdKdGprNWtCUTlEM2J2NWxPT2FYbEtZTHlYMzlEUGVsY0pRYVBrWmZMOHVISm1yUTFjZmJfbDRFTkxMcF9VLTBhT0hQekF6Zw?oc=5",
+      "title": "OpenAI研究员辞职刷屏：AI正把人类关进动物园！ - ThePaper.cn",
+      "summary": "OpenAI研究员辞职刷屏：AI正把人类关进动物园！ ThePaper.cn",
+      "source": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DNXV4cjlOUTVCVU81cTBUQ2stUHV2MGxxcmQ2dnhVWjFidHdKdGprNWtCUTlEM2J2NWxPT2FYbEtZTHlYMzlEUGVsY0pRYVBrWmZMOHVISm1yUTFjZmJfbDRFTkxMcF9VLTBhT0hQekF6Zw?oc=5",
+      "category": "研究论文",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "research"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "build tool calling parsers in rust with ai agents",
+      "normalized_title": "build tool calling parsers in rust with ai agents",
+      "normalized_link": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents",
+      "title": "Build Tool-Calling Parsers in Rust with AI Agents",
+      "summary": "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received... A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser tu…",
+      "source": "NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "company_research",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
