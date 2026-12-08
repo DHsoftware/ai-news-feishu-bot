@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:06:43.509403+08:00",
+  "updated_at": "2026-12-08T15:39:21.545385+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5876,7 +5876,7 @@
           "official_report"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-07",
@@ -5946,7 +5946,7 @@
           "security"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-07",
@@ -5975,7 +5975,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-07",
@@ -6008,6 +6008,75 @@
           "ai_research",
           "company_research",
           "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "tencent cloud enterprise and omdia jointly release white paper on telco cloud and ai transformation",
+      "normalized_title": "tencent cloud enterprise and omdia jointly release white paper on telco cloud and ai transformation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWZNMFhMWGhZTDluenJiNjZmRmhlM3hPRVZXV2ZoWURSRFpxamFZOGJ6MzQxMzZyMGVRTFZPaUpCc0MyWVhwdm5BaTJqV3o5cFRKNVNlX1dSNnAtZ3lWajJvS2FNank4ZnlJRXJNYTVCdVE1MUxod2lKTjJUYjk2alk4R3RVS3VQd3QwY3p5d1JQNXNZcU5QRzkwQTNZNmNNMjVaTUlzTml3RnRsbThWMWozSFh4UWJDcmFCX291bHFyZXJNTmdoWW5JVEZJNkoxOU1Ibl9R?oc=5",
+      "title": "Tencent Cloud Enterprise and Omdia Jointly Release White Paper on Telco Cloud and AI Transformation - AiThority",
+      "summary": "Tencent Cloud Enterprise and Omdia Jointly Release White Paper on Telco Cloud and AI Transformation AiThority",
+      "source": "AiThority",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWZNMFhMWGhZTDluenJiNjZmRmhlM3hPRVZXV2ZoWURSRFpxamFZOGJ6MzQxMzZyMGVRTFZPaUpCc0MyWVhwdm5BaTJqV3o5cFRKNVNlX1dSNnAtZ3lWajJvS2FNank4ZnlJRXJNYTVCdVE1MUxod2lKTjJUYjk2alk4R3RVS3VQd3QwY3p5d1JQNXNZcU5QRzkwQTNZNmNNMjVaTUlzTml3RnRsbThWMWozSFh4UWJDcmFCX291bHFyZXJNTmdoWW5JVEZJNkoxOU1Ibl9R?oc=5",
+      "category": "AI组织提效",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "cloud",
+        "org_productivity",
+        "research",
+        "whitepaper",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "ai_transformation",
+          "cloud",
+          "cloud_platform",
+          "org_productivity",
+          "research",
+          "whitepaper",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-07",
+      "canonical_key": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
+      "normalized_title": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
+      "normalized_link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "category": "全球AI",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "llm"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "llm"
         ]
       },
       "seen_count": 1
