@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:47:25.827224+08:00",
+  "updated_at": "2026-12-09T14:42:13.592853+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -627,7 +627,7 @@
           "policy_regulation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     }
   ]
 }

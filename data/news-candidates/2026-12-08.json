@@ -1,15 +1,15 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T13:47:25.827224+08:00",
+  "generated_at": "2026-12-09T14:42:13.592853+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 228,
-    "failed_count": 2,
+    "success_count": 221,
+    "failed_count": 9,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 213
+    "china_success_count": 206
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -32,13 +32,13 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 168,
-    "history_size_after": 166,
-    "history_duplicate_count": 53
+    "history_size_before": 166,
+    "history_size_after": 167,
+    "history_duplicate_count": 50
   },
-  "raw_item_count": 5202,
-  "deduped_item_count": 3852,
-  "filtered_item_count": 396,
+  "raw_item_count": 5027,
+  "deduped_item_count": 3699,
+  "filtered_item_count": 378,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -175,40 +175,48 @@
       "selection_reason": "china_quota"
     },
     {
-      "title": "Anthropic也要造机器人？新招聘启事细节透露：或已悄然启动内部自研 - 财联社",
-      "summary": "Anthropic也要造机器人？新招聘启事细节透露：或已悄然启动内部自研 财联社",
+      "title": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务 - 凤凰网科技",
+      "summary": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务 凤凰网科技",
       "summary_source": "rss_description",
       "summary_quality": "low",
-      "published_at": "2026-12-09T09:34:00+08:00",
-      "source": "财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10N3UwTU44enRUVTdZZXF5cWp3ZXVTR0N4aGo4MHpUNW8tNXgzVHRKMERURTBQU0pnNGU0amYtd3d0cFFLMUtDWg?oc=5",
+      "published_at": "2026-12-09T08:07:20+08:00",
+      "source": "凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CbVBLR3JRWnZWQW9rWEhjbjNWREhlVktleVVyZ1V2TmY2eXl2dlJhZnc2ZW9ERXg2Ul83UXJVVnBVZVNYOXZOR3ZPby0?oc=5",
       "language": "zh",
       "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
       "source_quality": "",
       "is_official_source": false,
-      "tags": [],
-      "topic_tags": [
-        "robotics"
+      "tags": [
+        "ai_agent",
+        "agentic_ai",
+        "coding_agent"
       ],
-      "category": "全球AI",
-      "dedupe_key": "anthropic也要造机器人 新招聘启事细节透露 或已悄然启动内部自研",
-      "canonical_key": "anthropic也要造机器人 新招聘启事细节透露 或已悄然启动内部自研",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10N3UwTU44enRUVTdZZXF5cWp3ZXVTR0N4aGo4MHpUNW8tNXgzVHRKMERURTBQU0pnNGU0amYtd3d0cFFLMUtDWg?oc=5",
-      "score": 19,
-      "selection_reason": "auto_china_quota"
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "category": "AI编程工具",
+      "dedupe_key": "openai为dots智能体推出专属邮箱 用户可直接通过邮件派发任务",
+      "canonical_key": "openai为dots智能体推出专属邮箱 用户可直接通过邮件派发任务",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CbVBLR3JRWnZWQW9rWEhjbjNWREhlVktleVVyZ1V2TmY2eXl2dlJhZnc2ZW9ERXg2Ul83UXJVVnBVZVNYOXZOR3ZPby0?oc=5",
+      "score": 58,
+      "selection_reason": "china_quota"
     }
   ],
   "rejected_stats": {
-    "duplicate": 1350,
-    "history_duplicate": 53,
+    "duplicate": 1328,
+    "history_duplicate": 50,
     "weak_relevance": 175,
     "same_source_limit": 0,
     "china_limit": 0,
     "auto_china_limit": 0,
-    "old_news": 3281,
-    "same_entity_limit": 89,
+    "old_news": 3146,
+    "same_entity_limit": 4,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,

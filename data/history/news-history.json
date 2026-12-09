@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:47:25.827224+08:00",
+  "updated_at": "2026-12-09T14:42:13.592853+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5645,7 +5645,7 @@
           "official_report"
         ]
       },
-      "seen_count": 3
+      "seen_count": 4
     },
     {
       "first_seen_date": "2026-12-07",
@@ -5884,7 +5884,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-08",
@@ -5919,7 +5919,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-08",
@@ -5958,7 +5958,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-08",
@@ -5985,6 +5985,45 @@
         "actions": [],
         "topics": [
           "robotics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08",
+      "canonical_key": "openai为dots智能体推出专属邮箱 用户可直接通过邮件派发任务",
+      "normalized_title": "openai为dots智能体推出专属邮箱 用户可直接通过邮件派发任务",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CbVBLR3JRWnZWQW9rWEhjbjNWREhlVktleVVyZ1V2TmY2eXl2dlJhZnc2ZW9ERXg2Ul83UXJVVnBVZVNYOXZOR3ZPby0?oc=5",
+      "title": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务 - 凤凰网科技",
+      "summary": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务 凤凰网科技",
+      "source": "凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CbVBLR3JRWnZWQW9rWEhjbjNWREhlVktleVVyZ1V2TmY2eXl2dlJhZnc2ZW9ERXg2Ul83UXJVVnBVZVNYOXZOR3ZPby0?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
         ]
       },
       "seen_count": 1
