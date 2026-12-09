@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-09T13:47:25.827224+08:00",
+  "timezone": "Asia/Shanghai",
+  "fetch_status": {
+    "source_count": 22,
+    "success_count": 21,
+    "failed_count": 1
+  },
+  "selection_config": {
+    "target_learning_candidate_count": 1,
+    "max_same_source_learning": 1,
+    "max_items_for_llm": 1
+  },
+  "history_dedupe": {
+    "history_path": "data/history/learning-history.json",
+    "dedupe_days": 14,
+    "retention_days": 30,
+    "similarity_threshold": 0.82,
+    "history_size_before": 14,
+    "history_size_after": 15,
+    "history_duplicate_count": 11
+  },
+  "raw_item_count": 70,
+  "deduped_item_count": 26,
+  "filtered_item_count": 2,
+  "curated_item_count": 1,
+  "curated_items": [
+    {
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "summary": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste. In this Startup Spotlight, hear what changed when their agents could complete longer workflows, and why insurance’s “last mile” is everything.",
+      "summary_source": "rss_description",
+      "summary_quality": "medium",
+      "published_at": "2026-12-08T04:26:37+08:00",
+      "source": "OpenAI YouTube",
+      "link": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "language": "en",
+      "region": "global",
+      "source_group": "youtube",
+      "source_type": "official_video",
+      "source_quality": "high",
+      "is_official_source": true,
+      "tags": [
+        "agent",
+        "agent_workflow",
+        "agents_sdk",
+        "cli",
+        "codex",
+        "openai_agents"
+      ],
+      "concept_hint": "Agent Workflow",
+      "score": 57,
+      "canonical_key": "how furtherai builds ai agents for insurance with gpt 6",
+      "dedupe_key": "how furtherai builds ai agents for insurance with gpt 6",
+      "selection_reason": "learning_high_score"
+    }
+  ],
+  "rejected_stats": {
+    "duplicate": 44,
+    "history_duplicate": 11,
+    "same_source_limit": 0,
+    "old_resource": 13,
+    "similar_selected": 0,
+    "google_or_youtube_deprioritized": 0,
+    "low_quality_learning_source": 0
+  }
+}
