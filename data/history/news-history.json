@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:39:09.311243+08:00",
+  "updated_at": "2026-12-10T18:21:21.410028+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5901,7 +5901,7 @@
           "simulation_optimization"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-09",
@@ -5979,7 +5979,7 @@
           "simulation_optimization"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-09",
@@ -6017,7 +6017,7 @@
           "incident"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-09",
@@ -6053,6 +6053,42 @@
           "coding_agent",
           "company_research",
           "technical_blog"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09",
+      "canonical_key": "msft ai is moving into enterprise workflows through contextual copilots agents and hybrid pricing",
+      "normalized_title": "msft ai is moving into enterprise workflows through contextual copilots agents and hybrid pricing",
+      "normalized_link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeC02RWNHYkZtWFBsVGkyNXVDN2Z5d29UUDZrSWJLQnhETDktem5lejFLb1Z5and6QTdIN1I5bmJIYW0tZFBCSG4wR3ZObVBBaC1OSThmVlZwRWV1RzVoa3lBYUVQdmV6UkhZOFRsSW9YbTFyd21LbW9VdGsxM1Foc1lIMmVjcGs0Q1BIZGZDQ1J1YzBsdEk2SEt0dW5hRnQ5S1NNbnNCMFE2NldwSEtnYUJOZ2Uzak51cmNOcHphQ2F2UTJoODh2UU9hVlNuRFpFNlVTYU9RbmFweS1DUUsxM1FrSGpiQ1BhUmVMT1YxbFZNTGx6VzMyV3NHRGxOTndMSnVPSHJyMGRKclVrMktCendn?oc=5",
+      "title": "MSFT: AI is moving into enterprise workflows through contextual copilots, agents and hybrid pricing - TradingView",
+      "summary": "MSFT: AI is moving into enterprise workflows through contextual copilots, agents and hybrid pricing TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeC02RWNHYkZtWFBsVGkyNXVDN2Z5d29UUDZrSWJLQnhETDktem5lejFLb1Z5and6QTdIN1I5bmJIYW0tZFBCSG4wR3ZObVBBaC1OSThmVlZwRWV1RzVoa3lBYUVQdmV6UkhZOFRsSW9YbTFyd21LbW9VdGsxM1Foc1lIMmVjcGs0Q1BIZGZDQ1J1YzBsdEk2SEt0dW5hRnQ5S1NNbnNCMFE2NldwSEtnYUJOZ2Uzak51cmNOcHphQ2F2UTJoODh2UU9hVlNuRFpFNlVTYU9RbmFweS1DUUsxM1FrSGpiQ1BhUmVMT1YxbFZNTGx6VzMyV3NHRGxOTndMSnVPSHJyMGRKclVrMktCendn?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "coding",
+          "enterprise_workflow",
+          "org_productivity",
+          "workflow_automation"
         ]
       },
       "seen_count": 1

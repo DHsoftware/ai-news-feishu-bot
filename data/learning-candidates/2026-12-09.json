@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T17:39:09.311243+08:00",
+  "generated_at": "2026-12-10T18:21:21.410028+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
@@ -17,7 +17,7 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 15,
+    "history_size_before": 14,
     "history_size_after": 14,
     "history_duplicate_count": 11
   },
@@ -31,7 +31,7 @@
       "summary": "Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your terminal, IDE, desktop app, and browser.",
       "summary_source": "page_meta_description",
       "summary_quality": "high",
-      "published_at": "2026-12-10T17:39:09.311243+08:00",
+      "published_at": "2026-12-10T18:21:21.410028+08:00",
       "source": "Anthropic Docs",
       "source_type": "official_doc",
       "source_quality": "high",

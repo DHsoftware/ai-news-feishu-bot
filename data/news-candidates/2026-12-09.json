@@ -1,15 +1,15 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T17:39:09.311243+08:00",
+  "generated_at": "2026-12-10T18:21:21.410028+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 221,
-    "failed_count": 9,
+    "success_count": 222,
+    "failed_count": 8,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 206
+    "china_success_count": 207
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -33,12 +33,12 @@
     "retention_days": 30,
     "similarity_threshold": 0.82,
     "history_size_before": 167,
-    "history_size_after": 167,
-    "history_duplicate_count": 47
+    "history_size_after": 168,
+    "history_duplicate_count": 49
   },
-  "raw_item_count": 5023,
-  "deduped_item_count": 3772,
-  "filtered_item_count": 419,
+  "raw_item_count": 5049,
+  "deduped_item_count": 3782,
+  "filtered_item_count": 425,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -77,13 +77,13 @@
       "selection_reason": "required_agent_or_coding"
     },
     {
-      "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security",
-      "summary": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development Help Net Security",
+      "title": "MSFT: AI is moving into enterprise workflows through contextual copilots, agents and hybrid pricing - TradingView",
+      "summary": "MSFT: AI is moving into enterprise workflows through contextual copilots, agents and hybrid pricing TradingView",
       "summary_source": "rss_description",
       "summary_quality": "medium",
-      "published_at": "2026-12-09T14:30:47+08:00",
-      "source": "Help Net Security",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5",
+      "published_at": "2026-12-10T07:26:41+08:00",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeC02RWNHYkZtWFBsVGkyNXVDN2Z5d29UUDZrSWJLQnhETDktem5lejFLb1Z5and6QTdIN1I5bmJIYW0tZFBCSG4wR3ZObVBBaC1OSThmVlZwRWV1RzVoa3lBYUVQdmV6UkhZOFRsSW9YbTFyd21LbW9VdGsxM1Foc1lIMmVjcGs0Q1BIZGZDQ1J1YzBsdEk2SEt0dW5hRnQ5S1NNbnNCMFE2NldwSEtnYUJOZ2Uzak51cmNOcHphQ2F2UTJoODh2UU9hVlNuRFpFNlVTYU9RbmFweS1DUUsxM1FrSGpiQ1BhUmVMT1YxbFZNTGx6VzMyV3NHRGxOTndMSnVPSHJyMGRKclVrMktCendn?oc=5",
       "language": "en",
       "region": "global",
       "source_group": "ai_productivity",
@@ -98,15 +98,14 @@
       "topic_tags": [
         "agent",
         "ai_transformation",
-        "coding_agent",
+        "coding",
         "org_productivity",
-        "security",
         "workflow_automation"
       ],
       "category": "AI编程工具",
-      "dedupe_key": "product showcase adversa ai aidr platform stops coding agent damage accelerates development",
-      "canonical_key": "product showcase adversa ai aidr platform stops coding agent damage accelerates development",
-      "normalized_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5",
+      "dedupe_key": "msft ai is moving into enterprise workflows through contextual copilots agents and hybrid pricing",
+      "canonical_key": "msft ai is moving into enterprise workflows through contextual copilots agents and hybrid pricing",
+      "normalized_link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeC02RWNHYkZtWFBsVGkyNXVDN2Z5d29UUDZrSWJLQnhETDktem5lejFLb1Z5and6QTdIN1I5bmJIYW0tZFBCSG4wR3ZObVBBaC1OSThmVlZwRWV1RzVoa3lBYUVQdmV6UkhZOFRsSW9YbTFyd21LbW9VdGsxM1Foc1lIMmVjcGs0Q1BIZGZDQ1J1YzBsdEk2SEt0dW5hRnQ5S1NNbnNCMFE2NldwSEtnYUJOZ2Uzak51cmNOcHphQ2F2UTJoODh2UU9hVlNuRFpFNlVTYU9RbmFweS1DUUsxM1FrSGpiQ1BhUmVMT1YxbFZNTGx6VzMyV3NHRGxOTndMSnVPSHJyMGRKclVrMktCendn?oc=5",
       "score": 77,
       "selection_reason": "required_productivity"
     },
@@ -150,7 +149,7 @@
       "summary": "Rockwell Automation将 AI 与累积数十年的一线经验相结合，助力员工更快解决机械故障 Microsoft Source",
       "summary_source": "rss_description",
       "summary_quality": "low",
-      "published_at": "2026-12-10T12:18:21+08:00",
+      "published_at": "2026-12-10T12:18:14+08:00",
       "source": "Microsoft Source",
       "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPM2hpWlNqV3VpN2JnYUNkdHJhMXN4ajBVXzNtWXpFR1Bsamx4a0VNNkxhc2FaZC1vZG12Wjc3QTg2ZFREalQ4OTczOTBDOVRaWkl6M1dYcHhVVGhTVjBFVkRVV29pRzdIbGs4LVEzY01WRmhLWDhqeGlrU0Y5TG1IbWNmNXNZSFVZc1RTc1l5YXNNYjZSN0czWkNjbkc0TU9KNGwtcGdGU25MUUlJa25HUU1ScXpuYllQUmNoa3RXbkwxeThILTRsUjh3TXFxQnNkZGVNTWpZMEs3ZEY0cGVhMUNKTnR5NlN3cmtValdiaXplLWUxT2NCU2E0ak8tOEFqYkZSdUxrNm1Tek1YNlRIVklZMVhPclVzMVBJMk16MWZZb2Z6cXVwVFFMUFh6MmhTZ0hlc0J0VzVaaDFVTFlsOGQ2d3BJc0Zxcjh3UldUX0w5MWlfWFNUWUV5bzVld3JWSHFMUEoyWENNbnpwaEFBT193?oc=5",
       "language": "zh",
@@ -212,14 +211,14 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 1251,
-    "history_duplicate": 47,
-    "weak_relevance": 197,
+    "duplicate": 1267,
+    "history_duplicate": 49,
+    "weak_relevance": 190,
     "same_source_limit": 0,
     "china_limit": 2,
     "auto_china_limit": 0,
-    "old_news": 3156,
-    "same_entity_limit": 144,
+    "old_news": 3167,
+    "same_entity_limit": 146,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,
