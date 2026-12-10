@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:42:13.592853+08:00",
+  "updated_at": "2026-12-10T17:39:09.311243+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -45,173 +45,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-08",
-      "last_seen_date": "2026-11-08",
-      "canonical_key": "apple ceo pushes software chief to speed up ai plans amid fears of falling behind",
-      "normalized_title": "apple ceo pushes software chief to speed up ai plans amid fears of falling behind",
-      "normalized_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVgzUUdLaER1S3VrQ0xSYTM2SXZpQTVuQjYyQlBlWUlhTlJwR0dQZWdHZzh0ZDlydUJBMGpSZjkxTDBfVnFDVFBWeWhVa25Rc202ZS1Ib2tiX2FIalNFbV9TeVdsSHZxR1RvNW5aWXlCSnh2LVphVW5nOFBRTV85ekJoeXZtOHJWd2dfM0tWTW5WWnd1YVhKNXBiNTRldzVnb3RoWC02N1dvRC0tTkcyd3ZMWU1ad1JzZGM4dHYzbmxwa2Fubzdn0gHMAUFVX3lxTE9paE1adm10ZW04VlM4dWxNVlpDa2FKX3ZMSllOS1RUVm5OdHREekM3NVVvVGVrZlp3bGRfdnVuTFk2Tmg1NWdyVFRkYmxVN2RJbzFERDJ5Ri0xeTRwdEk2MmhldWNzMzJIbUwxNm01TjBJdVFlV0hDcmFzc2Q3WHdIcTA0RE1FazJVenB4QlpkSEh4d0ZpVk5qSFBDclAtVk5UUS1MT0pDOENsN1ZhZ09hWDluSEEzcmRLY29faG82NUg1X05VUG9ESl96Zw?oc=5",
-      "title": "Apple CEO pushes software chief to speed up AI plans amid fears of falling behind - The Apple Post",
-      "summary": "Apple CEO pushes software chief to speed up AI plans amid fears of falling behind The Apple Post",
-      "source": "The Apple Post",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVgzUUdLaER1S3VrQ0xSYTM2SXZpQTVuQjYyQlBlWUlhTlJwR0dQZWdHZzh0ZDlydUJBMGpSZjkxTDBfVnFDVFBWeWhVa25Rc202ZS1Ib2tiX2FIalNFbV9TeVdsSHZxR1RvNW5aWXlCSnh2LVphVW5nOFBRTV85ekJoeXZtOHJWd2dfM0tWTW5WWnd1YVhKNXBiNTRldzVnb3RoWC02N1dvRC0tTkcyd3ZMWU1ad1JzZGM4dHYzbmxwa2Fubzdn0gHMAUFVX3lxTE9paE1adm10ZW04VlM4dWxNVlpDa2FKX3ZMSllOS1RUVm5OdHREekM3NVVvVGVrZlp3bGRfdnVuTFk2Tmg1NWdyVFRkYmxVN2RJbzFERDJ5Ri0xeTRwdEk2MmhldWNzMzJIbUwxNm01TjBJdVFlV0hDcmFzc2Q3WHdIcTA0RE1FazJVenB4QlpkSEh4d0ZpVk5qSFBDclAtVk5UUS1MT0pDOENsN1ZhZ09hWDluSEEzcmRLY29faG82NUg1X05VUG9ESl96Zw?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "apple"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-08",
-      "last_seen_date": "2026-11-08",
-      "canonical_key": "minimax创始人罕见访谈 美国暴力投入算力 正被中国工程效率追赶",
-      "normalized_title": "minimax创始人罕见访谈 美国暴力投入算力 正被中国工程效率追赶",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6Q01rbk15Z3dJdndOaU5mX1NLeDdyanRVZUNyRnJaWkJ4YnV0Q2lBcm5xVVJBQlNQX1E5bEtlR18zT29RUWRLcWNnaWFBU1EySmZrZi1yMzVhTG1hWWJLSlViQjk?oc=5",
-      "title": "MiniMax创始人罕见访谈：美国暴力投入算力，正被中国工程效率追赶 - 观察者网",
-      "summary": "MiniMax创始人罕见访谈：美国暴力投入算力，正被中国工程效率追赶 观察者网",
-      "source": "观察者网",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6Q01rbk15Z3dJdndOaU5mX1NLeDdyanRVZUNyRnJaWkJ4YnV0Q2lBcm5xVVJBQlNQX1E5bEtlR18zT29RUWRLcWNnaWFBU1EySmZrZi1yMzVhTG1hWWJLSlViQjk?oc=5",
-      "category": "AI组织提效",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "chip",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "chip",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-08",
-      "last_seen_date": "2026-11-08",
-      "canonical_key": "apple is racing to make siri more agentic",
-      "normalized_title": "apple is racing to make siri more agentic",
-      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-      "title": "Apple is racing to make Siri more agentic",
-      "summary": "Bloomberg's Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to accelerate the Siri roadmap and deliver a powerful AI agent that can compete with OpenAI's Dots or Meta's Muse. While Federighi has delivered a functional version of Siri AI on an incredibly short timeline, the co…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "ai_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "apple",
-          "meta",
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-08",
-      "last_seen_date": "2026-11-08",
-      "canonical_key": "here s the full text of jensen huang s memo to nvidia",
-      "normalized_title": "here s the full text of jensen huang s memo to nvidia",
-      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-      "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-      "summary": "Jensen Huang, chief executive officer of Nvidia Corp., attends a media briefing following the company's \"Japan AI Ecosystem\" reception in Tokyo, Japan, on Thursday, July 16, 2026. Japan is planning to buy 27,500 next-generation Rubin chips from Nvidia Corp. to build a homegrown foundational AI mode…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "robotics"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [
-          "rubin"
-        ],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "robotics"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-08",
-      "last_seen_date": "2026-11-08",
-      "canonical_key": "megaspeed exec was recruited to spy on nvidia ceo according to us intelligence memo",
-      "normalized_title": "megaspeed exec was recruited to spy on nvidia ceo according to us intelligence memo",
-      "normalized_link": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo",
-      "title": "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo",
-      "summary": "A memo circulated earlier this year reportedly claimed that China’s Ministry of State Security recruited a female technology executive to spy on Nvidia's CEO.",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/",
-      "category": "全球AI",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "security"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-09",
@@ -6024,6 +5857,202 @@
           "ai_agent",
           "coding",
           "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09",
+      "canonical_key": "how mazda and openai are rethinking automotive design with astra",
+      "normalized_title": "how mazda and openai are rethinking automotive design with astra",
+      "normalized_link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "automotive",
+        "company_research",
+        "official_report",
+        "simulation_optimization"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "automotive",
+          "company_research",
+          "official_report",
+          "research",
+          "simulation_optimization"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09",
+      "canonical_key": "product showcase adversa ai aidr platform stops coding agent damage accelerates development",
+      "normalized_title": "product showcase adversa ai aidr platform stops coding agent damage accelerates development",
+      "normalized_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5",
+      "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security",
+      "summary": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development Help Net Security",
+      "source": "Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "coding_agent",
+        "org_productivity",
+        "security",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "coding_agent",
+          "org_productivity",
+          "security",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09",
+      "canonical_key": "openai联手马自达汽车 16个智能体仿真优化 cx 5风阻预估降9 3",
+      "normalized_title": "openai联手马自达汽车 16个智能体仿真优化 cx 5风阻预估降9 3",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbkxLMGFGTWpESWxrczZmakVjSDUxX0NHZW1OdWctVjlETjRibFFJOUZad3UtREZOMFpCam14YnJqSEhJVXJGSFdyV1o0NVp1RTk1YzNwSHdLdEE?oc=5",
+      "title": "OpenAI联手马自达汽车：16个智能体仿真优化，CX-5风阻预估降9.3% - 汽车之家",
+      "summary": "OpenAI联手马自达汽车：16个智能体仿真优化，CX-5风阻预估降9.3% 汽车之家",
+      "source": "汽车之家",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbkxLMGFGTWpESWxrczZmakVjSDUxX0NHZW1OdWctVjlETjRibFFJOUZad3UtREZOMFpCam14YnJqSEhJVXJGSFdyV1o0NVp1RTk1YzNwSHdLdEE?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "automotive",
+        "dcdc",
+        "obc",
+        "power_electronics",
+        "simulation_optimization"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "automotive",
+          "dcdc",
+          "obc",
+          "power_electronics",
+          "simulation_optimization"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09",
+      "canonical_key": "rockwell automation将 ai 与累积数十年的一线经验相结合 助力员工更快解决机械故障",
+      "normalized_title": "rockwell automation将 ai 与累积数十年的一线经验相结合 助力员工更快解决机械故障",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPM2hpWlNqV3VpN2JnYUNkdHJhMXN4ajBVXzNtWXpFR1Bsamx4a0VNNkxhc2FaZC1vZG12Wjc3QTg2ZFREalQ4OTczOTBDOVRaWkl6M1dYcHhVVGhTVjBFVkRVV29pRzdIbGs4LVEzY01WRmhLWDhqeGlrU0Y5TG1IbWNmNXNZSFVZc1RTc1l5YXNNYjZSN0czWkNjbkc0TU9KNGwtcGdGU25MUUlJa25HUU1ScXpuYllQUmNoa3RXbkwxeThILTRsUjh3TXFxQnNkZGVNTWpZMEs3ZEY0cGVhMUNKTnR5NlN3cmtValdiaXplLWUxT2NCU2E0ak8tOEFqYkZSdUxrNm1Tek1YNlRIVklZMVhPclVzMVBJMk16MWZZb2Z6cXVwVFFMUFh6MmhTZ0hlc0J0VzVaaDFVTFlsOGQ2d3BJc0Zxcjh3UldUX0w5MWlfWFNUWUV5bzVld3JWSHFMUEoyWENNbnpwaEFBT193?oc=5",
+      "title": "Rockwell Automation将 AI 与累积数十年的一线经验相结合，助力员工更快解决机械故障 - Microsoft Source",
+      "summary": "Rockwell Automation将 AI 与累积数十年的一线经验相结合，助力员工更快解决机械故障 Microsoft Source",
+      "source": "Microsoft Source",
+      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPM2hpWlNqV3VpN2JnYUNkdHJhMXN4ajBVXzNtWXpFR1Bsamx4a0VNNkxhc2FaZC1vZG12Wjc3QTg2ZFREalQ4OTczOTBDOVRaWkl6M1dYcHhVVGhTVjBFVkRVV29pRzdIbGs4LVEzY01WRmhLWDhqeGlrU0Y5TG1IbWNmNXNZSFVZc1RTc1l5YXNNYjZSN0czWkNjbkc0TU9KNGwtcGdGU25MUUlJa25HUU1ScXpuYllQUmNoa3RXbkwxeThILTRsUjh3TXFxQnNkZGVNTWpZMEs3ZEY0cGVhMUNKTnR5NlN3cmtValdiaXplLWUxT2NCU2E0ak8tOEFqYkZSdUxrNm1Tek1YNlRIVklZMVhPclVzMVBJMk16MWZZb2Z6cXVwVFFMUFh6MmhTZ0hlc0J0VzVaaDFVTFlsOGQ2d3BJc0Zxcjh3UldUX0w5MWlfWFNUWUV5bzVld3JWSHFMUEoyWENNbnpwaEFBT193?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "microsoft"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "incident"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09",
+      "canonical_key": "github availability report november 2026",
+      "normalized_title": "github availability report november 2026",
+      "normalized_link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+      "title": "GitHub availability report: November 2026",
+      "summary": "We continue to share monthly updates on the work behind GitHub's availability and reliability. The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-November and early Decembe…",
+      "source": "The GitHub Blog",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "coding_agent",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "github"
+        ],
+        "products": [],
+        "actions": [
+          "production",
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "coding_agent",
+          "company_research",
+          "technical_blog"
         ]
       },
       "seen_count": 1
