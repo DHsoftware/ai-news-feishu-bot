@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:54:28.860675+08:00",
+  "updated_at": "2026-12-11T19:32:21.096037+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6014,7 +6014,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-10",
@@ -6084,7 +6084,7 @@
           "power_electronics"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-10",
@@ -6125,7 +6125,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-10",
@@ -6160,6 +6160,39 @@
           "ai_agent",
           "ai_research",
           "robotics"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10",
+      "canonical_key": "巨头收权ai 阿里押办公 字节追sota",
+      "normalized_title": "巨头收权ai 阿里押办公 字节追sota",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9seHNDR3AtU0FLQUd1eE44RnlDdC1vckctMlpXVVAzaEJYNEdqcGU0N0V3TTBib0Y2bUdJb2NLblFGMURLRGZxdHNVcFNnZW9v?oc=5",
+      "title": "巨头收权AI：阿里押办公，字节追SOTA - 创业邦",
+      "summary": "巨头收权AI：阿里押办公，字节追SOTA 创业邦",
+      "source": "创业邦",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9seHNDR3AtU0FLQUd1eE44RnlDdC1vckctMlpXVVAzaEJYNEdqcGU0N0V3TTBib0Y2bUdJb2NLblFGMURLRGZxdHNVcFNnZW9v?oc=5",
+      "category": "AI组织提效",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "org_productivity",
+        "research",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_transformation",
+          "org_productivity",
+          "research",
+          "workflow_automation"
         ]
       },
       "seen_count": 1

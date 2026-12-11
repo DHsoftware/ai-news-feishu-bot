@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-11T18:54:28.860675+08:00",
+  "generated_at": "2026-12-11T19:32:21.096037+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
-    "success_count": 20,
-    "failed_count": 2
+    "success_count": 21,
+    "failed_count": 1
   },
   "selection_config": {
     "target_learning_candidate_count": 1,
@@ -31,7 +31,7 @@
       "summary": "Docs and resources to help you build with, for, and on OpenAI.",
       "summary_source": "page_meta_description",
       "summary_quality": "high",
-      "published_at": "2026-12-11T18:54:28.860675+08:00",
+      "published_at": "2026-12-11T19:32:21.096037+08:00",
       "source": "OpenAI Developers",
       "source_type": "official_doc",
       "source_quality": "high",
