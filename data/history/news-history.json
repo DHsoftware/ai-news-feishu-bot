@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:21:21.410028+08:00",
+  "updated_at": "2026-12-11T18:54:28.860675+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -93,83 +93,6 @@
     },
     {
       "first_seen_date": "2026-11-09",
-      "last_seen_date": "2026-11-09",
-      "canonical_key": "codenotary releases open source agentmon live to improve ai coding productivity",
-      "normalized_title": "codenotary releases open source agentmon live to improve ai coding productivity",
-      "normalized_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3Z3ZDRhYUVTc3czUmhXbUN6NVZyeFJoN1NIQWVlZGYxRjZKcXhDaDZpMEdyRDN2dkk1TXlqWEpIOHZ6NTVsVnM4Qi16ZXZ4TjVieDNwU2R0SlhZNHd3NS1ya2lUNkFjeWpZTHVOZlJGMk9oSzNGRU5tWE9maTZCX3dzOTJVUHRwX1RqM1dHdjJoN2xkQjlLR1QtYW9oUkdnanVNTE5uUm5uOEFyMmxDYjNqaEN5dw?oc=5",
-      "title": "Codenotary Releases Open-Source AgentMon Live to Improve AI Coding Productivity - SD Times",
-      "summary": "Codenotary Releases Open-Source AgentMon Live to Improve AI Coding Productivity SD Times",
-      "source": "SD Times",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3Z3ZDRhYUVTc3czUmhXbUN6NVZyeFJoN1NIQWVlZGYxRjZKcXhDaDZpMEdyRDN2dkk1TXlqWEpIOHZ6NTVsVnM4Qi16ZXZ4TjVieDNwU2R0SlhZNHd3NS1ya2lUNkFjeWpZTHVOZlJGMk9oSzNGRU5tWE9maTZCX3dzOTJVUHRwX1RqM1dHdjJoN2xkQjlLR1QtYW9oUkdnanVNTE5uUm5uOEFyMmxDYjNqaEN5dw?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "coding",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource",
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "coding",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-09",
-      "last_seen_date": "2026-11-09",
-      "canonical_key": "neurips 26 只干预10个维度 给智能体穿上安全机甲 准确率超97",
-      "normalized_title": "neurips 26 只干预10个维度 给智能体穿上安全机甲 准确率超97",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FUHUwLWhGWnR6Y3I0SXlpLTZmVnFnN1E5VHh6YXJXUE5IRVRKOFhJN1lJUTdxeUp2dnVQVE50T0toZGwtZ3V2Wg?oc=5",
-      "title": "NeurIPS'26 | 只干预10个维度，给智能体穿上安全机甲，准确率超97% - 智源社区",
-      "summary": "NeurIPS'26 | 只干预10个维度，给智能体穿上安全机甲，准确率超97% 智源社区",
-      "source": "智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FUHUwLWhGWnR6Y3I0SXlpLTZmVnFnN1E5VHh6YXJXUE5IRVRKOFhJN1lJUTdxeUp2dnVQVE50T0toZGwtZ3V2Wg?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research",
-        "security"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research",
-          "security"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-09",
       "last_seen_date": "2026-11-10",
       "canonical_key": "anthropic发布最强双旗舰模型 千个智能体30小时证明费马大定理 api降价两成",
       "normalized_title": "anthropic发布最强双旗舰模型 千个智能体30小时证明费马大定理 api降价两成",
@@ -206,50 +129,6 @@
         ]
       },
       "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-09",
-      "last_seen_date": "2026-11-09",
-      "canonical_key": "from chips to skills nvidia and korea expand sovereign ai collaboration",
-      "normalized_title": "from chips to skills nvidia and korea expand sovereign ai collaboration",
-      "normalized_link": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration",
-      "title": "From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration",
-      "summary": "NVIDIA and Korea’s Ministry of Science and ICT (MSIT) are expanding their collaboration across the country’s sovereign AI ecosystem, from AI semiconductors and data center infrastructure to talent, startups, models, agents and security. The collaboration lays the groundwork for Korean NPU and XPU c…",
-      "source": "NVIDIA Blog",
-      "link": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "chip",
-        "company_research",
-        "security",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "expand",
-          "partnership",
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "ai_research",
-          "chip",
-          "company_research",
-          "inference",
-          "security",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-10",
@@ -6089,6 +5968,198 @@
           "enterprise_workflow",
           "org_productivity",
           "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10",
+      "canonical_key": "develop nvidia optix applications faster with mockoptix",
+      "normalized_title": "develop nvidia optix applications faster with mockoptix",
+      "normalized_link": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can... AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a comp…",
+      "source": "NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_research",
+        "chip",
+        "coding",
+        "coding_agent",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "google",
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "ai_research",
+          "chip",
+          "coding",
+          "coding_agent",
+          "company_research",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10",
+      "canonical_key": "2026年ai招聘工具实测 语义理解与流程自动化如何重塑hr效率",
+      "normalized_title": "2026年ai招聘工具实测 语义理解与流程自动化如何重塑hr效率",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tcF9fblNRelJuamQyZ0d1TVZrTGVQUWVxX1ZNYm1qRFdZcU1kSHpoOEsxZGtzVUtKaVU4ckdwdWEybV9zb1NUbl9Yc0xvWkJwcDRwbHRuZGZaanRVZzYw?oc=5",
+      "title": "2026年AI招聘工具实测：语义理解与流程自动化如何重塑HR效率 - CSDN",
+      "summary": "2026年AI招聘工具实测：语义理解与流程自动化如何重塑HR效率 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tcF9fblNRelJuamQyZ0d1TVZrTGVQUWVxX1ZNYm1qRFdZcU1kSHpoOEsxZGtzVUtKaVU4ckdwdWEybV9zb1NUbl9Yc0xvWkJwcDRwbHRuZGZaanRVZzYw?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10",
+      "canonical_key": "从算力竞争到应用落地 中国ai产业迈向系统级创新",
+      "normalized_title": "从算力竞争到应用落地 中国ai产业迈向系统级创新",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eDQ4dkNfUUUwQ0thci05Wk5vUnF4bm9WUnlzSnlmd09uNWcyWEtEbTd5Wi0xdEpPMm1HaW1SV1pBazFweWRvTFJudXdpODBnaEN1V3pzaVE3S3Ra?oc=5",
+      "title": "从算力竞争到应用落地 中国AI产业迈向系统级创新 - 电子工程专辑EE Times China",
+      "summary": "从算力竞争到应用落地 中国AI产业迈向系统级创新 电子工程专辑EE Times China",
+      "source": "电子工程专辑EE Times China",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eDQ4dkNfUUUwQ0thci05Wk5vUnF4bm9WUnlzSnlmd09uNWcyWEtEbTd5Wi0xdEpPMm1HaW1SV1pBazFweWRvTFJudXdpODBnaEN1V3pzaVE3S3Ra?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "chip",
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "chip",
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10",
+      "canonical_key": "update on the may 2026 github security incident",
+      "normalized_title": "update on the may 2026 github security incident",
+      "normalized_link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. We are publishing this upda…",
+      "source": "The GitHub Blog",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "coding_agent",
+        "company_research",
+        "security",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "github"
+        ],
+        "products": [],
+        "actions": [
+          "availability",
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "coding_agent",
+          "company_research",
+          "incident",
+          "security",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10",
+      "canonical_key": "the download an ai doomsday forecast and the end of gas stations",
+      "normalized_title": "the download an ai doomsday forecast and the end of gas stations",
+      "normalized_link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that att…",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "robotics"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "robotics"
         ]
       },
       "seen_count": 1

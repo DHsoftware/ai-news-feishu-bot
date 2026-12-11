@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:21:21.410028+08:00",
+  "updated_at": "2026-12-11T18:54:28.860675+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -126,7 +126,7 @@
     },
     {
       "first_seen_date": "2026-06-12",
-      "last_seen_date": "2026-11-25",
+      "last_seen_date": "2026-12-10",
       "canonical_key": "openai developers",
       "normalized_title": "openai developers",
       "normalized_link": "https://developers.openai.com",
@@ -160,7 +160,7 @@
           "workflow"
         ]
       },
-      "seen_count": 24
+      "seen_count": 25
     },
     {
       "first_seen_date": "2026-07-10",
