@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T19:07:19.427522+08:00",
+  "timezone": "Asia/Shanghai",
+  "fetch_status": {
+    "source_count": 22,
+    "success_count": 21,
+    "failed_count": 1
+  },
+  "selection_config": {
+    "target_learning_candidate_count": 1,
+    "max_same_source_learning": 1,
+    "max_items_for_llm": 1
+  },
+  "history_dedupe": {
+    "history_path": "data/history/learning-history.json",
+    "dedupe_days": 14,
+    "retention_days": 30,
+    "similarity_threshold": 0.82,
+    "history_size_before": 14,
+    "history_size_after": 15,
+    "history_duplicate_count": 11
+  },
+  "raw_item_count": 74,
+  "deduped_item_count": 27,
+  "filtered_item_count": 3,
+  "curated_item_count": 1,
+  "curated_items": [
+    {
+      "title": "Build decision workflows with Decisions API",
+      "summary": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions",
+      "summary_source": "rss_description",
+      "summary_quality": "medium",
+      "published_at": "2026-12-10T05:33:10+08:00",
+      "source": "OpenAI YouTube",
+      "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "language": "en",
+      "region": "global",
+      "source_group": "youtube",
+      "source_type": "official_video",
+      "source_quality": "high",
+      "is_official_source": true,
+      "tags": [
+        "agent",
+        "agent_workflow",
+        "cli",
+        "codex"
+      ],
+      "concept_hint": "Agent Workflow",
+      "score": 39,
+      "canonical_key": "build decision workflows with decisions api",
+      "dedupe_key": "build decision workflows with decisions api",
+      "selection_reason": "learning_high_score"
+    }
+  ],
+  "rejected_stats": {
+    "duplicate": 47,
+    "history_duplicate": 11,
+    "same_source_limit": 0,
+    "old_resource": 13,
+    "similar_selected": 0,
+    "google_or_youtube_deprioritized": 0,
+    "low_quality_learning_source": 0
+  }
+}

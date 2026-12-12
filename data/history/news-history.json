@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:32:21.096037+08:00",
+  "updated_at": "2026-12-12T19:07:19.427522+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -45,208 +45,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-09",
-      "last_seen_date": "2026-11-10",
-      "canonical_key": "practice makes precise at corl nvidia and partners reveal how robots rehearse delicate work in simulation",
-      "normalized_title": "practice makes precise at corl nvidia and partners reveal how robots rehearse delicate work in simulation",
-      "normalized_link": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl",
-      "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-      "summary": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components. The shift from locomotion to manipulation is taking center stage…",
-      "source": "NVIDIA Blog",
-      "link": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "benchmark",
-        "company_research",
-        "research",
-        "robotics",
-        "simulation_optimization",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "partnership"
-        ],
-        "topics": [
-          "agent",
-          "ai_research",
-          "benchmark",
-          "company_research",
-          "research",
-          "robotics",
-          "simulation_optimization",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-09",
-      "last_seen_date": "2026-11-10",
-      "canonical_key": "anthropic发布最强双旗舰模型 千个智能体30小时证明费马大定理 api降价两成",
-      "normalized_title": "anthropic发布最强双旗舰模型 千个智能体30小时证明费马大定理 api降价两成",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mNHZTQ0RNQjJVaWsyRnFFZEwxdkxjUXdiSWVocG9nRmFKR3lndWZoeXFVaHU2SlBySmJCX0xLalAwQjJVbDlwT0RUbEFfR28zNExF?oc=5",
-      "title": "Anthropic发布最强双旗舰模型：千个智能体30小时证明费马大定理、API降价两成 - 华尔街见闻",
-      "summary": "Anthropic发布最强双旗舰模型：千个智能体30小时证明费马大定理、API降价两成 华尔街见闻",
-      "source": "华尔街见闻",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mNHZTQ0RNQjJVaWsyRnFFZEwxdkxjUXdiSWVocG9nRmFKR3lndWZoeXFVaHU2SlBySmJCX0xLalAwQjJVbDlwT0RUbEFfR28zNExF?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-10",
-      "last_seen_date": "2026-11-10",
-      "canonical_key": "agentic plm a reference architecture for ai assisted engineering change management",
-      "normalized_title": "agentic plm a reference architecture for ai assisted engineering change management",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWlSNGh2aXcxZDJGdkFSUDFFTUh4NVRJUlFuUEpPdnhCZmt2RV80ZlVoTzNMbXMtN1JPMkZFXzBLM1dIRkE1Y0FQOWhPN0Rhd29JeHJYZ2xJcDRSbHZheldJVGRXNlROWHhoTFBvMUtMS3hwUXp4WFJIdzlXSjMyY3g2elQ5eUkwRmtnX3lhUGZnS0tkSjVpaVE5Wl9fQW96VWNnd3RTdkU?oc=5",
-      "title": "Agentic PLM: A Reference Architecture for AI-Assisted Engineering Change Management - HackerNoon",
-      "summary": "Agentic PLM: A Reference Architecture for AI-Assisted Engineering Change Management HackerNoon",
-      "source": "HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWlSNGh2aXcxZDJGdkFSUDFFTUh4NVRJUlFuUEpPdnhCZmt2RV80ZlVoTzNMbXMtN1JPMkZFXzBLM1dIRkE1Y0FQOWhPN0Rhd29JeHJYZ2xJcDRSbHZheldJVGRXNlROWHhoTFBvMUtMS3hwUXp4WFJIdzlXSjMyY3g2elQ5eUkwRmtnX3lhUGZnS0tkSjVpaVE5Wl9fQW96VWNnd3RTdkU?oc=5",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "org_productivity",
-        "reference_architecture",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "org_productivity",
-          "reference_architecture",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-10",
-      "last_seen_date": "2026-11-10",
-      "canonical_key": "可追溯ai代码审查 开源知识协同操作系统设计",
-      "normalized_title": "可追溯ai代码审查 开源知识协同操作系统设计",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JVDhxdmxOMmJqNXdnRjAtLWkwZ1VDWmhMMkxObWVJdGhxZTJSWm56TFBoRDhIdktRbjFLLUFaU0tJTkZGaHdxNm5YMjk3bnlDSWdqZU9JNUViRU5UaG9R?oc=5",
-      "title": "可追溯AI代码审查：开源知识协同操作系统设计 - CSDN",
-      "summary": "可追溯AI代码审查：开源知识协同操作系统设计 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JVDhxdmxOMmJqNXdnRjAtLWkwZ1VDWmhMMkxObWVJdGhxZTJSWm56TFBoRDhIdktRbjFLLUFaU0tJTkZGaHdxNm5YMjk3bnlDSWdqZU9JNUViRU5UaG9R?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent",
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent",
-          "opensource"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-10",
-      "last_seen_date": "2026-11-10",
-      "canonical_key": "nvidia dynamo recipes bring korea s leading open models to production",
-      "normalized_title": "nvidia dynamo recipes bring korea s leading open models to production",
-      "normalized_link": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models",
-      "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
-      "summary": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom , K-EXAONE 2.0 from LG AI Research , Solar Open 2 from Upstage and Motif-3 from Motif Technologies . As models grow beyond the capacity of a single GPU, they must be split across multiple…",
-      "source": "NVIDIA Blog",
-      "link": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/",
-      "category": "官方研究",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "ai_research",
-        "chip",
-        "company_research",
-        "opensource",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "opensource",
-          "production"
-        ],
-        "topics": [
-          "ai_research",
-          "chip",
-          "company_research",
-          "inference",
-          "opensource",
-          "research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-11",
@@ -5974,7 +5772,7 @@
     },
     {
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-11",
       "canonical_key": "develop nvidia optix applications faster with mockoptix",
       "normalized_title": "develop nvidia optix applications faster with mockoptix",
       "normalized_link": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
@@ -6014,7 +5812,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-10",
@@ -6193,6 +5991,150 @@
           "org_productivity",
           "research",
           "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11",
+      "canonical_key": "5 best legal workflow automation tools for 2027 my picks",
+      "normalized_title": "5 best legal workflow automation tools for 2027 my picks",
+      "normalized_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RX3ctajdHV0djYW05d3BiVTBEM0FkVmhWMlFHeHdsOUk4bndnRnFnT2RXMzZOUS1Ic21wNjg4d1pOWENSRXJWMjFkRTBHS3YzLXk4ZV85cE9qRV9lVDlqY0NJOXFOeS1WcENNTNIBfEFVX3lxTE9Wa2FnTGVpMEVBOEc2RG85X1dPWVhXbkRYY3hEdDIwbjFRemVaeklQc3dOQ1VVR1lBdlpTUEhmQ2oweHdNbFRPQWctRmxhekUtWXd4ckJzcURnaVBMRFJVREltZmxRcGhobWlyYVNtUHpocXJYMFEyaWg4MW0?oc=5",
+      "title": "5 Best Legal Workflow Automation Tools for 2027: My Picks - G2 Learn Hub",
+      "summary": "5 Best Legal Workflow Automation Tools for 2027: My Picks G2 Learn Hub",
+      "source": "G2 Learn Hub",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RX3ctajdHV0djYW05d3BiVTBEM0FkVmhWMlFHeHdsOUk4bndnRnFnT2RXMzZOUS1Ic21wNjg4d1pOWENSRXJWMjFkRTBHS3YzLXk4ZV85cE9qRV9lVDlqY0NJOXFOeS1WcENNTNIBfEFVX3lxTE9Wa2FnTGVpMEVBOEc2RG85X1dPWVhXbkRYY3hEdDIwbjFRemVaeklQc3dOQ1VVR1lBdlpTUEhmQ2oweHdNbFRPQWctRmxhekUtWXd4ckJzcURnaVBMRFJVREltZmxRcGhobWlyYVNtUHpocXJYMFEyaWg4MW0?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11",
+      "canonical_key": "supermicro将dcbbs主动式服务与supercloud软件套件及ai驱动运维相结合 实现99 9 的gpu和ai基础设施正常运行时间保障",
+      "normalized_title": "supermicro将dcbbs主动式服务与supercloud软件套件及ai驱动运维相结合 实现99 9 的gpu和ai基础设施正常运行时间保障",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YTlgtQUxmLU1tYTRzNkZzRE9LRmFyeTZKdGpZTktIQUczVFJrRHhGOEh0Y2hLRjVuTG9xcnNOMVJ3aFczdUVrZGZKdmF5N1ZZUzBWckdQaw?oc=5",
+      "title": "Supermicro将DCBBS主动式服务与SuperCloud软件套件及AI驱动运维相结合，实现99.9%的GPU和AI基础设施正常运行时间保障 - 美通社",
+      "summary": "Supermicro将DCBBS主动式服务与SuperCloud软件套件及AI驱动运维相结合，实现99.9%的GPU和AI基础设施正常运行时间保障 美通社",
+      "source": "美通社",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YTlgtQUxmLU1tYTRzNkZzRE9LRmFyeTZKdGpZTktIQUczVFJrRHhGOEh0Y2hLRjVuTG9xcnNOMVJ3aFczdUVrZGZKdmF5N1ZZUzBWckdQaw?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "chip",
+        "cloud",
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "chip",
+          "cloud",
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11",
+      "canonical_key": "evaluating and tuning gpt live conversations with audio understanding",
+      "normalized_title": "evaluating and tuning gpt live conversations with audio understanding",
+      "normalized_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzU4RG84UkpxM2I0Um5CVjY0SlVJT0JIaGtwZjdVTlp1dmVoNTV6Tlo4b1N1MV84MG95dVhoV2JsNGY4NXVfRy05SUlzYkdRUzdQSC10VldRRndzd1kwNjA4c0tHVjRIcW43ckZTNjN5cmdNRnczVk83dHhRS2hsZGJRdWpfQQ?oc=5",
+      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding - OpenAI Developers",
+      "summary": "Evaluating and tuning GPT-Live conversations with Audio Understanding OpenAI Developers",
+      "source": "OpenAI Developers",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzU4RG84UkpxM2I0Um5CVjY0SlVJT0JIaGtwZjdVTlp1dmVoNTV6Tlo4b1N1MV84MG95dVhoV2JsNGY4NXVfRy05SUlzYkdRUzdQSC10VldRRndzd1kwNjA4c0tHVjRIcW43ckZTNjN5cmdNRnczVk83dHhRS2hsZGJRdWpfQQ?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_blog",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "codex",
+        "coding",
+        "coding_agent",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "codex",
+          "coding",
+          "coding_agent",
+          "company_research",
+          "model_capability",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11",
+      "canonical_key": "this is microsoft s new windows 11 wallpaper",
+      "normalized_title": "this is microsoft s new windows 11 wallpaper",
+      "normalized_link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. T…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "category": "研究论文",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "research"
+      ],
+      "event_signature": {
+        "entities": [
+          "microsoft"
+        ],
+        "products": [],
+        "actions": [
+          "availability",
+          "release"
+        ],
+        "topics": [
+          "research"
         ]
       },
       "seen_count": 1

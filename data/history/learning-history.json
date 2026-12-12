@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:32:21.096037+08:00",
+  "updated_at": "2026-12-12T19:07:19.427522+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -589,6 +589,44 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11",
+      "canonical_key": "build decision workflows with decisions api",
+      "normalized_title": "build decision workflows with decisions api",
+      "normalized_link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "title": "Build decision workflows with Decisions API",
+      "summary": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: htt…",
+      "source": "OpenAI YouTube",
+      "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "source_type": "official_video",
+      "source_quality": "high",
+      "summary_quality": "medium",
+      "concept_hint": "Agent Workflow",
+      "is_official_source": true,
+      "language": "en",
+      "region": "global",
+      "tags": [
+        "agent",
+        "agent_workflow",
+        "cli",
+        "codex"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agent_workflow",
+          "cli",
+          "codex"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
