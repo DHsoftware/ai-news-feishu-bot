@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:06:03.010707+08:00",
+  "updated_at": "2026-12-13T17:38:11.903279+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5875,7 +5875,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 3
+      "seen_count": 4
     },
     {
       "first_seen_date": "2026-12-11",
@@ -6007,7 +6007,7 @@
           "official_report"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-12",
@@ -6048,6 +6048,78 @@
           "coding",
           "coding_agent",
           "mcp"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-12",
+      "last_seen_date": "2026-12-12",
+      "canonical_key": "circleci 扩展智能测试能力 降低 cicd 成本 加速 ai 驱动开发",
+      "normalized_title": "circleci 扩展智能测试能力 降低 cicd 成本 加速 ai 驱动开发",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aalNBcG9Ha2NmSXpMSndCX3l5QWtMX1JDNnZHaFMweGlXVC15bDAtTXVRMGRfTzl2OFltYUJCVUxLREFHSERpcVVSMUZpdlZhdk84Y0MyZ2ZvWXNKaWc?oc=5",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发 - InfoQ.cn",
+      "summary": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发 InfoQ.cn",
+      "source": "InfoQ.cn",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aalNBcG9Ha2NmSXpMSndCX3l5QWtMX1JDNnZHaFMweGlXVC15bDAtTXVRMGRfTzl2OFltYUJCVUxLREFHSERpcVVSMUZpdlZhdk84Y0MyZ2ZvWXNKaWc?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ci_cd",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "expand"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ci_cd",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-12",
+      "last_seen_date": "2026-12-12",
+      "canonical_key": "惠普发布z2 mini g3a工作站 可选锐龙ai max pro 495 最高192gb内存",
+      "normalized_title": "惠普发布z2 mini g3a工作站 可选锐龙ai max pro 495 最高192gb内存",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xdjlMUTZ4SGQ1WkNaRWt5YzdvV3pEYXVDR3BacmtCeEt5QTlwT1NxQS1kQ1BuWmhPUzYyVllqQjFNNjQ5SGZZbV91b29lc045R0xTNGphaFU?oc=5",
+      "title": "惠普发布Z2 Mini G3a工作站：可选锐龙AI MAX+ PRO 495、最高192GB内存 - 驱动之家",
+      "summary": "惠普发布Z2 Mini G3a工作站：可选锐龙AI MAX+ PRO 495、最高192GB内存 驱动之家",
+      "source": "驱动之家",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xdjlMUTZ4SGQ1WkNaRWt5YzdvV3pEYXVDR3BacmtCeEt5QTlwT1NxQS1kQ1BuWmhPUzYyVllqQjFNNjQ5SGZZbV91b29lc045R0xTNGphaFU?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "dcdc",
+          "obc",
+          "power_electronics"
         ]
       },
       "seen_count": 1

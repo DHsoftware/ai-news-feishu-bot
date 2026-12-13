@@ -1,15 +1,15 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-13T17:06:03.010707+08:00",
+  "generated_at": "2026-12-13T17:38:11.903279+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 226,
-    "failed_count": 4,
+    "success_count": 228,
+    "failed_count": 2,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 211
+    "china_success_count": 213
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -32,13 +32,13 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 170,
-    "history_size_after": 168,
-    "history_duplicate_count": 21
+    "history_size_before": 168,
+    "history_size_after": 170,
+    "history_duplicate_count": 20
   },
-  "raw_item_count": 5154,
-  "deduped_item_count": 3869,
-  "filtered_item_count": 207,
+  "raw_item_count": 5198,
+  "deduped_item_count": 3899,
+  "filtered_item_count": 226,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -77,46 +77,47 @@
       "selection_reason": "required_agent_or_coding"
     },
     {
-      "title": "聚焦AI Coding工程化 共探研发效能跃迁——昇腾AI编程技术创新沙龙圆满举办 - CSDN",
-      "summary": "聚焦AI Coding工程化 共探研发效能跃迁——昇腾AI编程技术创新沙龙圆满举办 CSDN",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发 - InfoQ.cn",
+      "summary": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发 InfoQ.cn",
       "summary_source": "rss_description",
       "summary_quality": "low",
-      "published_at": "2026-12-11T18:41:57+08:00",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzX1JFNzk4aXhlblFSTGJUSWVUbllTeFItQXp0SmpJRmpvdUxPLU5ONm1RZk5ob0ZmZU1sOU1MN043Vnphc1FRVjMxeFZyMnNmWTRyTWttT0poV3hlNkE?oc=5",
+      "published_at": "2026-12-13T11:02:44+08:00",
+      "source": "InfoQ.cn",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aalNBcG9Ha2NmSXpMSndCX3l5QWtMX1JDNnZHaFMweGlXVC15bDAtTXVRMGRfTzl2OFltYUJCVUxLREFHSERpcVVSMUZpdlZhdk84Y0MyZ2ZvWXNKaWc?oc=5",
       "language": "zh",
       "region": "china",
-      "source_group": "ai_productivity",
+      "source_group": "ai_agent",
       "source_type": "news_search",
       "source_quality": "",
       "is_official_source": false,
       "tags": [
-        "org_productivity",
-        "ai_transformation",
-        "workflow_automation"
+        "ai_agent",
+        "agentic_ai",
+        "coding_agent"
       ],
       "topic_tags": [
-        "ai_transformation",
-        "chip",
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ci_cd",
         "coding",
-        "org_productivity",
-        "workflow_automation"
+        "coding_agent"
       ],
       "category": "AI编程工具",
-      "dedupe_key": "聚焦ai coding工程化 共探研发效能跃迁 昇腾ai编程技术创新沙龙圆满举办",
-      "canonical_key": "聚焦ai coding工程化 共探研发效能跃迁 昇腾ai编程技术创新沙龙圆满举办",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzX1JFNzk4aXhlblFSTGJUSWVUbllTeFItQXp0SmpJRmpvdUxPLU5ONm1RZk5ob0ZmZU1sOU1MN043Vnphc1FRVjMxeFZyMnNmWTRyTWttT0poV3hlNkE?oc=5",
-      "score": 69,
+      "dedupe_key": "circleci 扩展智能测试能力 降低 cicd 成本 加速 ai 驱动开发",
+      "canonical_key": "circleci 扩展智能测试能力 降低 cicd 成本 加速 ai 驱动开发",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aalNBcG9Ha2NmSXpMSndCX3l5QWtMX1JDNnZHaFMweGlXVC15bDAtTXVRMGRfTzl2OFltYUJCVUxLREFHSERpcVVSMUZpdlZhdk84Y0MyZ2ZvWXNKaWc?oc=5",
+      "score": 61,
       "selection_reason": "required_productivity"
     },
     {
-      "title": "相变导热界面垫片市场展望2035：AI与电动汽车需求驱动增长 - 新闻和统计 - IndexBox",
-      "summary": "相变导热界面垫片市场展望2035：AI与电动汽车需求驱动增长 - 新闻和统计 IndexBox",
+      "title": "惠普发布Z2 Mini G3a工作站：可选锐龙AI MAX+ PRO 495、最高192GB内存 - 驱动之家",
+      "summary": "惠普发布Z2 Mini G3a工作站：可选锐龙AI MAX+ PRO 495、最高192GB内存 驱动之家",
       "summary_source": "rss_description",
       "summary_quality": "low",
-      "published_at": "2026-12-12T21:31:05+08:00",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdVpzZnhfVGFlWnRzRl9mTG9VWTF1Q2dwUWZiSzFBdUJvRnJDeFlZM3RzOF9WSm8yb0dobkNucGdKRk16VXZGZkxRVUhneW1UelppdzZxYmNqaVhiU25MdUp3SlozUlFvcTdqWWFjWmVzYS13NGJLdGVGTVh4c1ZibDBFdjNpc3YteC1tQ3FEenZMX21lTnRuS1JKTmNoajNyUzRNRWM3bmdmMFZOeWxFak1LVFNfTjFBY3RnX2NQRE1pWjNvMS1oNnVfeXIxQQ?oc=5",
+      "published_at": "2026-12-13T10:28:00+08:00",
+      "source": "驱动之家",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xdjlMUTZ4SGQ1WkNaRWt5YzdvV3pEYXVDR3BacmtCeEt5QTlwT1NxQS1kQ1BuWmhPUzYyVllqQjFNNjQ5SGZZbV91b29lc045R0xTNGphaFU?oc=5",
       "language": "zh",
       "region": "china",
       "source_group": "power_electronics",
@@ -129,15 +130,14 @@
         "dcdc"
       ],
       "topic_tags": [
-        "automotive",
         "dcdc",
         "obc",
         "power_electronics"
       ],
       "category": "OBC/DCDC",
-      "dedupe_key": "相变导热界面垫片市场展望2035 ai与电动汽车需求驱动增长 新闻和统计",
-      "canonical_key": "相变导热界面垫片市场展望2035 ai与电动汽车需求驱动增长 新闻和统计",
-      "normalized_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdVpzZnhfVGFlWnRzRl9mTG9VWTF1Q2dwUWZiSzFBdUJvRnJDeFlZM3RzOF9WSm8yb0dobkNucGdKRk16VXZGZkxRVUhneW1UelppdzZxYmNqaVhiU25MdUp3SlozUlFvcTdqWWFjWmVzYS13NGJLdGVGTVh4c1ZibDBFdjNpc3YteC1tQ3FEenZMX21lTnRuS1JKTmNoajNyUzRNRWM3bmdmMFZOeWxFak1LVFNfTjFBY3RnX2NQRE1pWjNvMS1oNnVfeXIxQQ?oc=5",
+      "dedupe_key": "惠普发布z2 mini g3a工作站 可选锐龙ai max pro 495 最高192gb内存",
+      "canonical_key": "惠普发布z2 mini g3a工作站 可选锐龙ai max pro 495 最高192gb内存",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xdjlMUTZ4SGQ1WkNaRWt5YzdvV3pEYXVDR3BacmtCeEt5QTlwT1NxQS1kQ1BuWmhPUzYyVllqQjFNNjQ5SGZZbV91b29lc045R0xTNGphaFU?oc=5",
       "score": 43,
       "selection_reason": "power_electronics_boost"
     },
@@ -208,14 +208,14 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 1285,
-    "history_duplicate": 21,
-    "weak_relevance": 129,
+    "duplicate": 1299,
+    "history_duplicate": 20,
+    "weak_relevance": 123,
     "same_source_limit": 0,
     "china_limit": 0,
     "auto_china_limit": 0,
-    "old_news": 3533,
-    "same_entity_limit": 87,
+    "old_news": 3550,
+    "same_entity_limit": 106,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,
