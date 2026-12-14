@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:38:11.903279+08:00",
+  "updated_at": "2026-12-14T17:30:16.484616+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -45,150 +45,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-12",
-      "last_seen_date": "2026-11-12",
-      "canonical_key": "gondola doubles revenue as its team builds more with codex",
-      "normalized_title": "gondola doubles revenue as its team builds more with codex",
-      "normalized_link": "https://openai.com/business/customer-stories/gondola",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/business/customer-stories/gondola",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "codex",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [
-          "codex"
-        ],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "codex",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "official_report"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-12",
-      "last_seen_date": "2026-11-12",
-      "canonical_key": "腾讯管理层再谈ai 一半人要提效做好现有核心业务 另一半探索ai native 裁员50 不实",
-      "normalized_title": "腾讯管理层再谈ai 一半人要提效做好现有核心业务 另一半探索ai native 裁员50 不实",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tNi1aQ0pyX3NCSUk0ak5yY0k0cEIzaDYwUW55Q0xaSFFRa3lZZDVpU0NrODBZNlYtVTZZM1JoZnRZakdVVmpjUUVzVkloWk1zWVJrRG5CWkIzR0FuSWNKTA?oc=5",
-      "title": "独家｜腾讯管理层再谈AI：一半人要提效做好现有核心业务，另一半探索AI Native，“裁员50%”不实 - ThePaper.cn",
-      "summary": "独家｜腾讯管理层再谈AI：一半人要提效做好现有核心业务，另一半探索AI Native，“裁员50%”不实 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tNi1aQ0pyX3NCSUk0ak5yY0k0cEIzaDYwUW55Q0xaSFFRa3lZZDVpU0NrODBZNlYtVTZZM1JoZnRZakdVVmpjUUVzVkloWk1zWVJrRG5CWkIzR0FuSWNKTA?oc=5",
-      "category": "AI组织提效",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "org_productivity",
-        "research",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "org_productivity",
-          "research",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-12",
-      "last_seen_date": "2026-11-12",
-      "canonical_key": "jensen huang affair in dc resignation calls and moves to tighten nvidia china exports",
-      "normalized_title": "jensen huang affair in dc resignation calls and moves to tighten nvidia china exports",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjJRY2daaGR0MlE5NzU0bndocWZPVF9qODRlRlBzUUVLN1dyNkE2VXlJeUdGanF2NkQ5OGVZMmJTYk9xY244NU9sUHppeFU2dVlHcVRwWFptNG9CSUN6ay1Ic3NVdFJRZTNkY05nQzJJUFJsSVp1N21LRElnSHotZmZyYVR2a25v0gGOAUFVX3lxTE5Ldzk4eUYyX0FWR3NfeDhpME5oOW5oSTZCQmFsUDFyMGUyRjZLSmJsOE0wYVlrRVFsZldKbDEzd0JIUVRTMlkwYXFLZFFBSTl1UXo3c2N2VUJPbjRHeURyRHpKbVpWMHI1d1NHMURuZFJJY1FOM1l2MHlVM2o5Vkl5eU9WSGdZT0piQXBwaWc?oc=5",
-      "title": "Jensen Huang affair in DC: Resignation calls and moves to tighten Nvidia China exports - CNBC",
-      "summary": "Jensen Huang affair in DC: Resignation calls and moves to tighten Nvidia China exports CNBC",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjJRY2daaGR0MlE5NzU0bndocWZPVF9qODRlRlBzUUVLN1dyNkE2VXlJeUdGanF2NkQ5OGVZMmJTYk9xY244NU9sUHppeFU2dVlHcVRwWFptNG9CSUN6ay1Ic3NVdFJRZTNkY05nQzJJUFJsSVp1N21LRElnSHotZmZyYVR2a25v0gGOAUFVX3lxTE5Ldzk4eUYyX0FWR3NfeDhpME5oOW5oSTZCQmFsUDFyMGUyRjZLSmJsOE0wYVlrRVFsZldKbDEzd0JIUVRTMlkwYXFLZFFBSTl1UXo3c2N2VUJPbjRHeURyRHpKbVpWMHI1d1NHMURuZFJJY1FOM1l2MHlVM2o5Vkl5eU9WSGdZT0piQXBwaWc?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-12",
-      "last_seen_date": "2026-11-12",
-      "canonical_key": "美联航限制第三方智能体访问 可能导致用户敏感信息泄露",
-      "normalized_title": "美联航限制第三方智能体访问 可能导致用户敏感信息泄露",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VSEY0X1VQQUN5MV93TDBSTGlwR2s2UjdYS0NwcVRSam9KenVXMWc1QmF4ZUVaaDJrRnN1S3VQNTBZX0RzeGNCUGNPRmcydjdoMmpFSlVVT2VKcUZ1UnZBcQ?oc=5",
-      "title": "美联航限制第三方智能体访问：可能导致用户敏感信息泄露 - ThePaper.cn",
-      "summary": "美联航限制第三方智能体访问：可能导致用户敏感信息泄露 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VSEY0X1VQQUN5MV93TDBSTGlwR2s2UjdYS0NwcVRSam9KenVXMWc1QmF4ZUVaaDJrRnN1S3VQNTBZX0RzeGNCUGNPRmcydjdoMmpFSlVVT2VKcUZ1UnZBcQ?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-12",
@@ -6120,6 +5976,196 @@
           "dcdc",
           "obc",
           "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-13",
+      "canonical_key": "豆包手机落幕 豆包手机助手团队 今日22时下线系统级智能体服务",
+      "normalized_title": "豆包手机落幕 豆包手机助手团队 今日22时下线系统级智能体服务",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xRjVnaldBbXJ2eXJxYjgwSUhXSjlVSUpHOG5GWUE4Y2ZNZDV6ZGV3TEdnUTRiRS1SR1RQSVFESjdRTER2TXV0dHU4SWstZ3RsVEFuUkR1X19qLU1ZUnpPZQ?oc=5",
+      "title": "豆包手机落幕？豆包手机助手团队：今日22时下线系统级智能体服务 - ThePaper.cn",
+      "summary": "豆包手机落幕？豆包手机助手团队：今日22时下线系统级智能体服务 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xRjVnaldBbXJ2eXJxYjgwSUhXSjlVSUpHOG5GWUE4Y2ZNZDV6ZGV3TEdnUTRiRS1SR1RQSVFESjdRTER2TXV0dHU4SWstZ3RsVEFuUkR1X19qLU1ZUnpPZQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-13",
+      "canonical_key": "nventr interview with jito chadha about agentic ai workflows and enterprise automation",
+      "normalized_title": "nventr interview with jito chadha about agentic ai workflows and enterprise automation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92WHZKSWlxTm1Yam8weERRQ2ZMX2xKN0lPMkFEaDRGRVhkVU9zZWUzeGNRNFgybUdIdFVrYVVUejBGVXhSVUpmNWZCWFNEamVzenJud0xydDVPUnBBS3JkeXFpYTVRTEU?oc=5",
+      "title": "Nventr: Interview With Jito Chadha About Agentic AI Workflows And Enterprise Automation - Pulse 2.0",
+      "summary": "Nventr: Interview With Jito Chadha About Agentic AI Workflows And Enterprise Automation Pulse 2.0",
+      "source": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92WHZKSWlxTm1Yam8weERRQ2ZMX2xKN0lPMkFEaDRGRVhkVU9zZWUzeGNRNFgybUdIdFVrYVVUejBGVXhSVUpmNWZCWFNEamVzenJud0xydDVPUnBBS3JkeXFpYTVRTEU?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-13",
+      "canonical_key": "openai新模型催化降本增效预期 游戏股集体走强 电魂网络等多股",
+      "normalized_title": "openai新模型催化降本增效预期 游戏股集体走强 电魂网络等多股",
+      "normalized_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNm5YOGhwSjRRS3lFUlJfRzVjMnZvS09JTm54elVPdWI3LWx5a25XWUVRLV9RNnpsNnkzd25hUlN4N3Q4MjhnaDFRMFR5dGxucTFJLXRHbWJIZTVDaVQ3SHpIQXlQNENXYTNxZk5ETHc2RTBMYjJTRWowQ3MwY3VCMDJxSVVHZXlwalNoYw?oc=5",
+      "title": "OpenAI新模型催化降本增效预期，游戏股集体走强，电魂网络等多股涨停 - Sohu",
+      "summary": "OpenAI新模型催化降本增效预期，游戏股集体走强，电魂网络等多股涨停 Sohu",
+      "source": "Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNm5YOGhwSjRRS3lFUlJfRzVjMnZvS09JTm54elVPdWI3LWx5a25XWUVRLV9RNnpsNnkzd25hUlN4N3Q4MjhnaDFRMFR5dGxucTFJLXRHbWJIZTVDaVQ3SHpIQXlQNENXYTNxZk5ETHc2RTBMYjJTRWowQ3MwY3VCMDJxSVVHZXlwalNoYw?oc=5",
+      "category": "AI组织提效",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_transformation",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-13",
+      "canonical_key": "openai updates codex with gpt 6 3 astra expands coding limits and code review tools",
+      "normalized_title": "openai updates codex with gpt 6 3 astra expands coding limits and code review tools",
+      "normalized_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTGVnd2xtbWNhR1B4RHh2NWFnVnpQWjVuOHZKdl9yM3ZYeU5iX2FVM1JBVjJHcUk0VHprTjlnRWhFVnR5TFJ2cjdjbFo3Y2RUMWdncm1OMTJialhBbm1ZcDJacVJHZjhLaVN4STJCSGtvaUZD?oc=5",
+      "title": "OpenAI updates Codex with GPT-6.3 Astra, expands coding limits and code review tools - Beinsure",
+      "summary": "OpenAI updates Codex with GPT-6.3 Astra, expands coding limits and code review tools Beinsure",
+      "source": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTGVnd2xtbWNhR1B4RHh2NWFnVnpQWjVuOHZKdl9yM3ZYeU5iX2FVM1JBVjJHcUk0VHprTjlnRWhFVnR5TFJ2cjdjbFo3Y2RUMWdncm1OMTJialhBbm1ZcDJacVJHZjhLaVN4STJCSGtvaUZD?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ai_code_review",
+        "codex",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [
+          "codex"
+        ],
+        "actions": [
+          "expand",
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ai_code_review",
+          "codex",
+          "coding",
+          "coding_agent",
+          "model_capability"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-13",
+      "canonical_key": "researchers derailed ai cyberattacks with video games",
+      "normalized_title": "researchers derailed ai cyberattacks with video games",
+      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in the…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "aws"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "aws",
+          "security"
         ]
       },
       "seen_count": 1

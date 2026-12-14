@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:38:11.903279+08:00",
+  "updated_at": "2026-12-14T17:30:16.484616+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -626,6 +626,45 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-13",
+      "canonical_key": "now available chatgpt for real estate",
+      "normalized_title": "now available chatgpt for real estate",
+      "normalized_link": "https://www.youtube.com/watch?v=5dsbNngehvs",
+      "title": "Now available: ChatGPT for Real Estate",
+      "summary": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from D…",
+      "source": "OpenAI YouTube",
+      "link": "https://www.youtube.com/watch?v=5dsbNngehvs",
+      "source_type": "official_video",
+      "source_quality": "high",
+      "summary_quality": "medium",
+      "concept_hint": "Coding Agent",
+      "is_official_source": true,
+      "language": "en",
+      "region": "global",
+      "tags": [
+        "agent",
+        "cli",
+        "codex",
+        "state"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "availability",
+          "partnership"
+        ],
+        "topics": [
+          "agent",
+          "cli",
+          "codex",
+          "state"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
