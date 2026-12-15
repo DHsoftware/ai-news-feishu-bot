@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:58:10.259660+08:00",
+  "updated_at": "2026-12-15T23:24:48.243437+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -47,45 +47,6 @@
       "seen_count": 3
     },
     {
-      "first_seen_date": "2026-11-12",
-      "last_seen_date": "2026-11-13",
-      "canonical_key": "securing persistent agents like openclaw at openai",
-      "normalized_title": "securing persistent agents like openclaw at openai",
-      "normalized_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnQtTHNDclZ0QWNRdDhqOUxZWXB6NzBJQWZwVXFyOXM1ZlUtR1pSdjk1M0Frb0tMbUM4MzZRZVdUc1dUWTRORGhJRWhlWTlKR2VmRENsWVZZZ0JNWUF0eFFXc0dVUTBTSlBfblZwVTFBeTRQZXpGdTQ0VHpHazJubUktNGFXb0F2NFpJdlN3?oc=5",
-      "title": "Securing persistent agents like OpenClaw at OpenAI - OpenAI Developers",
-      "summary": "Securing persistent agents like OpenClaw at OpenAI OpenAI Developers",
-      "source": "OpenAI Developers",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnQtTHNDclZ0QWNRdDhqOUxZWXB6NzBJQWZwVXFyOXM1ZlUtR1pSdjk1M0Frb0tMbUM4MzZRZVdUc1dUWTRORGhJRWhlWTlKR2VmRENsWVZZZ0JNWUF0eFFXc0dVUTBTSlBfblZwVTFBeTRQZXpGdTQ0VHpHazJubUktNGFXb0F2NFpJdlN3?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_blog",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "codex",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "codex",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 3
-    },
-    {
       "first_seen_date": "2026-11-13",
       "last_seen_date": "2026-11-14",
       "canonical_key": "introducing chatgpt wallet",
@@ -125,114 +86,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-13",
-      "canonical_key": "微软ai战略三驾马车 azure ai copilot与agent如何协同驱动企业智能化",
-      "normalized_title": "微软ai战略三驾马车 azure ai copilot与agent如何协同驱动企业智能化",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Qa0ZFZ0tVQTV2UENSWnd1enhjalZNYUMyaTBsWXRkM0ZnUnJyUWtmeW1kckpyQ2lza0hrV09uaGozYWpCZmVuMmZGcTN0d3BZLXljdUlLb3BoVi1jZzBrMQ?oc=5",
-      "title": "微软AI战略三驾马车：Azure AI、Copilot与Agent如何协同驱动企业智能化 - CSDN",
-      "summary": "微软AI战略三驾马车：Azure AI、Copilot与Agent如何协同驱动企业智能化 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Qa0ZFZ0tVQTV2UENSWnd1enhjalZNYUMyaTBsWXRkM0ZnUnJyUWtmeW1kckpyQ2lza0hrV09uaGozYWpCZmVuMmZGcTN0d3BZLXljdUlLb3BoVi1jZzBrMQ?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "coding",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft"
-        ],
-        "products": [
-          "copilot"
-        ],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "coding",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-13",
-      "canonical_key": "英飞凌推出5 6 kw m crps psu参考设计 助力打造更高密度的企业级ai服务器电源",
-      "normalized_title": "英飞凌推出5 6 kw m crps psu参考设计 助力打造更高密度的企业级ai服务器电源",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IYS1LcGtuelFqS2doeFZ2TGVhLUtZeUdsdTd3dTJlU0w4TEZiUUpQYnh1blg1M3RuM2NsSlpoUlQ4dnE0QUx4T29TcnRiREI1T0xV?oc=5",
-      "title": "英飞凌推出5.6 kW M-CRPS PSU参考设计，助力打造更高密度的企业级AI服务器电源 - 电子工程专辑EE Times China",
-      "summary": "英飞凌推出5.6 kW M-CRPS PSU参考设计，助力打造更高密度的企业级AI服务器电源 电子工程专辑EE Times China",
-      "source": "电子工程专辑EE Times China",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IYS1LcGtuelFqS2doeFZ2TGVhLUtZeUdsdTd3dTJlU0w4TEZiUUpQYnh1blg1M3RuM2NsSlpoUlQ4dnE0QUx4T29TcnRiREI1T0xV?oc=5",
-      "category": "OBC/DCDC",
-      "region": "china",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "dcdc",
-        "design_guide",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [
-          "infineon"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "dcdc",
-          "design_guide",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-13",
-      "canonical_key": "microsoft s massive outlook outage might be over",
-      "normalized_title": "microsoft s massive outlook outage might be over",
-      "normalized_link": "https://www.theverge.com/tech/1032862/microsoft-outlook-down-outage",
-      "title": "Microsoft’s massive Outlook outage might be over",
-      "summary": "Service is recovering for Microsoft Outlook and 365 after an almost two-day outage impacting millions of users around the world. While some apps and features are still running in a degraded state on Friday morning, some people (including Verge staffers) reported that access to their emails had been…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1032862/microsoft-outlook-down-outage",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft"
-        ],
-        "products": [],
-        "actions": [
-          "partnership"
-        ],
-        "topics": [
-          "agent",
-          "incident"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-11-14",
@@ -6169,6 +6022,196 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-14",
+      "canonical_key": "what should companies invest in when ai models keep getting better",
+      "normalized_title": "what should companies invest in when ai models keep getting better",
+      "normalized_link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real…",
+      "source": "NVIDIA Blog",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "chip",
+        "coding",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "production"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "chip",
+          "coding",
+          "company_research",
+          "research",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-14",
+      "canonical_key": "a deeper ai defense holds even when refusal is removed",
+      "normalized_title": "a deeper ai defense holds even when refusal is removed",
+      "normalized_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3dlMHVORHk4Nk5LZkpfQXZpY1NJZHBMMGM2dHdIamQ5eDNMU1V1d3VoYzh5R2VLY2VXSTNCWXVCSF9ZRTFibVhfRTZfbjV4alRaLVQ3MGR0emZzOTBfX3FfSGxPN2lzbURheGpwSV9vWEZsYXdaVVF1dnR4MHBhakhjVnQ0eXhLbmhRaGdqT3pMSzN4cEZZSWRwaVRhQ3JjVHYwV0pDWnFMMGQ3WFhUdm9DUXhIczJxQ0piQjZWUkVLQzM2cWdteU5Dc2J5Zw?oc=5",
+      "title": "A deeper AI defense holds even when refusal is removed. - Microsoft",
+      "summary": "A deeper AI defense holds even when refusal is removed. Microsoft",
+      "source": "Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3dlMHVORHk4Nk5LZkpfQXZpY1NJZHBMMGM2dHdIamQ5eDNMU1V1d3VoYzh5R2VLY2VXSTNCWXVCSF9ZRTFibVhfRTZfbjV4alRaLVQ3MGR0emZzOTBfX3FfSGxPN2lzbURheGpwSV9vWEZsYXdaVVF1dnR4MHBhakhjVnQ0eXhLbmhRaGdqT3pMSzN4cEZZSWRwaVRhQ3JjVHYwV0pDWnFMMGQ3WFhUdm9DUXhIczJxQ0piQjZWUkVLQzM2cWdteU5Dc2J5Zw?oc=5",
+      "category": "AI组织提效",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "ai_research",
+        "company_research",
+        "engineering_productivity"
+      ],
+      "event_signature": {
+        "entities": [
+          "microsoft"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_research",
+          "company_research",
+          "engineering_productivity"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-14",
+      "canonical_key": "openai s altman brockman try to shape dc s ai regulation push",
+      "normalized_title": "openai s altman brockman try to shape dc s ai regulation push",
+      "normalized_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push - CNBC",
+      "summary": "OpenAI's Altman, Brockman try to shape DC's AI regulation push CNBC",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "obc",
+        "power_electronics",
+        "regulation"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "dcdc",
+          "obc",
+          "policy_regulation",
+          "power_electronics",
+          "regulation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-14",
+      "canonical_key": "豆包手机智能体今晚下线 先行者的试错换来了什么",
+      "normalized_title": "豆包手机智能体今晚下线 先行者的试错换来了什么",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMmw2SGlqWkUwTXlSZWM4cUc0TGVqN0lEYk5FYWhzUU5YeEhQTnBfdm9wMDRYT1VqbUtuSE9PTG5TYnpfS21QOFAxSHVkSFpCWDNoZzNDMk9JenpPNUE1ag?oc=5",
+      "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？ - ThePaper.cn",
+      "summary": "豆包手机智能体今晚下线，先行者的试错换来了什么？ ThePaper.cn",
+      "source": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMmw2SGlqWkUwTXlSZWM4cUc0TGVqN0lEYk5FYWhzUU5YeEhQTnBfdm9wMDRYT1VqbUtuSE9PTG5TYnpfS21QOFAxSHVkSFpCWDNoZzNDMk9JenpPNUE1ag?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-14",
+      "canonical_key": "谷歌0元硬刚openai gemini个人智能体免费上线",
+      "normalized_title": "谷歌0元硬刚openai gemini个人智能体免费上线",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUjM5Y0hMQnUwNDZuVzBfdGZ3YmJZVFRjZXRZSUt5cVc3aFNwN1FUbGZNWWJsREplc3pJSngwZE45OUY2RllCeDM1VTI0QQ?oc=5",
+      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36氪",
+      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 36氪",
+      "source": "36氪",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUjM5Y0hMQnUwNDZuVzBfdGZ3YmJZVFRjZXRZSUt5cVc3aFNwN1FUbGZNWWJsREplc3pJSngwZE45OUY2RllCeDM1VTI0QQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "google",
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
