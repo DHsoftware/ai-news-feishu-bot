@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:24:48.243437+08:00",
+  "updated_at": "2026-12-15T23:59:52.361047+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6065,7 +6065,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-14",
@@ -6098,7 +6098,7 @@
           "engineering_productivity"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-14",
@@ -6171,7 +6171,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-14",
@@ -6209,6 +6209,41 @@
           "ai_agent",
           "coding",
           "coding_agent"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-14",
+      "canonical_key": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+      "normalized_title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+      "normalized_link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "source": "Hugging Face - Blog",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "category": "官方研究",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "ai_research",
+        "company_research",
+        "robotics",
+        "simulation_optimization",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_research",
+          "company_research",
+          "robotics",
+          "simulation_optimization",
+          "technical_blog"
         ]
       },
       "seen_count": 1

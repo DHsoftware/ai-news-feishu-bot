@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-15T23:24:48.243437+08:00",
+  "generated_at": "2026-12-15T23:59:52.361047+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
-    "success_count": 18,
-    "failed_count": 4
+    "success_count": 21,
+    "failed_count": 1
   },
   "selection_config": {
     "target_learning_candidate_count": 1,
@@ -17,7 +17,7 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 16,
+    "history_size_before": 17,
     "history_size_after": 17,
     "history_duplicate_count": 11
   },

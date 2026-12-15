@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-15T23:24:48.243437+08:00",
+  "generated_at": "2026-12-15T23:59:52.361047+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
@@ -32,13 +32,13 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 171,
-    "history_size_after": 172,
-    "history_duplicate_count": 46
+    "history_size_before": 172,
+    "history_size_after": 173,
+    "history_duplicate_count": 45
   },
-  "raw_item_count": 5192,
-  "deduped_item_count": 3904,
-  "filtered_item_count": 396,
+  "raw_item_count": 5193,
+  "deduped_item_count": 3906,
+  "filtered_item_count": 403,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -108,35 +108,36 @@
       "selection_reason": "required_productivity"
     },
     {
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push - CNBC",
-      "summary": "OpenAI's Altman, Brockman try to shape DC's AI regulation push CNBC",
-      "summary_source": "rss_description",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "summary_source": "page_meta_description",
       "summary_quality": "low",
-      "published_at": "2026-12-15T22:20:04+08:00",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
+      "published_at": "2026-12-15T23:47:52+08:00",
+      "source": "Hugging Face - Blog",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "language": "en",
       "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
       "source_quality": "",
       "is_official_source": false,
       "tags": [
-        "power_electronics",
-        "obc",
-        "dcdc"
+        "company_research",
+        "technical_blog",
+        "ai_research"
       ],
       "topic_tags": [
-        "dcdc",
-        "obc",
-        "power_electronics",
-        "regulation"
+        "ai_research",
+        "company_research",
+        "robotics",
+        "simulation_optimization",
+        "technical_blog"
       ],
-      "category": "OBC/DCDC",
-      "dedupe_key": "openai s altman brockman try to shape dc s ai regulation push",
-      "canonical_key": "openai s altman brockman try to shape dc s ai regulation push",
-      "normalized_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
-      "score": 56,
+      "category": "官方研究",
+      "dedupe_key": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+      "canonical_key": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+      "normalized_link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "score": 63,
       "selection_reason": "power_electronics_boost"
     },
     {
@@ -208,13 +209,13 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 1288,
-    "history_duplicate": 46,
-    "weak_relevance": 164,
+    "duplicate": 1287,
+    "history_duplicate": 45,
+    "weak_relevance": 166,
     "same_source_limit": 0,
     "china_limit": 0,
     "auto_china_limit": 0,
-    "old_news": 3344,
+    "old_news": 3337,
     "same_entity_limit": 4,
     "similar_selected": 0,
     "company_research_limit": 0,
