@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:30:00.244482+08:00",
+  "updated_at": "2026-12-16T17:49:21.595113+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5844,7 +5844,7 @@
     },
     {
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-15",
       "canonical_key": "what should companies invest in when ai models keep getting better",
       "normalized_title": "what should companies invest in when ai models keep getting better",
       "normalized_link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
@@ -5884,7 +5884,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-14",
@@ -6109,7 +6109,7 @@
           "official_report"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-15",
@@ -6256,6 +6256,94 @@
         "actions": [],
         "topics": [
           "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "doctors are getting paid 500 an hour to create ai clones of themselves",
+      "normalized_title": "doctors are getting paid 500 an hour to create ai clones of themselves",
+      "normalized_link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "A new side hustle for doctors: One startup is paying physicians up to $3,000 to train AI clones of themselves. Drug companies then poll the clones on prescribing habits and treatment preferences at a fraction of the cost of reaching real doctors. It's part of a wave of startups trying to simulate r…",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "category": "全球AI",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "digital_twin"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "digital_twin",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "nvidia reportedly pauses ai chip shipments to china",
+      "normalized_title": "nvidia reportedly pauses ai chip shipments to china",
+      "normalized_link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "category": "AI芯片",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "chip"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "chip"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "a new kind of cyberattack is targeting coding agents",
+      "normalized_title": "a new kind of cyberattack is targeting coding agents",
+      "normalized_link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "coding_agent"
         ]
       },
       "seen_count": 1
