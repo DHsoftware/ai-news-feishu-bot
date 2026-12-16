@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:59:52.361047+08:00",
+  "updated_at": "2026-12-16T17:30:00.244482+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -45,187 +45,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-14",
-      "canonical_key": "introducing chatgpt wallet",
-      "normalized_title": "introducing chatgpt wallet",
-      "normalized_link": "https://openai.com/index/introducing-chatgpt-wallet",
-      "title": "Introducing ChatGPT Wallet",
-      "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/introducing-chatgpt-wallet",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "codex",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [
-          "codex"
-        ],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "codex",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "official_report"
-        ]
-      },
-      "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-14",
-      "last_seen_date": "2026-11-14",
-      "canonical_key": "2026进博会观察 全球ai创新 中国市场扮演什么角色",
-      "normalized_title": "2026进博会观察 全球ai创新 中国市场扮演什么角色",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByN2h1b2pILXVhSERVdkdUdmFjWE16a1gxMFRqRU9MV29UTVF4MkJVUjNMR2dUd2tBenVNSi14MkJRM1VGVGZWVVlsZjJQc1VXTjlHSWthQkJRMWNhVmJLeA?oc=5",
-      "title": "2026进博会观察：全球AI创新，中国市场扮演什么角色？ - ThePaper.cn",
-      "summary": "2026进博会观察：全球AI创新，中国市场扮演什么角色？ ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByN2h1b2pILXVhSERVdkdUdmFjWE16a1gxMFRqRU9MV29UTVF4MkJVUjNMR2dUd2tBenVNSi14MkJRM1VGVGZWVVlsZjJQc1VXTjlHSWthQkJRMWNhVmJLeA?oc=5",
-      "category": "AI组织提效",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "org_productivity",
-        "research",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "org_productivity",
-          "research",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-14",
-      "last_seen_date": "2026-11-14",
-      "canonical_key": "直面ai服务器1u电源痛点 475v高压牛角电容的选型边界与温升控制",
-      "normalized_title": "直面ai服务器1u电源痛点 475v高压牛角电容的选型边界与温升控制",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LbzJuM3U5eXU2X3dSVVJIbmItbHQ0SWQydk0yS0sxVGt4UUJFcmNOU193VFNpM1pLb1JwMDJhbGY5RGFWWlVvU3lzdjN0SG5OWHZiTkRR?oc=5",
-      "title": "直面AI服务器1U电源痛点：475V高压牛角电容的选型边界与温升控制 - Sohu",
-      "summary": "直面AI服务器1U电源痛点：475V高压牛角电容的选型边界与温升控制 Sohu",
-      "source": "Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LbzJuM3U5eXU2X3dSVVJIbmItbHQ0SWQydk0yS0sxVGt4UUJFcmNOU193VFNpM1pLb1JwMDJhbGY5RGFWWlVvU3lzdjN0SG5OWHZiTkRR?oc=5",
-      "category": "OBC/DCDC",
-      "region": "china",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-14",
-      "last_seen_date": "2026-11-14",
-      "canonical_key": "building strong safety evaluations",
-      "normalized_title": "building strong safety evaluations",
-      "normalized_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQ1RoMWFsN1VyVjdlam5YZkZ4M1I1SUNjeWExWm1OcHR5MlRpRmtwU2NIT0dSQUhXSjlfb2hrZGhHYlVRUjUtUzBtRzRZUUZhcE9PNERJekdzNW1PUWhOd0s5MjBRXzVFdnFWZlJ5c0VSak5RZ3lUaA?oc=5",
-      "title": "Building strong safety evaluations - Anthropic",
-      "summary": "Building strong safety evaluations Anthropic",
-      "source": "Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQ1RoMWFsN1VyVjdlam5YZkZ4M1I1SUNjeWExWm1OcHR5MlRpRmtwU2NIT0dSQUhXSjlfb2hrZGhHYlVRUjUtUzBtRzRZUUZhcE9PNERJekdzNW1PUWhOd0s5MjBRXzVFdnFWZlJ5c0VSak5RZ3lUaA?oc=5",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "official_research",
-      "source_type": "research_paper",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "company_research",
-        "official_report",
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "company_research",
-          "official_report",
-          "security"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-14",
-      "last_seen_date": "2026-11-14",
-      "canonical_key": "anthropic sees ai agent swarms patching flaws within a year",
-      "normalized_title": "anthropic sees ai agent swarms patching flaws within a year",
-      "normalized_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTEZFd1lnRm5ob1VYTm5PN3NpeXBobmZIOGhhVDFPbkdXanhOakVwdXhPOWlnRF9Qd0swRTZkNk5RZjFVSWRwaXBLa3VyazNfd1VOQTRDeHE1MUVRZDNqNzJ3OVZjZk1CTXN3dnNNQWtGbk4wUVEzU0NDYkxmUk1uaEthdzJ0bDBSQTJLUWg1WVd4b0pvQzdtMGtqZHZIQmM?oc=5",
-      "title": "Anthropic Sees AI Agent Swarms Patching Flaws Within a Year - BankInfoSecurity",
-      "summary": "Anthropic Sees AI Agent Swarms Patching Flaws Within a Year BankInfoSecurity",
-      "source": "BankInfoSecurity",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTEZFd1lnRm5ob1VYTm5PN3NpeXBobmZIOGhhVDFPbkdXanhOakVwdXhPOWlnRF9Qd0swRTZkNk5RZjFVSWRwaXBLa3VyazNfd1VOQTRDeHE1MUVRZDNqNzJ3OVZjZk1CTXN3dnNNQWtGbk4wUVEzU0NDYkxmUk1uaEthdzJ0bDBSQTJLUWg1WVd4b0pvQzdtMGtqZHZIQmM?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "security"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-15",
@@ -6244,6 +6063,199 @@
           "robotics",
           "simulation_optimization",
           "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "how meesho lets ai clear low",
+      "normalized_title": "how meesho lets ai clear low",
+      "normalized_link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "OpenAI News",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "ai_code_review",
+        "ai_research",
+        "codex",
+        "coding",
+        "coding_agent",
+        "company_research",
+        "official_report"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [
+          "codex"
+        ],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_code_review",
+          "ai_research",
+          "codex",
+          "coding",
+          "coding_agent",
+          "company_research",
+          "model_capability",
+          "official_report"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "anthropic says ai agents now outnumber its employees as workplace automation accelerates",
+      "normalized_title": "anthropic says ai agents now outnumber its employees as workplace automation accelerates",
+      "normalized_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUpXOXczdml4WXpEc1JLR0dNRUFUa2RGeldORTZnZmhZX0R6MjM3cEU1UlJwamMxaUg5YVdjajJfLVQyOGR3Y1NrTmhTUzB0QkRRd25RZGNGSE54WGtyYUk0eGdzSHR6ZFE4cDhXa25CUzBEcUozVll1U3F0RzJ1d2hFbWViQWU4R0tBVWJncm1KclU1Wklhc0ZQaDVxTnZSV2NSN1gxV0U1YTVqQ19TSVlCRlhyR3M?oc=5",
+      "title": "Anthropic Says AI Agents Now Outnumber Its Employees as Workplace Automation Accelerates - Coinpaper",
+      "summary": "Anthropic Says AI Agents Now Outnumber Its Employees as Workplace Automation Accelerates Coinpaper",
+      "source": "Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUpXOXczdml4WXpEc1JLR0dNRUFUa2RGeldORTZnZmhZX0R6MjM3cEU1UlJwamMxaUg5YVdjajJfLVQyOGR3Y1NrTmhTUzB0QkRRd25RZGNGSE54WGtyYUk0eGdzSHR6ZFE4cDhXa25CUzBEcUozVll1U3F0RzJ1d2hFbWViQWU4R0tBVWJncm1KclU1Wklhc0ZQaDVxTnZSV2NSN1gxV0U1YTVqQ19TSVlCRlhyR3M?oc=5",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_transformation",
+        "org_productivity",
+        "research",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_transformation",
+          "org_productivity",
+          "research",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "stmicroelectronics further expands strategic engagement with amazon web services to supply lasers at scale for cloud optical interconnect deployment in ai data centers",
+      "normalized_title": "stmicroelectronics further expands strategic engagement with amazon web services to supply lasers at scale for cloud optical interconnect deployment in ai data centers",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNblhhWEROWk53M2pDWW42N2ZuaElyQzFoLWhxVTZoWnM2ZUExOWFsSzhuRDRscGFIdWdXazBKNmZhanpXa3B6eVZEMjdhUGNZdW5YaDF2X19qX0NWQk50VWt4WGZSeHhLSlYyLVZYc3dOQW1SMGFhZ3RSYUdvRmFYTlEzdnFtMmpjLWVIS3lTVEFwYU12YkJpTzFXaHlaQ1hneGdGbTh3TmlMbUgxQkJtaEhrcXp2UktFSUE2QWdaVUhvMkpmb0ZtY09ZM2lmUDVZRUt4cFkyYkpYLW1KaUxQeUtYQjF0LTl6cERXNVdpYUJncXhlTkFnSUVPLUZuamUwbnBaUlUteEM0TXM5b2phMmJXNVV0TC0tME1MaWRtc05jSmRfN215VHU3Q21vM054N3NfeVpRMGcyYUc2MFdzb0pXcWtxelFXQXZ5akJZX2Q3Sng0OE9r?oc=5",
+      "title": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers - STMicroelectronics",
+      "summary": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers STMicroelectronics",
+      "source": "STMicroelectronics",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNblhhWEROWk53M2pDWW42N2ZuaElyQzFoLWhxVTZoWnM2ZUExOWFsSzhuRDRscGFIdWdXazBKNmZhanpXa3B6eVZEMjdhUGNZdW5YaDF2X19qX0NWQk50VWt4WGZSeHhLSlYyLVZYc3dOQW1SMGFhZ3RSYUdvRmFYTlEzdnFtMmpjLWVIS3lTVEFwYU12YkJpTzFXaHlaQ1hneGdGbTh3TmlMbUgxQkJtaEhrcXp2UktFSUE2QWdaVUhvMkpmb0ZtY09ZM2lmUDVZRUt4cFkyYkpYLW1KaUxQeUtYQjF0LTl6cERXNVdpYUJncXhlTkFnSUVPLUZuamUwbnBaUlUteEM0TXM5b2phMmJXNVV0TC0tME1MaWRtc05jSmRfN215VHU3Q21vM054N3NfeVpRMGcyYUc2MFdzb0pXcWtxelFXQXZ5akJZX2Q3Sng0OE9r?oc=5",
+      "category": "功率电子",
+      "region": "global",
+      "source_group": "technical_report",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "cloud",
+        "company_research",
+        "power_electronics",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "amazon",
+          "aws",
+          "st"
+        ],
+        "products": [],
+        "actions": [
+          "expand"
+        ],
+        "topics": [
+          "cloud",
+          "cloud_platform",
+          "company_research",
+          "power_electronics",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "华为云码道检视修复智能体实测 ai代码审查如何实现91 3 召回率",
+      "normalized_title": "华为云码道检视修复智能体实测 ai代码审查如何实现91 3 召回率",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tT0xuajE4bzQtUHktdzhqek5qZkdpV0p2NENxN1g4Z2E5eDZFMzd0cVZvYVpxWFl2aVA2SjBGc1ZZTXFRQkNFYldETnFwbGlSNDVZTHF4MVNzUFpsMHlF?oc=5",
+      "title": "华为云码道检视修复智能体实测：AI代码审查如何实现91.3%召回率？ - CSDN",
+      "summary": "华为云码道检视修复智能体实测：AI代码审查如何实现91.3%召回率？ CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tT0xuajE4bzQtUHktdzhqek5qZkdpV0p2NENxN1g4Z2E5eDZFMzd0cVZvYVpxWFl2aVA2SjBGc1ZZTXFRQkNFYldETnFwbGlSNDVZTHF4MVNzUFpsMHlF?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ai_code_review",
+        "cloud",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "huawei"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ai_code_review",
+          "cloud",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-15",
+      "canonical_key": "anthropic创始人深度访谈 ai命运看人类选择",
+      "normalized_title": "anthropic创始人深度访谈 ai命运看人类选择",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SRmJpOEwydmoxYXVwZWc2Qi1DZG5ubXdVcXkyNmlpcVRLMllTYVRnSHNBdXhjX0J4RkxwZ3k3OFAxTERmbU9RTzB1VlB6cTFJLXFZV0loUk9WY1hyYU02dw?oc=5",
+      "title": "Anthropic创始人深度访谈：AI命运看人类选择 - ThePaper.cn",
+      "summary": "Anthropic创始人深度访谈：AI命运看人类选择 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SRmJpOEwydmoxYXVwZWc2Qi1DZG5ubXdVcXkyNmlpcVRLMllTYVRnSHNBdXhjX0J4RkxwZ3k3OFAxTERmbU9RTzB1VlB6cTFJLXFZV0loUk9WY1hyYU02dw?oc=5",
+      "category": "研究论文",
+      "region": "china",
+      "source_group": "auto_china",
+      "source_type": "",
+      "topic_tags": [
+        "research"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "research"
         ]
       },
       "seen_count": 1
