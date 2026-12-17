@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-17T09:46:47.243899+08:00",
+  "generated_at": "2026-12-17T10:19:39.850285+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
@@ -17,7 +17,7 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 17,
+    "history_size_before": 16,
     "history_size_after": 16,
     "history_duplicate_count": 11
   },
