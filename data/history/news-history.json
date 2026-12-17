@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:49:21.595113+08:00",
+  "updated_at": "2026-12-17T09:46:47.243899+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -45,164 +45,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-15",
-      "last_seen_date": "2026-11-15",
-      "canonical_key": "ai models hate python and love php we asked 12 of them 1 200 times",
-      "normalized_title": "ai models hate python and love php we asked 12 of them 1 200 times",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFhjNl82dHhMdUwtdk8xTEdmeExRaFVqRUY2RldrakNDbFRYNjJOMWRDbUlLTHBidUFrR2lLaUN1bDNDbS1QYXJDYndrd2VRclVzazlxSDhyY2RKQm80QWl5YWNEcmpVOUtXcGtsWkhwSmtwamhTM20tSWxveWcyZlEwaEtfN1RBbTF5eEx1YVZoTEUtWjh4NkthWDlmSG9KTzBzYjFUSWI?oc=5",
-      "title": "AI models hate Python and love PHP: we asked 12 of them 1,200 times - The JetBrains Blog",
-      "summary": "AI models hate Python and love PHP: we asked 12 of them 1,200 times The JetBrains Blog",
-      "source": "The JetBrains Blog",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFhjNl82dHhMdUwtdk8xTEdmeExRaFVqRUY2RldrakNDbFRYNjJOMWRDbUlLTHBidUFrR2lLaUN1bDNDbS1QYXJDYndrd2VRclVzazlxSDhyY2RKQm80QWl5YWNEcmpVOUtXcGtsWkhwSmtwamhTM20tSWxveWcyZlEwaEtfN1RBbTF5eEx1YVZoTEUtWjh4NkthWDlmSG9KTzBzYjFUSWI?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_blog",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "coding_agent",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "coding_agent",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-15",
-      "last_seen_date": "2026-11-15",
-      "canonical_key": "ai s anti change agents",
-      "normalized_title": "ai s anti change agents",
-      "normalized_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ldUJGUWpQTWRUUU9MMnJ1Ty1obmhRTUpzZkwyZWZrUEp2Vkg5VkNIY1ZIc2NCZVp4YTd5Q1VBUXlVeXhDdS1TRnNxT1RjVkRYS2R4TDRVUkNYUDgwNGFDbkNVN3hIZkk3OTROVldfd2cwcE5xM0E?oc=5",
-      "title": "AI's anti-change agents - Axios",
-      "summary": "AI's anti-change agents Axios",
-      "source": "Axios",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ldUJGUWpQTWRUUU9MMnJ1Ty1obmhRTUpzZkwyZWZrUEp2Vkg5VkNIY1ZIc2NCZVp4YTd5Q1VBUXlVeXhDdS1TRnNxT1RjVkRYS2R4TDRVUkNYUDgwNGFDbkNVN3hIZkk3OTROVldfd2cwcE5xM0E?oc=5",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-15",
-      "last_seen_date": "2026-11-15",
-      "canonical_key": "观察丨openai撤销独立机器人团队 通用模型 打穿 具身智能",
-      "normalized_title": "观察丨openai撤销独立机器人团队 通用模型 打穿 具身智能",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kTks5NHhEMFlZSkk0YlBBY1BlWUt5MnJHSUR2aUxBTzZ2d0pYMW9SVC03bTA2czFTYjVjenJyRFBqanlVRjY0M05XM3dVQ3hqdm8zTXo5ZG8yUDdPbE5mYw?oc=5",
-      "title": "观察丨OpenAI撤销独立机器人团队，通用模型“打穿”具身智能？ - ThePaper.cn",
-      "summary": "观察丨OpenAI撤销独立机器人团队，通用模型“打穿”具身智能？ ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kTks5NHhEMFlZSkk0YlBBY1BlWUt5MnJHSUR2aUxBTzZ2d0pYMW9SVC03bTA2czFTYjVjenJyRFBqanlVRjY0M05XM3dVQ3hqdm8zTXo5ZG8yUDdPbE5mYw?oc=5",
-      "category": "研究论文",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "research",
-        "robotics"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "research",
-          "robotics"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-15",
-      "last_seen_date": "2026-11-15",
-      "canonical_key": "a step toward defining the standard model on a lattice",
-      "normalized_title": "a step toward defining the standard model on a lattice",
-      "normalized_link": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "category": "官方研究",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "ai_research",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_research",
-          "company_research",
-          "model_capability",
-          "official_report"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-15",
-      "last_seen_date": "2026-11-15",
-      "canonical_key": "techcrunch mobility the nvidia backup plan for china s self",
-      "normalized_title": "techcrunch mobility the nvidia backup plan for china s self",
-      "normalized_link": "https://techcrunch.com/2026/11/15/techcrunch-mobility-the-nvidia-backup-plan-for-chinas-self-driving-industry",
-      "title": "TechCrunch Mobility: The Nvidia backup plan for China’s self-driving industry",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and now, more than ever, the role AI is playing in it.",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/15/techcrunch-mobility-the-nvidia-backup-plan-for-chinas-self-driving-industry/",
-      "category": "自动驾驶",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "autonomous_driving"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "autonomous_driving"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-16",
@@ -6069,7 +5911,7 @@
     },
     {
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-16",
       "canonical_key": "how meesho lets ai clear low",
       "normalized_title": "how meesho lets ai clear low",
       "normalized_link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
@@ -6109,7 +5951,7 @@
           "official_report"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-15",
@@ -6344,6 +6186,148 @@
           "agent",
           "ai_agent",
           "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-16",
+      "last_seen_date": "2026-12-16",
+      "canonical_key": "from copilots to autonomous agents ai and the 24 hour global automotive enterprise",
+      "normalized_title": "from copilots to autonomous agents ai and the 24 hour global automotive enterprise",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTZTdjFYMFhYdDJsam9yeXY5SWlBU29mS1FTX3Izay02bGk2WTlJSnA3RGpZb3paekNVZUhLb3VoSUhSQ0hTMTlKQzA0bl91ZE5PLURVS1V0QTZwSjkyQUdDZDR4enJxUTI3bHhWYklpMXNqMndiblNOZFVlZ2U5bXNYTEJma3NZRTAzY09hbmg2TGd6WkIzclJfZ1VIeGtraXdPUkJ2TjMydw?oc=5",
+      "title": "From Copilots to Autonomous Agents: AI and the 24-Hour Global Automotive Enterprise - MEXICONOW",
+      "summary": "From Copilots to Autonomous Agents: AI and the 24-Hour Global Automotive Enterprise MEXICONOW",
+      "source": "MEXICONOW",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTZTdjFYMFhYdDJsam9yeXY5SWlBU29mS1FTX3Izay02bGk2WTlJSnA3RGpZb3paekNVZUhLb3VoSUhSQ0hTMTlKQzA0bl91ZE5PLURVS1V0QTZwSjkyQUdDZDR4enJxUTI3bHhWYklpMXNqMndiblNOZFVlZ2U5bXNYTEJma3NZRTAzY09hbmg2TGd6WkIzclJfZ1VIeGtraXdPUkJ2TjMydw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "ai_transformation",
+        "automotive",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "ai_transformation",
+          "automotive",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-16",
+      "last_seen_date": "2026-12-16",
+      "canonical_key": "stmicroelectronics acquires laser capabilities from almae and unveils st lumiere the industry s most comprehensive semiconductor technology platform to tackle the ai infrastructure connectivity bottleneck",
+      "normalized_title": "stmicroelectronics acquires laser capabilities from almae and unveils st lumiere the industry s most comprehensive semiconductor technology platform to tackle the ai infrastructure connectivity bottleneck",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFR2QXp0dzhObzJVNDVsMUo4cUZ3QWNrMnN4NjlrclF0U0hXOU5yMElEX3BXTXgyVFBDVU9FZ08wNno2ODVJTlE5anlDSlhBTDVja2RaLUxoN3BjaHJjbDJLMm51LUpid3VaLWlPYVpEQklkUDBsZU9OQkpnbWZCTkM3X2ZsX2NDM3pJVXl5dHZFQkFRRV9kR2FXZGx6NFRHT290YUZyckItTjdrcENSU2VhLWRveFRibXVvT3BEUERzUU05LU5uNFZMWkdTbC0ySmdiaW55OVR2OHRZenhaZW9QYw?oc=5",
+      "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck - STMicroelectronics",
+      "summary": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck STMicroelectronics",
+      "source": "STMicroelectronics",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFR2QXp0dzhObzJVNDVsMUo4cUZ3QWNrMnN4NjlrclF0U0hXOU5yMElEX3BXTXgyVFBDVU9FZ08wNno2ODVJTlE5anlDSlhBTDVja2RaLUxoN3BjaHJjbDJLMm51LUpid3VaLWlPYVpEQklkUDBsZU9OQkpnbWZCTkM3X2ZsX2NDM3pJVXl5dHZFQkFRRV9kR2FXZGx6NFRHT290YUZyckItTjdrcENSU2VhLWRveFRibXVvT3BEUERzUU05LU5uNFZMWkdTbC0ySmdiaW55OVR2OHRZenhaZW9QYw?oc=5",
+      "category": "功率电子",
+      "region": "global",
+      "source_group": "technical_report",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "company_research",
+        "power_electronics",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "st"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "company_research",
+          "power_electronics",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-16",
+      "last_seen_date": "2026-12-16",
+      "canonical_key": "递刀给幼儿 撒谎隐瞒 anthropic 实测大模型控制机器人有安全风险",
+      "normalized_title": "递刀给幼儿 撒谎隐瞒 anthropic 实测大模型控制机器人有安全风险",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxR3RvYy1obDJCamlYZE9vS0g1VnJXYlE1c29kY05QNC1CaXZWRGZNdW9kaFpiY1htSXZVS3hRc3I1Yl9tTFlKdC1VckRpeUxVdXBSUVhpa3BXN0ludHVUa3dHaUdqcW96MWc?oc=5",
+      "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险 - 雷峰网",
+      "summary": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险 雷峰网",
+      "source": "雷峰网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxR3RvYy1obDJCamlYZE9vS0g1VnJXYlE1c29kY05QNC1CaXZWRGZNdW9kaFpiY1htSXZVS3hRc3I1Yl9tTFlKdC1VckRpeUxVdXBSUVhpa3BXN0ludHVUa3dHaUdqcW96MWc?oc=5",
+      "category": "全球AI",
+      "region": "china",
+      "source_group": "auto_china",
+      "source_type": "",
+      "topic_tags": [
+        "llm",
+        "robotics",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "llm",
+          "model_capability",
+          "robotics",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-16",
+      "last_seen_date": "2026-12-16",
+      "canonical_key": "even apple can t make health age a good idea",
+      "normalized_title": "even apple can t make health age a good idea",
+      "normalized_link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "title": "Even Apple can’t make ‘health age’ a good idea",
+      "summary": "The new Health app says my age has ranged from -1 to +4 years in 2026. I remain 38. | Photo: Victoria Song / The Verge This is Optimizer , a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change y…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "apple",
+          "meta"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent"
         ]
       },
       "seen_count": 1
