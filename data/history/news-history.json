@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:19:39.850285+08:00",
+  "updated_at": "2026-12-18T08:35:52.651924+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -133,174 +133,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-16",
-      "canonical_key": "rockwell automation integrates nvidia omniverse into emulate3d to advance industrial simulation and ai powered factory design",
-      "normalized_title": "rockwell automation integrates nvidia omniverse into emulate3d to advance industrial simulation and ai powered factory design",
-      "normalized_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzdDY1Q5aWhITDlMOWZmUFFHQkUtUkt5VUtsc2N3QWYwWm9sWTluSXR4UU8zZ25xZEV4YmdNNDU2Qm56MzlMYVA3UnBNZ2tSUlc1RUJtSmhrYVh4YnhzdVhTWmtDMVNOeThfb3h1aGVud1BKQlp4WnIxNGFQbmo2YWFrNkxYUEpxZnJzR0NuWTJqYmJYMkNnYWxlZzlfbWVQbUVrTmg0N29UVFgtR1Npa2xsTllXWkx4SEJhSG9UbElOZy11WlYwRlJpZW9aTkthVkc3TDg2b2tGTldoYjRwOFozbklOcXM?oc=5",
-      "title": "Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D to Advance Industrial Simulation and AI-Powered Factory Design - Macau Business",
-      "summary": "Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D to Advance Industrial Simulation and AI-Powered Factory Design Macau Business",
-      "source": "Macau Business",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzdDY1Q5aWhITDlMOWZmUFFHQkUtUkt5VUtsc2N3QWYwWm9sWTluSXR4UU8zZ25xZEV4YmdNNDU2Qm56MzlMYVA3UnBNZ2tSUlc1RUJtSmhrYVh4YnhzdVhTWmtDMVNOeThfb3h1aGVud1BKQlp4WnIxNGFQbmo2YWFrNkxYUEpxZnJzR0NuWTJqYmJYMkNnYWxlZzlfbWVQbUVrTmg0N29UVFgtR1Npa2xsTllXWkx4SEJhSG9UbElOZy11WlYwRlJpZW9aTkthVkc3TDg2b2tGTldoYjRwOFozbklOcXM?oc=5",
-      "category": "AI组织提效",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "org_productivity",
-        "simulation_optimization",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "org_productivity",
-          "simulation_optimization",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-16",
-      "canonical_key": "剑桥 牛津大学等联合发文 智能爆炸的可能路径与治理挑战",
-      "normalized_title": "剑桥 牛津大学等联合发文 智能爆炸的可能路径与治理挑战",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SRV9BQTg4V1BWWFF5bU1xdVkzY1ZJT3BXVlFtYnVUc01QSnZOYU92S1A3R2VVNXpNVnNvbTNnTU5Ia1p1bG1ESHFKazd0eWszOGJvRWxFdGFQQTh6bGFsZw?oc=5",
-      "title": "剑桥、牛津大学等联合发文：智能爆炸的可能路径与治理挑战 - 信息化观察网",
-      "summary": "剑桥、牛津大学等联合发文：智能爆炸的可能路径与治理挑战 信息化观察网",
-      "source": "信息化观察网",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SRV9BQTg4V1BWWFF5bU1xdVkzY1ZJT3BXVlFtYnVUc01QSnZOYU92S1A3R2VVNXpNVnNvbTNnTU5Ia1p1bG1ESHFKazd0eWszOGJvRWxFdGFQQTh6bGFsZw?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-16",
-      "canonical_key": "ai生成的代码必须开源 开发者吵翻了 被开源代码喂大的anthropic 怕是第一个不同意",
-      "normalized_title": "ai生成的代码必须开源 开发者吵翻了 被开源代码喂大的anthropic 怕是第一个不同意",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sa1AtU1NKaDBPM05FdERGN3lCcnpVRUtlWnFIZ042SEZwbXZNQXI5bUpxQ3hMOEVuSFNESGdqMFNGMzF1OVhDSE9CMXJNak5yWGU1MA?oc=5",
-      "title": "“AI生成的代码必须开源，”开发者吵翻了，被开源代码喂大的Anthropic 怕是第一个不同意 - 虎嗅",
-      "summary": "“AI生成的代码必须开源，”开发者吵翻了，被开源代码喂大的Anthropic 怕是第一个不同意 虎嗅",
-      "source": "虎嗅",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sa1AtU1NKaDBPM05FdERGN3lCcnpVRUtlWnFIZ042SEZwbXZNQXI5bUpxQ3hMOEVuSFNESGdqMFNGMzF1OVhDSE9CMXJNak5yWGU1MA?oc=5",
-      "category": "开源模型",
-      "region": "china",
-      "source_group": "china",
-      "source_type": "",
-      "topic_tags": [
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "opensource"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-16",
-      "canonical_key": "ibm翟峰 重塑ai运营模式 构建可管控 可复用 可衡量的企业级ai能力",
-      "normalized_title": "ibm翟峰 重塑ai运营模式 构建可管控 可复用 可衡量的企业级ai能力",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JbExqZ0tPNHdmQ2NjYm9PWkV0WGlpYzRmMFU2NW8tSGtGRnpkeV84S2wtSWdZMnJKSGVWaFZYMENvUzN2WERiMnVhUzlidlMybXo5SVE1U3J1NERrVDhoV3NTZw?oc=5",
-      "title": "IBM翟峰：重塑AI运营模式，构建可管控、可复用、可衡量的企业级AI能力 - IBM",
-      "summary": "IBM翟峰：重塑AI运营模式，构建可管控、可复用、可衡量的企业级AI能力 IBM",
-      "source": "IBM",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JbExqZ0tPNHdmQ2NjYm9PWkV0WGlpYzRmMFU2NW8tSGtGRnpkeV84S2wtSWdZMnJKSGVWaFZYMENvUzN2WERiMnVhUzlidlMybXo5SVE1U3J1NERrVDhoV3NTZw?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_transformation",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_transformation",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-16",
-      "canonical_key": "大模型挖到了金子 anthropic挖到了吗",
-      "normalized_title": "大模型挖到了金子 anthropic挖到了吗",
-      "normalized_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OcjhaZWhuMERpUnY1bmVfUkZkdHlWamRIYmg3aEl6RDRQU09NbkIzZ3lBUEpBOXN6SENIa1BEZWU1TjVONWtlRDJWZXdZQzNhaW85YklJaGpvWGdmeG84UVEzd2g4OTdwRm44eg?oc=5",
-      "title": "大模型挖到了金子，Anthropic挖到了吗？ - 腾讯新闻",
-      "summary": "大模型挖到了金子，Anthropic挖到了吗？ 腾讯新闻",
-      "source": "腾讯新闻",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OcjhaZWhuMERpUnY1bmVfUkZkdHlWamRIYmg3aEl6RDRQU09NbkIzZ3lBUEpBOXN6SENIa1BEZWU1TjVONWtlRDJWZXdZQzNhaW85YklJaGpvWGdmeG84UVEzd2g4OTdwRm44eg?oc=5",
-      "category": "中国AI",
-      "region": "china",
-      "source_group": "china",
-      "source_type": "",
-      "topic_tags": [
-        "llm"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "llm",
-          "model_capability"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-11-17",
@@ -6331,6 +6163,188 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "canonical_key": "perfectted is making ai everyone s advantage",
+      "normalized_title": "perfectted is making ai everyone s advantage",
+      "normalized_link": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "OpenAI News",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "ai_research",
+        "codex",
+        "coding",
+        "coding_agent",
+        "company_research",
+        "official_report"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [
+          "codex"
+        ],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_research",
+          "codex",
+          "coding",
+          "coding_agent",
+          "company_research",
+          "official_report"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "canonical_key": "8 best self hosted ci cd tools for 2027",
+      "normalized_title": "8 best self hosted ci cd tools for 2027",
+      "normalized_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IbE1DNGJBLW1ELWVQR3E2VHpnYllQQ0VFUlNhd2gtRW5oWkNUVFZZVzZUc2VTMjZCMWJEY0pySEEzNElONnI4UVVHWlVzZnJPcVZWcm1QT0hVb0w4UFZsRmJndHVvWTNEUGpUVnk3cXZJVkNGNm1GYTZXdnRDUQ?oc=5",
+      "title": "8 Best Self-Hosted CI/CD Tools for 2027 - The JetBrains Blog",
+      "summary": "8 Best Self-Hosted CI/CD Tools for 2027 The JetBrains Blog",
+      "source": "The JetBrains Blog",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IbE1DNGJBLW1ELWVQR3E2VHpnYllQQ0VFUlNhd2gtRW5oWkNUVFZZVzZUc2VTMjZCMWJEY0pySEEzNElONnI4UVVHWlVzZnJPcVZWcm1QT0hVb0w4UFZsRmJndHVvWTNEUGpUVnk3cXZJVkNGNm1GYTZXdnRDUQ?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_blog",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ci_cd",
+        "coding_agent",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ci_cd",
+          "coding_agent",
+          "company_research",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "canonical_key": "controlling and tracing durable simulation agents with openshell and nvidia nemo relay",
+      "normalized_title": "controlling and tracing durable simulation agents with openshell and nvidia nemo relay",
+      "normalized_link": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,... Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes c…",
+      "source": "NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_research",
+        "company_research",
+        "regulation",
+        "simulation_optimization",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_research",
+          "company_research",
+          "policy_regulation",
+          "regulation",
+          "simulation_optimization",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "canonical_key": "ai编程工具深度实测 从补全到agent 开发者的提效与新护城河",
+      "normalized_title": "ai编程工具深度实测 从补全到agent 开发者的提效与新护城河",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53cWRDekp0OUM3MVVuSVBLNUR6dEJCN0tKd0hiMG1yVVcwM2FOMms3X3NYbUlXeVVZdjJfWm5kalhCdW81aEZqN1hpVXh4aGdjWjBNVTFnSTN6a21CZkhn?oc=5",
+      "title": "AI编程工具深度实测：从补全到Agent，开发者的提效与新护城河 - CSDN",
+      "summary": "AI编程工具深度实测：从补全到Agent，开发者的提效与新护城河 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53cWRDekp0OUM3MVVuSVBLNUR6dEJCN0tKd0hiMG1yVVcwM2FOMms3X3NYbUlXeVVZdjJfWm5kalhCdW81aEZqN1hpVXh4aGdjWjBNVTFnSTN6a21CZkhn?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "canonical_key": "openai skydive一夜创飞具身智能 宇树才是 大睡理论 面壁人",
+      "normalized_title": "openai skydive一夜创飞具身智能 宇树才是 大睡理论 面壁人",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rallfRUVSalJVVGp0TWFmZFM2WjRJMGVPazdmTmhsalMzTENTaE9sYjYtMG0zQzRQaTVEdExiQnZvQi1aS2ZXXzVmTlNDNUk1Z1Iw?oc=5",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人 - 电子工程专辑EE Times China",
+      "summary": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人 电子工程专辑EE Times China",
+      "source": "电子工程专辑EE Times China",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rallfRUVSalJVVGp0TWFmZFM2WjRJMGVPazdmTmhsalMzTENTaE9sYjYtMG0zQzRQaTVEdExiQnZvQi1aS2ZXXzVmTlNDNUk1Z1Iw?oc=5",
+      "category": "全球AI",
+      "region": "china",
+      "source_group": "auto_china",
+      "source_type": "",
+      "topic_tags": [
+        "robotics"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "robotics"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }

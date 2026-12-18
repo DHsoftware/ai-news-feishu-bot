@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:19:39.850285+08:00",
+  "updated_at": "2026-12-18T08:35:52.651924+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -373,7 +373,7 @@
     },
     {
       "first_seen_date": "2026-12-02",
-      "last_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-17",
       "canonical_key": "codex cli release 0 172 0",
       "normalized_title": "codex cli release 0 172 0",
       "normalized_link": "https://developers.openai.com/codex/changelog",
@@ -422,7 +422,7 @@
           "workflow"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-03",
