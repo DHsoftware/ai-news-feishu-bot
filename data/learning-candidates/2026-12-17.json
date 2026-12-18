@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-18T08:35:52.651924+08:00",
+  "generated_at": "2026-12-18T09:28:25.031143+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
@@ -19,7 +19,7 @@
     "similarity_threshold": 0.82,
     "history_size_before": 16,
     "history_size_after": 16,
-    "history_duplicate_count": 10
+    "history_duplicate_count": 11
   },
   "raw_item_count": 70,
   "deduped_item_count": 24,
@@ -59,9 +59,9 @@
   ],
   "rejected_stats": {
     "duplicate": 46,
-    "history_duplicate": 10,
+    "history_duplicate": 11,
     "same_source_limit": 0,
-    "old_resource": 13,
+    "old_resource": 12,
     "similar_selected": 0,
     "google_or_youtube_deprioritized": 0,
     "low_quality_learning_source": 0
