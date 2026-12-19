@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:30:01.132207+08:00",
+  "updated_at": "2026-12-19T09:14:18.413458+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -660,7 +660,7 @@
           "model_capability"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     }
   ]
 }
