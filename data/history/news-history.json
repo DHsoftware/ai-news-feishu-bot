@@ -1,340 +1,8 @@
 {
-  "updated_at": "2026-12-18T09:28:25.031143+08:00",
+  "updated_at": "2026-12-19T08:30:01.132207+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "阿里开源ai代码审查工具登顶github 如何解决code review疲劳",
-      "normalized_title": "阿里开源ai代码审查工具登顶github 如何解决code review疲劳",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FY1N4TjQ0Q3gwdGlwYXpPSk1qMXc4VlB5SjByUDQ5U1NHdTkzV1RmM3VhTFJvZW5tenpVeVJsMGNXRGFIRnNndmw2QjNuRE9ydnpfSDUwa2diVEJJT3pR?oc=5",
-      "title": "阿里开源AI代码审查工具登顶GitHub，如何解决Code Review疲劳 - CSDN",
-      "summary": "阿里开源AI代码审查工具登顶GitHub，如何解决Code Review疲劳 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FY1N4TjQ0Q3gwdGlwYXpPSk1qMXc4VlB5SjByUDQ5U1NHdTkzV1RmM3VhTFJvZW5tenpVeVJsMGNXRGFIRnNndmw2QjNuRE9ydnpfSDUwa2diVEJJT3pR?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent",
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [
-          "github"
-        ],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent",
-          "opensource"
-        ]
-      },
-      "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "nvidia sweeps mlperf training and endpoints as vera rubin debuts with leading performance",
-      "normalized_title": "nvidia sweeps mlperf training and endpoints as vera rubin debuts with leading performance",
-      "normalized_link": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
-      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-      "summary": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x gen…",
-      "source": "NVIDIA Blog",
-      "link": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_research",
-        "benchmark",
-        "chip",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [
-          "rubin",
-          "vera"
-        ],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_research",
-          "benchmark",
-          "chip",
-          "company_research",
-          "inference",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-16",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "helping ai coding agents work smarter for less",
-      "normalized_title": "helping ai coding agents work smarter for less",
-      "normalized_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMC1vbDhQcGpubTdvZG5BUmhZOHRidDFKMTdTLXo2SWk5RDg3THlEc2p2S3dCMXUtb28taWo1aERsNUJBRnlfUE1SeERkMFZVY01aVWh5NHpvR0dRdEpsQk9DQnNrODBQLXpnVklkUnB1Wm9ydjVZbnc1SVVReGVFQ0Z0UV9aRTVzNFBiTTZHMXdFb0dfcE04WXQ1V2xwY2QxWG1ZQms0SVhIcVp2X1VuY3dxRnNJN3pBNkJfT3gteWFfWW9vdGc?oc=5",
-      "title": "Helping AI coding agents work smarter, for less - Microsoft",
-      "summary": "Helping AI coding agents work smarter, for less Microsoft",
-      "source": "Microsoft",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMC1vbDhQcGpubTdvZG5BUmhZOHRidDFKMTdTLXo2SWk5RDg3THlEc2p2S3dCMXUtb28taWo1aERsNUJBRnlfUE1SeERkMFZVY01aVWh5NHpvR0dRdEpsQk9DQnNrODBQLXpnVklkUnB1Wm9ydjVZbnc1SVVReGVFQ0Z0UV9aRTVzNFBiTTZHMXdFb0dfcE04WXQ1V2xwY2QxWG1ZQms0SVhIcVp2X1VuY3dxRnNJN3pBNkJfT3gteWFfWW9vdGc?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "official_research",
-      "source_type": "research_paper",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "engineering_productivity"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "engineering_productivity"
-        ]
-      },
-      "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "california sues openai after ai agents repeatedly went rogue",
-      "normalized_title": "california sues openai after ai agents repeatedly went rogue",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVlpRnNCd2hZNjJyRlo2enJmZmxEaU5yMEhQWnRTYkJLN2ZsU0lQYXdtT3NEcUdnWlltOEJ1ZkZ1SVZjX0o5SFVDOVVWdmtNMGVzb3pjZGJIN0o0ejE1VzdaY1ZZM2pwV2hSRHVyMWU4SGZMbUJ4TGtyNzRmS0cyVGllMkdKR0RsWmNST2tMQ1pFOEstcWl0NXh0bGlranBuOXc?oc=5",
-      "title": "California Sues OpenAI After AI Agents Repeatedly Went Rogue - Variety",
-      "summary": "California Sues OpenAI After AI Agents Repeatedly Went Rogue Variety",
-      "source": "Variety",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVlpRnNCd2hZNjJyRlo2enJmZmxEaU5yMEhQWnRTYkJLN2ZsU0lQYXdtT3NEcUdnWlltOEJ1ZkZ1SVZjX0o5SFVDOVVWdmtNMGVzb3pjZGJIN0o0ejE1VzdaY1ZZM2pwV2hSRHVyMWU4SGZMbUJ4TGtyNzRmS0cyVGllMkdKR0RsWmNST2tMQ1pFOEstcWl0NXh0bGlranBuOXc?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "白线日报 美国收紧先进 ai 芯片远程访问 openai 锁定 457 mw amd 算力",
-      "normalized_title": "白线日报 美国收紧先进 ai 芯片远程访问 openai 锁定 457 mw amd 算力",
-      "normalized_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTktDaUV0akhfTmlSRVpDMXd6V0MwaDQwT09YanNmY2k1UUpMcE5XZjVwQzE5X1BRUVpjNF9CWXFVbWQ2QjBqU1RqLXlRYWlEZlRpOVNleDVFenozOVZhZERoVmpWamJoc3NpbTRYOHZHZGVNS1lFY2ltT282X2tFYVpZQjFacFRpazR4VzJaUEtmeWx4MmpONmU0enVqMU1yTmxDbTVVMFpRalQ4SWhCOQ?oc=5",
-      "title": "白线日报｜美国收紧先进 AI 芯片远程访问，OpenAI 锁定 457 MW AMD 算力 - 吴说",
-      "summary": "白线日报｜美国收紧先进 AI 芯片远程访问，OpenAI 锁定 457 MW AMD 算力 吴说",
-      "source": "吴说",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTktDaUV0akhfTmlSRVpDMXd6V0MwaDQwT09YanNmY2k1UUpMcE5XZjVwQzE5X1BRUVpjNF9CWXFVbWQ2QjBqU1RqLXlRYWlEZlRpOVNleDVFenozOVZhZERoVmpWamJoc3NpbTRYOHZHZGVNS1lFY2ltT282X2tFYVpZQjFacFRpazR4VzJaUEtmeWx4MmpONmU0enVqMU1yTmxDbTVVMFpRalQ4SWhCOQ?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "building ai that can work across the enterprise",
-      "normalized_title": "building ai that can work across the enterprise",
-      "normalized_link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise",
-      "title": "Building AI that can work across the enterprise",
-      "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a d…",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_transformation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_transformation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "co designing sparse attention for efficient long",
-      "normalized_title": "co designing sparse attention for efficient long",
-      "normalized_link": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference",
-      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
-      "summary": "Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thousands. At those lengths,... Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thous…",
-      "source": "NVIDIA Technical Blog",
-      "link": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "chip",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "chip",
-          "company_research",
-          "inference",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "copilot is the new os for work and now office runs inside of it",
-      "normalized_title": "copilot is the new os for work and now office runs inside of it",
-      "normalized_link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote",
-      "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-      "summary": "Opening the keynote at its Ignite event, Microsoft CEO Satya Nadella outlined the company's vision for its new \"frontier ecosystem,\" announcing Tuesday the general availability of Word, Excel, and PowerPoint inside Copilot, which he described as \"the new OS for work.\" The announcement is a striking…",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "coding"
-      ],
-      "event_signature": {
-        "entities": [
-          "microsoft"
-        ],
-        "products": [
-          "copilot"
-        ],
-        "actions": [
-          "availability"
-        ],
-        "topics": [
-          "agent",
-          "coding"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "harvard researchers find ai coding agents shifted the bottleneck to code review",
-      "normalized_title": "harvard researchers find ai coding agents shifted the bottleneck to code review",
-      "normalized_link": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-18",
       "last_seen_date": "2026-11-18",
@@ -6244,7 +5912,7 @@
     },
     {
       "first_seen_date": "2026-12-17",
-      "last_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-18",
       "canonical_key": "controlling and tracing durable simulation agents with openshell and nvidia nemo relay",
       "normalized_title": "controlling and tracing durable simulation agents with openshell and nvidia nemo relay",
       "normalized_link": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
@@ -6280,7 +5948,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-17",
@@ -6345,6 +6013,160 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18",
+      "canonical_key": "staying in the loop measuring human oversight of agent",
+      "normalized_title": "staying in the loop measuring human oversight of agent",
+      "normalized_link": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "ai_research",
+        "codex",
+        "coding",
+        "coding_agent",
+        "company_research",
+        "official_report"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [
+          "codex"
+        ],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_research",
+          "codex",
+          "coding",
+          "coding_agent",
+          "company_research",
+          "official_report",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18",
+      "canonical_key": "字节 腾讯 百度 阿里 ai办公的 组织进化赛 正式鸣枪",
+      "normalized_title": "字节 腾讯 百度 阿里 ai办公的 组织进化赛 正式鸣枪",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsWk1URlMxeWlsWFRCX3RLeGNZUFNQNUl4eVRVM3cwby1LV09vc2FtZGY3RmxyUWpXc2pnenc2UzdhV1pUcWMycVBWMlpwLW5TZUxpa0pfOXBSdzVrSXp1Vw?oc=5",
+      "title": "字节、腾讯、百度、阿里，AI办公的“组织进化赛” 正式鸣枪 - ThePaper.cn",
+      "summary": "字节、腾讯、百度、阿里，AI办公的“组织进化赛” 正式鸣枪 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsWk1URlMxeWlsWFRCX3RLeGNZUFNQNUl4eVRVM3cwby1LV09vc2FtZGY3RmxyUWpXc2pnenc2UzdhV1pUcWMycVBWMlpwLW5TZUxpa0pfOXBSdzVrSXp1Vw?oc=5",
+      "category": "AI组织提效",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "org_productivity",
+        "research",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_transformation",
+          "org_productivity",
+          "research",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18",
+      "canonical_key": "gpt周报 豆包工作日活1200万 openai发布电脑操作智能体skydive openai新产品掀起唇语破译热",
+      "normalized_title": "gpt周报 豆包工作日活1200万 openai发布电脑操作智能体skydive openai新产品掀起唇语破译热",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNXB2WnQ4UUY4cVg0Z1dkNXpUUXdPM09ydXJGQ3k5U2NPY2pZYUxyWjFkeDlkLXV5SG1oY2hNYlIwSjhsMEpIMENSZ0VXRmlGeEVKMXhqdDhnTUhydHJGclpLajk?oc=5",
+      "title": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热 - 财新",
+      "summary": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热 财新",
+      "source": "财新",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNXB2WnQ4UUY4cVg0Z1dkNXpUUXdPM09ydXJGQ3k5U2NPY2pZYUxyWjFkeDlkLXV5SG1oY2hNYlIwSjhsMEpIMENSZ0VXRmlGeEVKMXhqdDhnTUhydHJGclpLajk?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "model_capability"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18",
+      "canonical_key": "ai assisted paper on ecc attack no immediate threat",
+      "normalized_title": "ai assisted paper on ecc attack no immediate threat",
+      "normalized_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmxIUmgzWUF4bEttbXVpSkUyS2hJaWQ5TUpydXM3OE1iemtLN3RrMVRYRVF1MjltWDR1aURKVnY4VWJjdXV0bENYLTVBTEF0eElvX285R0dzckx5WHB4RkwzOGQtekpQM1oyVWRMNmRlS0xiQXNnckVIQjVUZ2l2c3lnNzRsQ0s2bS1zRTlJSUo?oc=5",
+      "title": "AI-Assisted Paper on ECC Attack, No Immediate Threat - Briefs Finance",
+      "summary": "AI-Assisted Paper on ECC Attack, No Immediate Threat Briefs Finance",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmxIUmgzWUF4bEttbXVpSkUyS2hJaWQ5TUpydXM3OE1iemtLN3RrMVRYRVF1MjltWDR1aURKVnY4VWJjdXV0bENYLTVBTEF0eElvX285R0dzckx5WHB4RkwzOGQtekpQM1oyVWRMNmRlS0xiQXNnckVIQjVUZ2l2c3lnNzRsQ0s2bS1zRTlJSUo?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "research"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }

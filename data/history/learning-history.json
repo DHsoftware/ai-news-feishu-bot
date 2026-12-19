@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:28:25.031143+08:00",
+  "updated_at": "2026-12-19T08:30:01.132207+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -196,55 +196,6 @@
         ]
       },
       "seen_count": 22
-    },
-    {
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-17",
-      "canonical_key": "codex cli release 0 164 0",
-      "normalized_title": "codex cli release 0 164 0",
-      "normalized_link": "https://developers.openai.com/codex/changelog",
-      "title": "Codex CLI Release: 0.164.0",
-      "summary": "New Features Save reusable prompts and slash commands in ten numbered /presets slots, with a keyboard menu for quick access. ( #54380 , #54381 ) Set model, reasoning effort, speed, and permission profiles directly with inline /model and /permissions arguments. ( #54378 , #54383 ) Preview viewed and…",
-      "source": "OpenAI Developers",
-      "link": "https://developers.openai.com/codex/changelog/#github-release-421457270",
-      "source_type": "official_doc",
-      "source_quality": "high",
-      "summary_quality": "high",
-      "concept_hint": "MCP",
-      "is_official_source": true,
-      "language": "en",
-      "region": "global",
-      "tags": [
-        "cli",
-        "code_review",
-        "codex",
-        "mcp",
-        "official",
-        "workflow"
-      ],
-      "event_signature": {
-        "entities": [
-          "amazon"
-        ],
-        "products": [
-          "codex",
-          "mcp"
-        ],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "bedrock",
-          "cli",
-          "code_review",
-          "codex",
-          "mcp",
-          "official",
-          "terminal",
-          "workflow"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-23",
@@ -669,6 +620,47 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18",
+      "canonical_key": "what s new with gpt",
+      "normalized_title": "what s new with gpt",
+      "normalized_link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We…",
+      "source": "OpenAI YouTube",
+      "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "source_type": "official_video",
+      "source_quality": "high",
+      "summary_quality": "medium",
+      "concept_hint": "Coding Agent",
+      "is_official_source": true,
+      "language": "en",
+      "region": "global",
+      "tags": [
+        "agent",
+        "cli",
+        "codex"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [
+          "codex"
+        ],
+        "actions": [
+          "availability"
+        ],
+        "topics": [
+          "agent",
+          "cli",
+          "codex",
+          "model_capability"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
