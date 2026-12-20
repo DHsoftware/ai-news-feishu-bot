@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:52:35.947414+08:00",
+  "updated_at": "2026-12-20T08:53:43.544342+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5872,7 +5872,7 @@
     },
     {
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-19",
       "canonical_key": "staying in the loop measuring human oversight of agent",
       "normalized_title": "staying in the loop measuring human oversight of agent",
       "normalized_link": "https://openai.com/index/human-oversight-of-ai-research",
@@ -5912,7 +5912,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-18",
@@ -6173,7 +6173,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-19",
@@ -6204,7 +6204,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-19",
@@ -6235,7 +6235,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-19",
@@ -6265,7 +6265,7 @@
           "agent"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     }
   ]
 }
