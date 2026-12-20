@@ -1,152 +1,8 @@
 {
-  "updated_at": "2026-12-19T09:14:18.413458+08:00",
+  "updated_at": "2026-12-20T07:52:35.947414+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-18",
-      "canonical_key": "maintainers don t need more ai bug reports they need fixes",
-      "normalized_title": "maintainers don t need more ai bug reports they need fixes",
-      "normalized_link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "summary": "AI has made finding potential vulnerabilities fast and cheap. Fixing them still takes human judgment, and in open source, that work falls to maintainers. Many are already flooded with AI-generated security findings, including duplicates and reports that aren’t vulnerabilities at all. Another raw sc…",
-      "source": "The GitHub Blog",
-      "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "coding_agent",
-        "company_research",
-        "opensource",
-        "security",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "github",
-          "microsoft"
-        ],
-        "products": [],
-        "actions": [
-          "opensource",
-          "update"
-        ],
-        "topics": [
-          "agent",
-          "coding_agent",
-          "company_research",
-          "opensource",
-          "security",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-18",
-      "canonical_key": "tcl李东生 ai提升生产效率 近三年累计创造约25亿元的效益",
-      "normalized_title": "tcl李东生 ai提升生产效率 近三年累计创造约25亿元的效益",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhLXh2bWY4cXExWUVKWnE5UkdvTkVURlVTNXYzMWUzNFlXMDBVVThLTTRvc1NNMWE3YzUzbW84YjBHUUUyRDEzUjltM2tvQW1SRzRJTXhkTG5ERlpEUTQtWA?oc=5",
-      "title": "TCL李东生：AI提升生产效率，近三年累计创造约25亿元的效益 - ThePaper.cn",
-      "summary": "TCL李东生：AI提升生产效率，近三年累计创造约25亿元的效益 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhLXh2bWY4cXExWUVKWnE5UkdvTkVURlVTNXYzMWUzNFlXMDBVVThLTTRvc1NNMWE3YzUzbW84YjBHUUUyRDEzUjltM2tvQW1SRzRJTXhkTG5ERlpEUTQtWA?oc=5",
-      "category": "AI组织提效",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "org_productivity",
-        "research",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "org_productivity",
-          "research",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-18",
-      "canonical_key": "siemens agibot agentic ai for additive manufacturing",
-      "normalized_title": "siemens agibot agentic ai for additive manufacturing",
-      "normalized_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaTUtSTZZT0RkTEVQdzZsRDhEWUJzUklSVXQ3RDdmcThxSHp4MWVCYWllWGdRT1VaeEJ4Z1Y4Mklpa2Y3VU9jVDd6UFlkcXh0cVYzSjlrQkRwWHpqOHpnQ2F2N1lSN0xhdEwzZ09Sc1dnM2JXMXFXbDVWdlk5S2J4SVd2TVFJVWRlcFdVX01xcEtMemha?oc=5",
-      "title": "Siemens & AGIBOT: Agentic AI for Additive Manufacturing - Manufacturing Digital",
-      "summary": "Siemens & AGIBOT: Agentic AI for Additive Manufacturing Manufacturing Digital",
-      "source": "Manufacturing Digital",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaTUtSTZZT0RkTEVQdzZsRDhEWUJzUklSVXQ3RDdmcThxSHp4MWVCYWllWGdRT1VaeEJ4Z1Y4Mklpa2Y3VU9jVDd6UFlkcXh0cVYzSjlrQkRwWHpqOHpnQ2F2N1lSN0xhdEwzZ09Sc1dnM2JXMXFXbDVWdlk5S2J4SVd2TVFJVWRlcFdVX01xcEtMemha?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-18",
-      "canonical_key": "ai 生成的代码必须开源 开发者吵翻了 被开源代码喂大的 anthropic 怕是第一个不同意",
-      "normalized_title": "ai 生成的代码必须开源 开发者吵翻了 被开源代码喂大的 anthropic 怕是第一个不同意",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjZTZqRjN6UTVJdkV4ZUJWcTlzWTBPd24wb0lQZFVUMkxtUzZTZ2VKSldUNVJmRGVMa2E2TklCUkZYLVBrMmxTSVl5eFhCRzhpTmpRSC1CYkoxZw?oc=5",
-      "title": "“AI 生成的代码必须开源！”开发者吵翻了，被开源代码喂大的 Anthropic 怕是第一个不同意 - InfoQ.cn",
-      "summary": "“AI 生成的代码必须开源！”开发者吵翻了，被开源代码喂大的 Anthropic 怕是第一个不同意 InfoQ.cn",
-      "source": "InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjZTZqRjN6UTVJdkV4ZUJWcTlzWTBPd24wb0lQZFVUMkxtUzZTZ2VKSldUNVJmRGVMa2E2TklCUkZYLVBrMmxTSVl5eFhCRzhpTmpRSC1CYkoxZw?oc=5",
-      "category": "开源模型",
-      "region": "china",
-      "source_group": "china",
-      "source_type": "",
-      "topic_tags": [
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "opensource"
-        ]
-      },
-      "seen_count": 2
-    },
     {
       "first_seen_date": "2026-11-18",
       "last_seen_date": "2026-11-19",
@@ -6170,7 +6026,7 @@
     },
     {
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-19",
       "canonical_key": "how a small wealth firm puts chatgpt codex and dots to work",
       "normalized_title": "how a small wealth firm puts chatgpt codex and dots to work",
       "normalized_link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -6209,7 +6065,7 @@
           "research"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-18",
@@ -6276,6 +6132,137 @@
         "topics": [
           "agent",
           "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19",
+      "canonical_key": "开源ai agent平台选型指南 从内部应用到流程自动化",
+      "normalized_title": "开源ai agent平台选型指南 从内部应用到流程自动化",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aWtRd251cnkzMEFmRDBuQUFadE5HdlI2SThfN0I3NC1UVkhwX3pFdGRvb2lvX1VkLWRyN1owQm80U0tlcTFvZXg0RV8ySGx1RG5jdUdzQWlHMjlKdmZR?oc=5",
+      "title": "开源AI Agent平台选型指南：从内部应用到流程自动化 - CSDN",
+      "summary": "开源AI Agent平台选型指南：从内部应用到流程自动化 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aWtRd251cnkzMEFmRDBuQUFadE5HdlI2SThfN0I3NC1UVkhwX3pFdGRvb2lvX1VkLWRyN1owQm80U0tlcTFvZXg0RV8ySGx1RG5jdUdzQWlHMjlKdmZR?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_transformation",
+        "opensource",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_transformation",
+          "opensource",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19",
+      "canonical_key": "renesas to acquire aras to connect product data from design to manufacturing through digital thread",
+      "normalized_title": "renesas to acquire aras to connect product data from design to manufacturing through digital thread",
+      "normalized_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0Yta2tmMnZESlQwS3h5d3N0amIzNTNYSFVoenVUUWZkVEkyZDZFeXJlanN6a095YTUyY01VVTdFUEpsTmwwZTh4eDVsRG1JclBZcExmVjI4QU0xZTlXWXltV0tUSEdXLWpKamZqV2NNWng1bVNVcm5ub2ZwckNFbE01X1ozc0t4QUpVMklEejNmdXJxQVN3cnZXQnJUbVRXX2hEakpDbDZicXZTVS0waW5IcUFmQkkyQjVoTDVBTUYtN0MwTVE?oc=5",
+      "title": "Renesas to Acquire Aras to Connect Product Data from Design to Manufacturing Through Digital Thread - Renesas",
+      "summary": "Renesas to Acquire Aras to Connect Product Data from Design to Manufacturing Through Digital Thread Renesas",
+      "source": "Renesas",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0Yta2tmMnZESlQwS3h5d3N0amIzNTNYSFVoenVUUWZkVEkyZDZFeXJlanN6a095YTUyY01VVTdFUEpsTmwwZTh4eDVsRG1JclBZcExmVjI4QU0xZTlXWXltV0tUSEdXLWpKamZqV2NNWng1bVNVcm5ub2ZwckNFbE01X1ozc0t4QUpVMklEejNmdXJxQVN3cnZXQnJUbVRXX2hEakpDbDZicXZTVS0waW5IcUFmQkkyQjVoTDVBTUYtN0MwTVE?oc=5",
+      "category": "功率电子",
+      "region": "global",
+      "source_group": "technical_report",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "company_research",
+        "power_electronics",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "company_research",
+          "power_electronics",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19",
+      "canonical_key": "早报 anthropic将限制下一代opus模型参与大模型预训练研究",
+      "normalized_title": "早报 anthropic将限制下一代opus模型参与大模型预训练研究",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yYXlYOUxyZDRrR2puQjFPT1pOLTFGalNZRFdqN0FMRWNmd2ZlN1RPM20tRHQtWHNXYUNQRDYyM29iODhGanJjdw?oc=5",
+      "title": "【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究 - 财联社",
+      "summary": "【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究 财联社",
+      "source": "财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yYXlYOUxyZDRrR2puQjFPT1pOLTFGalNZRFdqN0FMRWNmd2ZlN1RPM20tRHQtWHNXYUNQRDYyM29iODhGanJjdw?oc=5",
+      "category": "中国AI",
+      "region": "china",
+      "source_group": "auto_china",
+      "source_type": "",
+      "topic_tags": [
+        "llm"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "llm",
+          "model_capability",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19",
+      "canonical_key": "the year ai got better and the backlash got worse",
+      "normalized_title": "the year ai got better and the backlash got worse",
+      "normalized_link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angri…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic",
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent"
         ]
       },
       "seen_count": 1
