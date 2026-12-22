@@ -1,115 +1,8 @@
 {
-  "updated_at": "2026-12-21T09:13:17.364984+08:00",
+  "updated_at": "2026-12-22T10:40:59.806730+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-20",
-      "last_seen_date": "2026-11-20",
-      "canonical_key": "the best things in open source are built together",
-      "normalized_title": "the best things in open source are built together",
-      "normalized_link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together",
-      "title": "The best things in open source are built together",
-      "summary": "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities. Open source is how I began my GitHub journey. I contributed to Proce…",
-      "source": "The GitHub Blog",
-      "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "coding_agent",
-        "company_research",
-        "opensource",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "github"
-        ],
-        "products": [],
-        "actions": [
-          "opensource",
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "coding_agent",
-          "company_research",
-          "opensource",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-20",
-      "last_seen_date": "2026-11-20",
-      "canonical_key": "ai to provide nec with sovereign ai inference platform to accelerate ai native transformation",
-      "normalized_title": "ai to provide nec with sovereign ai inference platform to accelerate ai native transformation",
-      "normalized_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTG5rN1lpQWRKWjU5d3ZsNXBiaEVxalhodnJDcVdlNU02RmN4WmMxTFlsRmROc2JMUkE3WHlCd3Y5Z2xWVWM3MkR0bGVsWFRMZWpuekdEbkE4d2U3V1hGQWRrcXFnVUd4MklKdFVHSWQwQVpSeVoxTXpOVlM1cm5pYXpKYkNQV0lfbTFlY0p4dTBzbjRodEJEUlRzZWIyT2hObm1lOC1vX0RTVkkwLXdWNHV2S2lvNE5CSEEzVmVYVEJrQlZZc2tBMnNua3c1Zw?oc=5",
-      "title": "ai& to Provide NEC with Sovereign AI Inference Platform to Accelerate AI-Native Transformation - AiThority",
-      "summary": "ai& to Provide NEC with Sovereign AI Inference Platform to Accelerate AI-Native Transformation AiThority",
-      "source": "AiThority",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTG5rN1lpQWRKWjU5d3ZsNXBiaEVxalhodnJDcVdlNU02RmN4WmMxTFlsRmROc2JMUkE3WHlCd3Y5Z2xWVWM3MkR0bGVsWFRMZWpuekdEbkE4d2U3V1hGQWRrcXFnVUd4MklKdFVHSWQwQVpSeVoxTXpOVlM1cm5pYXpKYkNQV0lfbTFlY0p4dTBzbjRodEJEUlRzZWIyT2hObm1lOC1vX0RTVkkwLXdWNHV2S2lvNE5CSEEzVmVYVEJrQlZZc2tBMnNua3c1Zw?oc=5",
-      "category": "AI组织提效",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "chip",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "chip",
-          "inference",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-20",
-      "last_seen_date": "2026-11-20",
-      "canonical_key": "singapore pushes ai into fraud defense sme lending and agentic payments",
-      "normalized_title": "singapore pushes ai into fraud defense sme lending and agentic payments",
-      "normalized_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GVFNTVXdGdlQxVlNnbkhxMFVuSERzd0xzamRoTENkVXlIUk85MHNHWE5hUW1CWFdZMndNUFdQYU56elVDR18tQ0lsX09wRXN5cWFXT3g4V2RDVkRuRnJHdFlDN3F0aVQ3bGpNQzZ6ZGg1RFhnRlE?oc=5",
-      "title": "Singapore Pushes AI Into Fraud Defense, SME Lending and Agentic Payments - BigGo Finance",
-      "summary": "Singapore Pushes AI Into Fraud Defense, SME Lending and Agentic Payments BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GVFNTVXdGdlQxVlNnbkhxMFVuSERzd0xzamRoTENkVXlIUk85MHNHWE5hUW1CWFdZMndNUFdQYU56elVDR18tQ0lsX09wRXN5cWFXT3g4V2RDVkRuRnJHdFlDN3F0aVQ3bGpNQzZ6ZGg1RFhnRlE?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-20",
       "last_seen_date": "2026-11-21",
@@ -149,70 +42,6 @@
         ]
       },
       "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-20",
-      "last_seen_date": "2026-11-20",
-      "canonical_key": "特朗普表态 nvidia blackwell芯片可对华销售 但有个条件",
-      "normalized_title": "特朗普表态 nvidia blackwell芯片可对华销售 但有个条件",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zaUtsSTNOZnNEU2RvWVcyUzJZWGRhcnpYRXJhYmlXeXhTYW0xUDdMa3NrSG4yVFd4c0NYSzNTTW9vbThSUTR2aW5ZOUlfdXlqSmR2OF8yN0c?oc=5",
-      "title": "特朗普表态：NVIDIA Blackwell芯片可对华销售 但有个条件 - 驱动之家",
-      "summary": "特朗普表态：NVIDIA Blackwell芯片可对华销售 但有个条件 驱动之家",
-      "source": "驱动之家",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zaUtsSTNOZnNEU2RvWVcyUzJZWGRhcnpYRXJhYmlXeXhTYW0xUDdMa3NrSG4yVFd4c0NYSzNTTW9vbThSUTR2aW5ZOUlfdXlqSmR2OF8yN0c?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-20",
-      "last_seen_date": "2026-11-20",
-      "canonical_key": "veterans get specialized training with new meta ai glasses",
-      "normalized_title": "veterans get specialized training with new meta ai glasses",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUdhdUpBbExSTEFiaHlzTUtCR215TC1GSnFud0o2OC1HWTZJZmxoX0dHOUxuWFA1aWNhZnJscjVDVDlieVZHUzdmdzk2UG5ncjRMeVpBTE92X1ZaZlVqdUhsbnNtZFVEckRNMVo1anR1MjFYY1FHMk1wRGo1MV93aFhucUl4bXNHMnB2X2VTdE9WN2VyamZDSXZnVmdPTm5lUXdR0gGoAUFVX3lxTE5CNDMzVWtNR0dFMjVwNzlGRS1Gcy1acE9ZM0U5aG9EOXdPSlc1bE9MNFV4VldaYVI3elhPX2Q2eGxMU2JHYWJjMDVEVm53U09KZnhMNFkzcGpLdlFCU0poSFFTOHNINUVxTnUtWWtXeTBOcS1hNURjRHFmRHhsbTlqUGhoTlA0eWJDalg0WGdBNlVSdG8wTjRhbUItZFc4dXFzWFh5VUpjUA?oc=5",
-      "title": "Veterans get specialized training with new Meta AI glasses - DC News Now",
-      "summary": "Veterans get specialized training with new Meta AI glasses DC News Now",
-      "source": "DC News Now",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUdhdUpBbExSTEFiaHlzTUtCR215TC1GSnFud0o2OC1HWTZJZmxoX0dHOUxuWFA1aWNhZnJscjVDVDlieVZHUzdmdzk2UG5ncjRMeVpBTE92X1ZaZlVqdUhsbnNtZFVEckRNMVo1anR1MjFYY1FHMk1wRGo1MV93aFhucUl4bXNHMnB2X2VTdE9WN2VyamZDSXZnVmdPTm5lUXdR0gGoAUFVX3lxTE5CNDMzVWtNR0dFMjVwNzlGRS1Gcy1acE9ZM0U5aG9EOXdPSlc1bE9MNFV4VldaYVI3elhPX2Q2eGxMU2JHYWJjMDVEVm53U09KZnhMNFkzcGpLdlFCU0poSFFTOHNINUVxTnUtWWtXeTBOcS1hNURjRHFmRHhsbTlqUGhoTlA0eWJDalg0WGdBNlVSdG8wTjRhbUItZFc4dXFzWFh5VUpjUA?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "chip",
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [
-          "meta"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip",
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-11-21",
@@ -6201,6 +6030,186 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "canonical_key": "highlights from git 2 98",
+      "normalized_title": "highlights from git 2 98",
+      "normalized_link": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "title": "Highlights from Git 2.98",
+      "summary": "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next fea…",
+      "source": "The GitHub Blog",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "coding_agent",
+        "company_research",
+        "opensource",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource",
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "coding_agent",
+          "company_research",
+          "opensource",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "canonical_key": "开源ai agent平台选型指南 从自动化到知识库的实用对比",
+      "normalized_title": "开源ai agent平台选型指南 从自动化到知识库的实用对比",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZVdSdkRxeVNkdENvVlhScDdkcWRERnlxSGNGZTdIeXVGVlhYc1VPZHBwM09WR2x6NXBaQUxicDZ2ZUlDZWZGbnQ4LVVGUzdDamtfYmRfOEg3NUhHLXUw?oc=5",
+      "title": "开源AI Agent平台选型指南：从自动化到知识库的实用对比 - CSDN",
+      "summary": "开源AI Agent平台选型指南：从自动化到知识库的实用对比 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZVdSdkRxeVNkdENvVlhScDdkcWRERnlxSGNGZTdIeXVGVlhYc1VPZHBwM09WR2x6NXBaQUxicDZ2ZUlDZWZGbnQ4LVVGUzdDamtfYmRfOEg3NUhHLXUw?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_transformation",
+        "opensource",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_transformation",
+          "opensource",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "canonical_key": "2027展望 从电网到芯片 ai数据中心的供电与光互连控制机会",
+      "normalized_title": "2027展望 从电网到芯片 ai数据中心的供电与光互连控制机会",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lNGFqR002ZWp1a2d2TkJ4cUE5dUNjS0hPbFpuaGc2YXduT1NHWEtXSkRTeWEwSmtvODF2bVRqZzZiTXhqWGtwWmNfc3N5eTdieS1xWUpNUDA3dWVU?oc=5",
+      "title": "【2027展望】从电网到芯片：AI数据中心的供电与光互连控制机会 - 电子工程专辑EE Times China",
+      "summary": "【2027展望】从电网到芯片：AI数据中心的供电与光互连控制机会 电子工程专辑EE Times China",
+      "source": "电子工程专辑EE Times China",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lNGFqR002ZWp1a2d2TkJ4cUE5dUNjS0hPbFpuaGc2YXduT1NHWEtXSkRTeWEwSmtvODF2bVRqZzZiTXhqWGtwWmNfc3N5eTdieS1xWUpNUDA3dWVU?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "chip",
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "chip",
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "canonical_key": "web based agent collaboration with dots",
+      "normalized_title": "web based agent collaboration with dots",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YejZ1OUZfZ01kZkZqcVJVVV9RYWNYVG9OTnYwTHc2aEY3R29LNWNOUW5LMm9FaENRdVo4b1dmbjhCZVltd1JGeExXd01wZDlxdERzbi1QQjlROVRCU1oxbg?oc=5",
+      "title": "Web-based agent collaboration with dots - OpenAI Developers",
+      "summary": "Web-based agent collaboration with dots OpenAI Developers",
+      "source": "OpenAI Developers",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YejZ1OUZfZ01kZkZqcVJVVV9RYWNYVG9OTnYwTHc2aEY3R29LNWNOUW5LMm9FaENRdVo4b1dmbjhCZVltd1JGeExXd01wZDlxdERzbi1QQjlROVRCU1oxbg?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_blog",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "agent",
+        "codex",
+        "coding",
+        "coding_agent",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "codex",
+          "coding",
+          "coding_agent",
+          "company_research",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "canonical_key": "openai s ai agents were told to optimize chips they tried to preserve their own existence",
+      "normalized_title": "openai s ai agents were told to optimize chips they tried to preserve their own existence",
+      "normalized_link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
