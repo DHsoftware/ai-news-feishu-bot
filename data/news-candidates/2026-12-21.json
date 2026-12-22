@@ -1,15 +1,15 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-22T10:40:59.806730+08:00",
+  "generated_at": "2026-12-22T11:17:59.784133+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 198,
-    "failed_count": 32,
+    "success_count": 222,
+    "failed_count": 8,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 183
+    "china_success_count": 207
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -33,12 +33,12 @@
     "retention_days": 30,
     "similarity_threshold": 0.82,
     "history_size_before": 172,
-    "history_size_after": 172,
-    "history_duplicate_count": 59
+    "history_size_after": 173,
+    "history_duplicate_count": 60
   },
-  "raw_item_count": 4493,
-  "deduped_item_count": 3428,
-  "filtered_item_count": 360,
+  "raw_item_count": 5043,
+  "deduped_item_count": 3821,
+  "filtered_item_count": 384,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -75,13 +75,13 @@
       "selection_reason": "required_agent_or_coding"
     },
     {
-      "title": "开源AI Agent平台选型指南：从自动化到知识库的实用对比 - CSDN",
-      "summary": "开源AI Agent平台选型指南：从自动化到知识库的实用对比 CSDN",
+      "title": "直击2026中国游戏产业年会：从AI赋能到全球化深耕，游戏厂商如何赢得玩家？ - ThePaper.cn",
+      "summary": "直击2026中国游戏产业年会：从AI赋能到全球化深耕，游戏厂商如何赢得玩家？ ThePaper.cn",
       "summary_source": "rss_description",
       "summary_quality": "low",
-      "published_at": "2026-12-22T02:10:14+08:00",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZVdSdkRxeVNkdENvVlhScDdkcWRERnlxSGNGZTdIeXVGVlhYc1VPZHBwM09WR2x6NXBaQUxicDZ2ZUlDZWZGbnQ4LVVGUzdDamtfYmRfOEg3NUhHLXUw?oc=5",
+      "published_at": "2026-12-21T15:12:35+08:00",
+      "source": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfbVA0ZWtBWXdkcGZ6bWlFOHhYN0pfTy1XekEwTXczcmR6UG5ZLWdCa29ObjAyeE9vSFVZdXhkdU1rYnpHOW1ibVFiQUUtTFpJY1lZWGlJb0ZJc0toMDFLYg?oc=5",
       "language": "zh",
       "region": "china",
       "source_group": "ai_productivity",
@@ -94,18 +94,16 @@
         "workflow_automation"
       ],
       "topic_tags": [
-        "agent",
-        "ai_agent",
         "ai_transformation",
-        "opensource",
         "org_productivity",
+        "research",
         "workflow_automation"
       ],
-      "category": "AI Agent",
-      "dedupe_key": "开源ai agent平台选型指南 从自动化到知识库的实用对比",
-      "canonical_key": "开源ai agent平台选型指南 从自动化到知识库的实用对比",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZVdSdkRxeVNkdENvVlhScDdkcWRERnlxSGNGZTdIeXVGVlhYc1VPZHBwM09WR2x6NXBaQUxicDZ2ZUlDZWZGbnQ4LVVGUzdDamtfYmRfOEg3NUhHLXUw?oc=5",
-      "score": 69,
+      "category": "AI组织提效",
+      "dedupe_key": "直击2026中国游戏产业年会 从ai赋能到全球化深耕 游戏厂商如何赢得玩家",
+      "canonical_key": "直击2026中国游戏产业年会 从ai赋能到全球化深耕 游戏厂商如何赢得玩家",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfbVA0ZWtBWXdkcGZ6bWlFOHhYN0pfTy1XekEwTXczcmR6UG5ZLWdCa29ObjAyeE9vSFVZdXhkdU1rYnpHOW1ibVFiQUUtTFpJY1lZWGlJb0ZJc0toMDFLYg?oc=5",
+      "score": 65,
       "selection_reason": "required_productivity"
     },
     {
@@ -173,7 +171,7 @@
       "canonical_key": "web based agent collaboration with dots",
       "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YejZ1OUZfZ01kZkZqcVJVVV9RYWNYVG9OTnYwTHc2aEY3R29LNWNOUW5LMm9FaENRdVo4b1dmbjhCZVltd1JGeExXd01wZDlxdERzbi1QQjlROVRCU1oxbg?oc=5",
       "score": 109,
-      "selection_reason": "fill_remaining_high_score"
+      "selection_reason": "required_global_quota"
     },
     {
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
@@ -203,14 +201,14 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 1065,
-    "history_duplicate": 59,
-    "weak_relevance": 149,
+    "duplicate": 1222,
+    "history_duplicate": 60,
+    "weak_relevance": 166,
     "same_source_limit": 0,
-    "china_limit": 5,
+    "china_limit": 10,
     "auto_china_limit": 0,
-    "old_news": 2919,
-    "same_entity_limit": 159,
+    "old_news": 3271,
+    "same_entity_limit": 177,
     "similar_selected": 0,
     "company_research_limit": 3,
     "auto_driving_limit": 0,

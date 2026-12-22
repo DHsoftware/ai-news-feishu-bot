@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-22T10:40:59.806730+08:00",
+  "generated_at": "2026-12-22T11:17:59.784133+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
@@ -45,7 +45,7 @@
         "official",
         "safety"
       ],
-      "published_at": "2026-12-22T10:40:59.806730+08:00",
+      "published_at": "2026-12-22T11:17:59.784133+08:00",
       "language": "en",
       "region": "global",
       "source_group": "official_agent_concept",
