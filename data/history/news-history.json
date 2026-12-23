@@ -1,213 +1,8 @@
 {
-  "updated_at": "2026-12-22T11:17:59.784133+08:00",
+  "updated_at": "2026-12-23T09:24:31.443030+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-20",
-      "last_seen_date": "2026-11-21",
-      "canonical_key": "gpt周报 腾讯workbuddy和 豆包工作 披露日活 微信智能体 小微 日活用户3000万 openai发布两款新模型",
-      "normalized_title": "gpt周报 腾讯workbuddy和 豆包工作 披露日活 微信智能体 小微 日活用户3000万 openai发布两款新模型",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44TE9aYXJyc1AyajBoQjF5ZEdtQ1U0bkg4UzBSclRpX2J3cW5LWkNLbF9xMm9UQzM1NUE0a0trMVd1YjRUb2JJMHFOUTRyaVNHT3lOSG1uWlZDRV9SOTBxWWh2N2w?oc=5",
-      "title": "GPT周报｜腾讯WorkBuddy和“豆包工作”披露日活；微信智能体“小微”日活用户3000万；OpenAI发布两款新模型 - 财新",
-      "summary": "GPT周报｜腾讯WorkBuddy和“豆包工作”披露日活；微信智能体“小微”日活用户3000万；OpenAI发布两款新模型 财新",
-      "source": "财新",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44TE9aYXJyc1AyajBoQjF5ZEdtQ1U0bkg4UzBSclRpX2J3cW5LWkNLbF9xMm9UQzM1NUE0a0trMVd1YjRUb2JJMHFOUTRyaVNHT3lOSG1uWlZDRV9SOTBxWWh2N2w?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "model_capability"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-21",
-      "canonical_key": "how google duplex evolved to also call businesses for you in gemini",
-      "normalized_title": "how google duplex evolved to also call businesses for you in gemini",
-      "normalized_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlRVWE01Qm4tMzF5bnZxeFJXajNPR05fMTNxd184akFELTB1aF84OEZWUjRsUkRRMG4zYVlhRmI2T0lKZHV2MWVGbDdqNkdnWWNSenJkWWhtMkFzczFhMGEyLW0xM1B1Yy1lMGg5NUNLMkJ1TjhGZlBQeVZoUjRYZjVfcmtPNjlrQzVLNTYwRzFOSzY3WnJ6Z0NDd2Vvdw?oc=5",
-      "title": "How Google Duplex evolved to also call businesses for you in Gemini - Google Research",
-      "summary": "How Google Duplex evolved to also call businesses for you in Gemini Google Research",
-      "source": "Google Research",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlRVWE01Qm4tMzF5bnZxeFJXajNPR05fMTNxd184akFELTB1aF84OEZWUjRsUkRRMG4zYVlhRmI2T0lKZHV2MWVGbDdqNkdnWWNSenJkWWhtMkFzczFhMGEyLW0xM1B1Yy1lMGg5NUNLMkJ1TjhGZlBQeVZoUjRYZjVfcmtPNjlrQzVLNTYwRzFOSzY3WnJ6Z0NDd2Vvdw?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "official_research",
-      "source_type": "research_paper",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "coding_agent",
-        "company_research"
-      ],
-      "event_signature": {
-        "entities": [
-          "google"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "coding_agent",
-          "company_research",
-          "research"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-21",
-      "canonical_key": "zite ai business app builder integrated databases workflow automation",
-      "normalized_title": "zite ai business app builder integrated databases workflow automation",
-      "normalized_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjhQYTdUMXFUdGFWOXRGdFpSLTYwMjdkNDRmb2w3VmNQRWotcldwbk5PS2xaSERFWXU3UlBGV2tJSHhRTGtsV0FZM1Q3UVVOOWdUelV1alZHUG1oT214cGFnVEg1UGdqdElKLUdzTGFPeVZRSXNYelpKeDcwZGxPay1scE55MlZMazhtbXAyZXBZaE9fdGVz?oc=5",
-      "title": "Zite – AI Business App Builder, Integrated Databases & Workflow Automation - Quasa.io",
-      "summary": "Zite – AI Business App Builder, Integrated Databases & Workflow Automation Quasa.io",
-      "source": "Quasa.io",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjhQYTdUMXFUdGFWOXRGdFpSLTYwMjdkNDRmb2w3VmNQRWotcldwbk5PS2xaSERFWXU3UlBGV2tJSHhRTGtsV0FZM1Q3UVVOOWdUelV1alZHUG1oT214cGFnVEg1UGdqdElKLUdzTGFPeVZRSXNYelpKeDcwZGxPay1scE55MlZMazhtbXAyZXBZaE9fdGVz?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-21",
-      "canonical_key": "ai比人贵了 openai 内部agent开销已达研究员薪酬两倍",
-      "normalized_title": "ai比人贵了 openai 内部agent开销已达研究员薪酬两倍",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GemxvR2xmUnYtcTJMMzNxQkgtVTdVajJ1LWVKVUZLSDBxQ0EwQVBmaUtzVlNOSm5xbkszVnVkRUQ5MkxmUGhKTGQycF90cWVYdmlR?oc=5",
-      "title": "AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍 - 华尔街见闻",
-      "summary": "AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍 华尔街见闻",
-      "source": "华尔街见闻",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GemxvR2xmUnYtcTJMMzNxQkgtVTdVajJ1LWVKVUZLSDBxQ0EwQVBmaUtzVlNOSm5xbkszVnVkRUQ5MkxmUGhKTGQycF90cWVYdmlR?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "china",
-      "source_type": "",
-      "topic_tags": [
-        "agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "research"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-21",
-      "canonical_key": "here are the top ai agents that can live in your text messages",
-      "normalized_title": "here are the top ai agents that can live in your text messages",
-      "normalized_link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages",
-      "title": "Here are the top AI agents that can live in your text messages",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "ai_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-21",
-      "canonical_key": "pandex official european law for ai agents over mcp",
-      "normalized_title": "pandex official european law for ai agents over mcp",
-      "normalized_link": "https://www.pandex.io",
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://www.pandex.io",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "mcp"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [
-          "mcp"
-        ],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "mcp"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-22",
       "last_seen_date": "2026-11-22",
@@ -6033,7 +5828,7 @@
     },
     {
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-22",
       "canonical_key": "highlights from git 2 98",
       "normalized_title": "highlights from git 2 98",
       "normalized_link": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
@@ -6067,7 +5862,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-21",
@@ -6143,7 +5938,7 @@
     },
     {
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-22",
       "canonical_key": "web based agent collaboration with dots",
       "normalized_title": "web based agent collaboration with dots",
       "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YejZ1OUZfZ01kZkZqcVJVVV9RYWNYVG9OTnYwTHc2aEY3R29LNWNOUW5LMm9FaENRdVo4b1dmbjhCZVltd1JGeExXd01wZDlxdERzbi1QQjlROVRCU1oxbg?oc=5",
@@ -6178,7 +5973,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-21",
@@ -6240,6 +6035,112 @@
           "org_productivity",
           "research",
           "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22",
+      "canonical_key": "deer flow 实测 开源可视化 ai 工作流编排工具的轻量之选",
+      "normalized_title": "deer flow 实测 开源可视化 ai 工作流编排工具的轻量之选",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81OWdsYmNDX2RUeW1Odk9hZHU5S04zbkdBZ0NzTVpPZ2hQMVlDelRMOURaQnJWajU5NFN6OFdMUDBZalZUbjR6WW5IU0NJRllDSm9nMDdrSzZySk9VQWt3?oc=5",
+      "title": "deer-flow 实测：开源可视化 AI 工作流编排工具的轻量之选 - CSDN",
+      "summary": "deer-flow 实测：开源可视化 AI 工作流编排工具的轻量之选 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81OWdsYmNDX2RUeW1Odk9hZHU5S04zbkdBZ0NzTVpPZ2hQMVlDelRMOURaQnJWajU5NFN6OFdMUDBZalZUbjR6WW5IU0NJRllDSm9nMDdrSzZySk9VQWt3?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "opensource",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "opensource",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22",
+      "canonical_key": "物理ai ces 2027展会的主要趋势与展望",
+      "normalized_title": "物理ai ces 2027展会的主要趋势与展望",
+      "normalized_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0dLczJyNk9FbzA0S3FtZUc3ZVgwVHoyN1RPU1pOZ3g3Q0lzMnFDWTBQbGV3TzBJTHBGdUNSVG51c1Y0NXBwNGkxRlpFUzN6bDBWMUpUeG5BWEJJc2laWXM3UTRDZUoxQ18xQjF1S2p5MkZlbWVVaGdBaThwaURiRlR4SE10czNuSDRBdEU5cw?oc=5",
+      "title": "物理AI：CES 2027展会的主要趋势与展望 - Counterpoint Research",
+      "summary": "物理AI：CES 2027展会的主要趋势与展望 Counterpoint Research",
+      "source": "Counterpoint Research",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0dLczJyNk9FbzA0S3FtZUc3ZVgwVHoyN1RPU1pOZ3g3Q0lzMnFDWTBQbGV3TzBJTHBGdUNSVG51c1Y0NXBwNGkxRlpFUzN6bDBWMUpUeG5BWEJJc2laWXM3UTRDZUoxQ18xQjF1S2p5MkZlbWVVaGdBaThwaURiRlR4SE10czNuSDRBdEU5cw?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "dcdc",
+          "obc",
+          "power_electronics",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22",
+      "canonical_key": "cognition brings its ai coding agent devin to iphone and ipad",
+      "normalized_title": "cognition brings its ai coding agent devin to iphone and ipad",
+      "normalized_link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [
+          "devin"
+        ],
+        "actions": [],
+        "topics": [
+          "agent",
+          "coding",
+          "coding_agent"
         ]
       },
       "seen_count": 1
