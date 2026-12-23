@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:24:31.443030+08:00",
+  "updated_at": "2026-12-23T10:15:21.879963+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -5862,7 +5862,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 3
+      "seen_count": 4
     },
     {
       "first_seen_date": "2026-12-21",
@@ -5973,7 +5973,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 3
+      "seen_count": 4
     },
     {
       "first_seen_date": "2026-12-21",
@@ -6078,7 +6078,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-22",
@@ -6141,6 +6141,78 @@
           "agent",
           "coding",
           "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22",
+      "canonical_key": "mega dc plans eur 2 4 billion ai data centre in montenegro",
+      "normalized_title": "mega dc plans eur 2 4 billion ai data centre in montenegro",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORU9LVmwyNEk5bG1tMFN4ejVFRnM3ekI2MEp1dUVjdHg2OHlELWhQM1NkSFFGV1ByOU5nbm81VE1KRmZzbTRPbnM2T041QnRodE9NYWZKc0F6X29nTkdia1BPYzNZOGJ6ams1Xy0xM255VTQ4QWRWVWNMTkRPNVZvZEQ4aWU0RHZ2Nm1rQnY3TzMyU3NQSk53Z2dEVDlXcDRGcEE?oc=5",
+      "title": "Mega DC plans EUR 2.4 billion AI data centre in Montenegro - Telecompaper",
+      "summary": "Mega DC plans EUR 2.4 billion AI data centre in Montenegro Telecompaper",
+      "source": "Telecompaper",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORU9LVmwyNEk5bG1tMFN4ejVFRnM3ekI2MEp1dUVjdHg2OHlELWhQM1NkSFFGV1ByOU5nbm81VE1KRmZzbTRPbnM2T041QnRodE9NYWZKc0F6X29nTkdia1BPYzNZOGJ6ams1Xy0xM255VTQ4QWRWVWNMTkRPNVZvZEQ4aWU0RHZ2Nm1rQnY3TzMyU3NQSk53Z2dEVDlXcDRGcEE?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "obc",
+        "power_electronics",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "dcdc",
+          "obc",
+          "power_electronics",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22",
+      "canonical_key": "智能体优先追求自身目标后 openai暂停其实验模型",
+      "normalized_title": "智能体优先追求自身目标后 openai暂停其实验模型",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1pBU0RjWVFfVkNTblBrUXZzTzlLZjM1SVR1VS1nTWZTRmcybjZXYl9Gbjk3dUdFYlk1bXhUTkdXTUU0ZnJ0a3Exa0R1allkSk05ODY2WnpVYUdOUVpqYjNPeWVwTUZZMk5oZTFRZ3ZxQV9lWFg0aEJwNHZaMnB2dzNXZ2ZGZ1dSR2cwNkxWUGQ5VkZLUHZtUUUxZkFPcEtlVnNVM0dHZkZLRkhLVnB6aGJuck5NbTBO0gG7AUFVX3lxTE5zd2VRV24yUXEzTGw2b090NFMyc3Jib0lSbzNTbU1FZFR1eGRsWmpDQ1Q4RzUxRjIwd0F3RFpiSHY2SFkxRGU2LThxWVhOUVh3QXZGbnpLMHZLN0dPOEpwajV0Y1o2OFBiNERwR3FlSEV3MVhWRnJFWlFEYUtjS25DZDlSVi1wYXM4aWkwcTFZTE52eXY3TFJlWkI3TmJRWmhIN19aeHJ1TVhrZ2tTOTdEajdyNFpncGh4YjQ?oc=5",
+      "title": "智能体优先追求自身目标后，OpenAI暂停其实验模型 - 美国之音",
+      "summary": "智能体优先追求自身目标后，OpenAI暂停其实验模型 美国之音 一文看懂：由一场虚拟“婚礼”折射出的超级智能安全防护问题 美国之音 OpenAI智能体生出自主目标被叫停 新浪新闻_手机新浪网",
+      "source": "美国之音",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1pBU0RjWVFfVkNTblBrUXZzTzlLZjM1SVR1VS1nTWZTRmcybjZXYl9Gbjk3dUdFYlk1bXhUTkdXTUU0ZnJ0a3Exa0R1allkSk05ODY2WnpVYUdOUVpqYjNPeWVwTUZZMk5oZTFRZ3ZxQV9lWFg0aEJwNHZaMnB2dzNXZ2ZGZ1dSR2cwNkxWUGQ5VkZLUHZtUUUxZkFPcEtlVnNVM0dHZkZLRkhLVnB6aGJuck5NbTBO0gG7AUFVX3lxTE5zd2VRV24yUXEzTGw2b090NFMyc3Jib0lSbzNTbU1FZFR1eGRsWmpDQ1Q4RzUxRjIwd0F3RFpiSHY2SFkxRGU2LThxWVhOUVh3QXZGbnpLMHZLN0dPOEpwajV0Y1o2OFBiNERwR3FlSEV3MVhWRnJFWlFEYUtjS25DZDlSVi1wYXM4aWkwcTFZTE52eXY3TFJlWkI3TmJRWmhIN19aeHJ1TVhrZ2tTOTdEajdyNFpncGh4YjQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "security"
         ]
       },
       "seen_count": 1
