@@ -1,237 +1,8 @@
 {
-  "updated_at": "2026-12-23T10:15:21.879963+08:00",
+  "updated_at": "2026-12-24T09:28:57.287286+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "专访 肖仰华 三类高质量数据稀缺 解决思路在智能体",
-      "normalized_title": "专访 肖仰华 三类高质量数据稀缺 解决思路在智能体",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UmxXdkFtWlpXbzFBclB5MGVqVnd0a1dyajFUUVFocVNNamktRE14eXBGWkNlN2NWd1l0aXJkUmpSaEd0QVRaSmpVT2FTbUFZTjl4T0swdHpFVVh3Mzlhdw?oc=5",
-      "title": "专访｜肖仰华：三类高质量数据稀缺，解决思路在智能体 - ThePaper.cn",
-      "summary": "专访｜肖仰华：三类高质量数据稀缺，解决思路在智能体 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UmxXdkFtWlpXbzFBclB5MGVqVnd0a1dyajFUUVFocVNNamktRE14eXBGWkNlN2NWd1l0aXJkUmpSaEd0QVRaSmpVT2FTbUFZTjl4T0swdHpFVVh3Mzlhdw?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "astronrpa 开源rpa ai agent 让企业流程自动化更智能",
-      "normalized_title": "astronrpa 开源rpa ai agent 让企业流程自动化更智能",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWpzaXBRV2JFWGlhdWJRWml6UnVTeUQzY2d4MTBjMHVFdUUtWlltU01iZzZycVJvZGhHZmI3T3ZaZzdlLWdIWHFBOC0zSXg0RU5MQjN0VjBCVlAyUFlV?oc=5",
-      "title": "AstronRPA：开源RPA+AI Agent，让企业流程自动化更智能 - CSDN",
-      "summary": "AstronRPA：开源RPA+AI Agent，让企业流程自动化更智能 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWpzaXBRV2JFWGlhdWJRWml6UnVTeUQzY2d4MTBjMHVFdUUtWlltU01iZzZycVJvZGhHZmI3T3ZaZzdlLWdIWHFBOC0zSXg0RU5MQjN0VjBCVlAyUFlV?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_transformation",
-        "opensource",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_transformation",
-          "opensource",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "glp 1 drugs could have a surprisingly large environmental payoff",
-      "normalized_title": "glp 1 drugs could have a surprisingly large environmental payoff",
-      "normalized_link": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff",
-      "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-      "summary": "GLP-1 weight-loss medicines such as Ozempic and Wegovy could affect much more than the waistlines of the people who take them. If widely used, our new research suggests these appetite-suppressing medicines could transform the global food system and free up vast areas of agricultural land. The globa…",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-      "category": "全球AI",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "simulation_optimization"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "production"
-        ],
-        "topics": [
-          "research",
-          "simulation_optimization"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "perplexity and intelligence",
-      "normalized_title": "perplexity and intelligence",
-      "normalized_link": "https://openai.com/index/perplexity-and-intelligence",
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "category": "官方研究",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "ai_research",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_research",
-          "company_research",
-          "official_report"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "localcode open source agentic coding on your mac with one command",
-      "normalized_title": "localcode open source agentic coding on your mac with one command",
-      "normalized_link": "https://github.com/mjwsolo/localcode",
-      "title": "Localcode, open source agentic coding on your Mac with one command",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://github.com/mjwsolo/localcode",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "opensource"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "powering ai processors 48v vertical power delivery changes the game",
-      "normalized_title": "powering ai processors 48v vertical power delivery changes the game",
-      "normalized_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZVBIZkxNMGpHQ0RPMmxLWWtOYTE4M01RN1ByRDFGZE1CYnc4NjMtV0VIcE5ZR2cxQ3hOZHlBRVlHVG1LZFMzUFBfRmgtOGNaV3lYTy1uNmRpSjRXR0JlUjlBZHdzNm5HSnRsamtGeE5Pdjh4aUV3dFN4SnV2VHdGSW1rUEhLcTM4cTZEeTRKcXZ6MXpuSDJRZ2V1cWwyM1VkcTRTbjB2bHU4SE15b2xZNkdaU1VETFVsUTBHU3FVdzBxZ2VQTUhVaFlDSksxNWhFOXBMWWo1bG50M3lsZTFJWg?oc=5",
-      "title": "Powering AI Processors: 48V Vertical Power Delivery Changes the Game - Vicor Corporation",
-      "summary": "Powering AI Processors: 48V Vertical Power Delivery Changes the Game Vicor Corporation",
-      "source": "Vicor Corporation",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZVBIZkxNMGpHQ0RPMmxLWWtOYTE4M01RN1ByRDFGZE1CYnc4NjMtV0VIcE5ZR2cxQ3hOZHlBRVlHVG1LZFMzUFBfRmgtOGNaV3lYTy1uNmRpSjRXR0JlUjlBZHdzNm5HSnRsamtGeE5Pdjh4aUV3dFN4SnV2VHdGSW1rUEhLcTM4cTZEeTRKcXZ6MXpuSDJRZ2V1cWwyM1VkcTRTbjB2bHU4SE15b2xZNkdaU1VETFVsUTBHU3FVdzBxZ2VQTUhVaFlDSksxNWhFOXBMWWo1bG50M3lsZTFJWg?oc=5",
-      "category": "功率电子",
-      "region": "global",
-      "source_group": "technical_report",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "company_research",
-        "power_electronics",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "company_research",
-          "power_electronics",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-22",
-      "last_seen_date": "2026-11-22",
-      "canonical_key": "通信行业研究 美国收紧先进算力获取管制 anthropic完成ipo",
-      "normalized_title": "通信行业研究 美国收紧先进算力获取管制 anthropic完成ipo",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNnE0V2ctcGFzXzRINlFWU3dUSnRibHpnWkNzcWdnOE9jWjRmMmZmWWJkc1FMdXF0cWNDRDhVVlR0Rm42VS1vR2hvWXNpbmgtU1hVb1I2Qjh5N1QyVFBtdUVB?oc=5",
-      "title": "通信行业研究：美国收紧先进算力获取管制，Anthropic完成IPO - 证券之星",
-      "summary": "通信行业研究：美国收紧先进算力获取管制，Anthropic完成IPO 证券之星",
-      "source": "证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNnE0V2ctcGFzXzRINlFWU3dUSnRibHpnWkNzcWdnOE9jWjRmMmZmWWJkc1FMdXF0cWNDRDhVVlR0Rm42VS1vR2hvWXNpbmgtU1hVb1I2Qjh5N1QyVFBtdUVB?oc=5",
-      "category": "AI芯片",
-      "region": "china",
-      "source_group": "auto_china",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip",
-          "research"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-23",
       "last_seen_date": "2026-11-23",
@@ -6212,6 +5983,188 @@
           "ai_agent",
           "coding",
           "coding_agent",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23",
+      "canonical_key": "will claude discover dark matter no but it can help a lot",
+      "normalized_title": "will claude discover dark matter no but it can help a lot",
+      "normalized_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
+      "summary": "Will Claude discover dark matter? No, but it can help (a lot) Anthropic",
+      "source": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "company_research",
+        "official_report"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "company_research",
+          "official_report"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23",
+      "canonical_key": "how ai and workflow automation are eliminating documentation burnout in social services",
+      "normalized_title": "how ai and workflow automation are eliminating documentation burnout in social services",
+      "normalized_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2lLSDFtd1hLMkNSME12RDFxZVg3dThkNWw2YW5qeUtmc3Y3SUtwNXZRN0hTTWk2YmR6WXRrcktLaG80bW50OHNaaWdOTkFIbVkyWTZyZnF5NERQYXRzVFhnTlQxTWttQm5VdGhzQngxV3pHNFdJZTB6N0xHTmN2NGQ1RGdGeDEtTkZONFpkaW9nM0htb3ZTVkt5eWRTZl80ZWh2T3Ztc3hjX0dFNGFYSUN3?oc=5",
+      "title": "How AI and Workflow Automation Are Eliminating \"Documentation Burnout\" in Social Services - Techloy",
+      "summary": "How AI and Workflow Automation Are Eliminating \"Documentation Burnout\" in Social Services Techloy",
+      "source": "Techloy",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2lLSDFtd1hLMkNSME12RDFxZVg3dThkNWw2YW5qeUtmc3Y3SUtwNXZRN0hTTWk2YmR6WXRrcktLaG80bW50OHNaaWdOTkFIbVkyWTZyZnF5NERQYXRzVFhnTlQxTWttQm5VdGhzQngxV3pHNFdJZTB6N0xHTmN2NGQ1RGdGeDEtTkZONFpkaW9nM0htb3ZTVkt5eWRTZl80ZWh2T3Ztc3hjX0dFNGFYSUN3?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23",
+      "canonical_key": "芯和半导体与 minimax 达成战略合作 推动 ai for eda 从芯片走向系统",
+      "normalized_title": "芯和半导体与 minimax 达成战略合作 推动 ai for eda 从芯片走向系统",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6bkNpaG5GNFB3MHlaMmVzMkdUMTI3WGoxVFVad1NYNk9wREUwTXRlSFNhVExpcGhoSlVTUVZvTkQ5RFhfMGtfRmt3YXk?oc=5",
+      "title": "芯和半导体与 MiniMax 达成战略合作，推动 AI FOR EDA 从芯片走向系统 - 飞象网",
+      "summary": "芯和半导体与 MiniMax 达成战略合作，推动 AI FOR EDA 从芯片走向系统 飞象网",
+      "source": "飞象网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6bkNpaG5GNFB3MHlaMmVzMkdUMTI3WGoxVFVad1NYNk9wREUwTXRlSFNhVExpcGhoSlVTUVZvTkQ5RFhfMGtfRmt3YXk?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "chip",
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "partnership"
+        ],
+        "topics": [
+          "chip",
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23",
+      "canonical_key": "ai办公是操作系统级别的变革吗",
+      "normalized_title": "ai办公是操作系统级别的变革吗",
+      "normalized_link": "https://www.huxiu.com/article/4916389.html?f=rss",
+      "title": "AI办公是操作系统级别的变革吗？",
+      "summary": "本文来自微信公众号： 锦缎 ，作者：星禾 AI办公产品过去一年井喷，各家厂商对它的定义却出奇一致。 去年年末，钉钉发布Agent OS，定语是“全球首个为AI打造的工作智能操作系统”；微软在Ignite 2026上，纳德拉把Copilot重新定义为“新的工作操作系统”；谷歌的Gemini Enterprise也在用OS叙事。如今不少人把大火的Workbuddy、豆包办公、千问办公，称作AI时代的操作系统。 电力、互联网、Windows，这些真正被称作操作系统的东西，都离不开基础设施建设和商业推广，但最终留住用户的，是具体收益。 按这个标准衡量，AI办公到底处于什么位置？它是互联网办公产品的功…",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4916389.html?f=rss",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "coding"
+      ],
+      "event_signature": {
+        "entities": [
+          "google",
+          "microsoft"
+        ],
+        "products": [
+          "copilot"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "coding"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23",
+      "canonical_key": "an update on openai s approach to safety cases",
+      "normalized_title": "an update on openai s approach to safety cases",
+      "normalized_link": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source": "OpenAI News",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "category": "官方研究",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "official_blog",
+      "topic_tags": [
+        "ai_research",
+        "chip",
+        "company_research",
+        "official_report",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "update"
+        ],
+        "topics": [
+          "ai_research",
+          "chip",
+          "company_research",
+          "official_report",
           "security"
         ]
       },
