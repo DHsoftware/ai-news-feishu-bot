@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:28:57.287286+08:00",
+  "updated_at": "2026-12-24T10:33:06.004942+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6021,7 +6021,7 @@
           "official_report"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-23",
@@ -6058,7 +6058,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-23",
@@ -6093,7 +6093,7 @@
           "power_electronics"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-23",
@@ -6166,6 +6166,46 @@
           "company_research",
           "official_report",
           "security"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23",
+      "canonical_key": "anthropic 内部智能体监管评估披露更多细节 85 模拟违规操作未被自动拦截",
+      "normalized_title": "anthropic 内部智能体监管评估披露更多细节 85 模拟违规操作未被自动拦截",
+      "normalized_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa29LVXdjMEZpVklBX19SVkdrbXRrU2tHdFJaMklLczNsU3g0bm1pX2xiWlVCd0JvR1U1OFBhbXNzNHV6bG9fYUtSWTE3ZVJGU1dqU2M5a2FlVl9CRHR4X3R3TnBMbldBb3VMOWxaNlZKU1c2UHdZQllYTENuRnhkMVVyZnRmMDExNXA3NXdsZHJtdw?oc=5",
+      "title": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截 - 新浪财经",
+      "summary": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截 新浪财经",
+      "source": "新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa29LVXdjMEZpVklBX19SVkdrbXRrU2tHdFJaMklLczNsU3g0bm1pX2xiWlVCd0JvR1U1OFBhbXNzNHV6bG9fYUtSWTE3ZVJGU1dqU2M5a2FlVl9CRHR4X3R3TnBMbldBb3VMOWxaNlZKU1c2UHdZQllYTENuRnhkMVVyZnRmMDExNXA3NXdsZHJtdw?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "regulation"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "policy_regulation",
+          "regulation"
         ]
       },
       "seen_count": 1
