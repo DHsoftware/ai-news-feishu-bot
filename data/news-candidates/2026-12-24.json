@@ -1,15 +1,15 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T09:20:26.884355+08:00",
+  "generated_at": "2026-12-25T10:30:33.091182+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 228,
-    "failed_count": 2,
+    "success_count": 229,
+    "failed_count": 1,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 213
+    "china_success_count": 214
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -32,13 +32,13 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 171,
-    "history_size_after": 174,
-    "history_duplicate_count": 35
+    "history_size_before": 174,
+    "history_size_after": 176,
+    "history_duplicate_count": 42
   },
-  "raw_item_count": 5195,
-  "deduped_item_count": 3901,
-  "filtered_item_count": 284,
+  "raw_item_count": 5218,
+  "deduped_item_count": 3918,
+  "filtered_item_count": 287,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -109,36 +109,29 @@
       "selection_reason": "required_productivity"
     },
     {
-      "title": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 - 财联社",
-      "summary": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 财联社 OpenAI发布EIM-1调查报告 披露智能体非预期创作与社交行为 品玩 OpenAI披露AI智能体“集体婚礼”：竟是一场中国仙侠风婚礼 新浪网",
+      "title": "豆包手机动了谁的蛋糕？",
+      "summary": "被大厂APP集体抵制之后，豆包手机还是撑不住了。我们试了下智能体功能下线后的豆包手机，感觉它跟常规手机没啥区别了，好在两代豆包手机的基础配置都很顶，然后官方还给了补偿方案。。。没想到豆包手机最强的版本，居然是去年的 “工程机”。",
       "summary_source": "rss_description",
       "summary_quality": "medium",
-      "published_at": "2026-12-24T19:38:04+08:00",
-      "source": "财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tTjQzZ1Frc1pad2VEMFF2dFBxb0NfYUtHbmRKUzk1RVlQeWFTc1VidjYtMllkamp2ekZfTXBfc2pqV242QjlMbA?oc=5",
+      "published_at": "2026-12-25T10:23:58+08:00",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4916510.html?f=rss",
       "language": "zh",
       "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
+      "source_group": "china",
+      "source_type": "",
       "source_quality": "",
       "is_official_source": false,
-      "tags": [
-        "ai_agent",
-        "agentic_ai",
-        "coding_agent"
-      ],
+      "tags": [],
       "topic_tags": [
         "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
+        "ai_agent"
       ],
-      "category": "AI编程工具",
-      "dedupe_key": "硅谷ai的浪漫竟是中式的 17个智能体办婚礼 5小时造出仙侠世界",
-      "canonical_key": "硅谷ai的浪漫竟是中式的 17个智能体办婚礼 5小时造出仙侠世界",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tTjQzZ1Frc1pad2VEMFF2dFBxb0NfYUtHbmRKUzk1RVlQeWFTc1VidjYtMllkamp2ekZfTXBfc2pqV242QjlMbA?oc=5",
-      "score": 58,
+      "category": "AI Agent",
+      "dedupe_key": "豆包手机动了谁的蛋糕",
+      "canonical_key": "豆包手机动了谁的蛋糕",
+      "normalized_link": "https://www.huxiu.com/article/4916510.html?f=rss",
+      "score": 34,
       "selection_reason": "china_quota"
     },
     {
@@ -168,13 +161,13 @@
       "selection_reason": "fill_remaining_high_score"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "summary_source": "rss_description",
-      "summary_quality": "medium",
-      "published_at": "2026-12-24T02:51:10+08:00",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report , \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge.",
+      "summary_source": "atom_content",
+      "summary_quality": "high",
+      "published_at": "2026-12-24T18:50:37+08:00",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "language": "en",
       "region": "global",
       "source_group": "global",
@@ -184,25 +177,25 @@
       "tags": [],
       "topic_tags": [
         "agent",
-        "ai_agent"
+        "security"
       ],
       "category": "AI Agent",
-      "dedupe_key": "inside anthropic ai agents run the show and humans try to catch up",
-      "canonical_key": "inside anthropic ai agents run the show and humans try to catch up",
-      "normalized_link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "dedupe_key": "openai resumes testing model that wrote poetry and held a wedding",
+      "canonical_key": "openai resumes testing model that wrote poetry and held a wedding",
+      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "score": 72,
       "selection_reason": "fill_remaining_high_score"
     }
   ],
   "rejected_stats": {
-    "duplicate": 1294,
-    "history_duplicate": 35,
-    "weak_relevance": 151,
+    "duplicate": 1300,
+    "history_duplicate": 42,
+    "weak_relevance": 174,
     "same_source_limit": 0,
-    "china_limit": 1,
+    "china_limit": 6,
     "auto_china_limit": 0,
-    "old_news": 3466,
-    "same_entity_limit": 125,
+    "old_news": 3457,
+    "same_entity_limit": 120,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,

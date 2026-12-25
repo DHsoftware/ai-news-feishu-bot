@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:20:26.884355+08:00",
+  "updated_at": "2026-12-25T10:30:33.091182+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6170,7 +6170,7 @@
           "coding_agent"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-24",
@@ -6208,7 +6208,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-24",
@@ -6278,7 +6278,7 @@
           "ai_agent"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-24",
@@ -6307,6 +6307,69 @@
         "topics": [
           "agent",
           "ai_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "豆包手机动了谁的蛋糕",
+      "normalized_title": "豆包手机动了谁的蛋糕",
+      "normalized_link": "https://www.huxiu.com/article/4916510.html?f=rss",
+      "title": "豆包手机动了谁的蛋糕？",
+      "summary": "被大厂APP集体抵制之后，豆包手机还是撑不住了。我们试了下智能体功能下线后的豆包手机，感觉它跟常规手机没啥区别了，好在两代豆包手机的基础配置都很顶，然后官方还给了补偿方案。。。没想到豆包手机最强的版本，居然是去年的 “工程机”。",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4916510.html?f=rss",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "openai resumes testing model that wrote poetry and held a wedding",
+      "normalized_title": "openai resumes testing model that wrote poetry and held a wedding",
+      "normalized_link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Op…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "research",
+          "security"
         ]
       },
       "seen_count": 1
