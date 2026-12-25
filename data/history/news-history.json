@@ -1,42 +1,8 @@
 {
-  "updated_at": "2026-12-24T10:33:06.004942+08:00",
+  "updated_at": "2026-12-25T09:20:26.884355+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-23",
-      "canonical_key": "richpanel helps companies automate 50 of support in 30 days",
-      "normalized_title": "richpanel helps companies automate 50 of support in 30 days",
-      "normalized_link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "source": "OpenAI News",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "category": "AI Agent",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "ai_research",
-        "company_research",
-        "official_report"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_research",
-          "company_research",
-          "model_capability",
-          "official_report"
-        ]
-      },
-      "seen_count": 2
-    },
     {
       "first_seen_date": "2026-11-23",
       "last_seen_date": "2026-11-24",
@@ -154,47 +120,6 @@
         ]
       },
       "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-23",
-      "canonical_key": "anthropic releases code review agent bundle called claude ship",
-      "normalized_title": "anthropic releases code review agent bundle called claude ship",
-      "normalized_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRHk5S3NHTnc0MGJFNTlFbVdBRVhMRWFFUlozVzVrNk5lT0tsMHRfeW15ajY4SHptM0tCVkwtemNqYkJ0ekFGOW9IcWpCdjR6LVRFMHpUWmQ1QmFtcWtqbENhbzVYMVFNQm1iekh4YzJ3Wk5xNlJIVFNFLXVfbEVyamVDVWoyc1YyMW5mUDY4czRUODcyVmRaOExxelJHemwyRUVIdjlkWE5NUUw2S0IxUW1RdFZGdw?oc=5",
-      "title": "Anthropic Releases Code Review Agent Bundle Called 'Claude Ship' - Gizmodo",
-      "summary": "Anthropic Releases Code Review Agent Bundle Called 'Claude Ship' Gizmodo",
-      "source": "Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRHk5S3NHTnc0MGJFNTlFbVdBRVhMRWFFUlozVzVrNk5lT0tsMHRfeW15ajY4SHptM0tCVkwtemNqYkJ0ekFGOW9IcWpCdjR6LVRFMHpUWmQ1QmFtcWtqbENhbzVYMVFNQm1iekh4YzJ3Wk5xNlJIVFNFLXVfbEVyamVDVWoyc1YyMW5mUDY4czRUODcyVmRaOExxelJHemwyRUVIdjlkWE5NUUw2S0IxUW1RdFZGdw?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
     },
     {
       "first_seen_date": "2026-11-24",
@@ -6206,6 +6131,182 @@
           "coding_agent",
           "policy_regulation",
           "regulation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "behind the prompts what agentic attackers own conversations reveal",
+      "normalized_title": "behind the prompts what agentic attackers own conversations reveal",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVZNZVR0NHk3NEo2SHNDZ1BkYWNwWmZpTzhERC10bVduT0xtQTRqdmxQbkEydjB2UVFpM05FbW1tZmN6MUt3c2NKQXk3ZWhRYzd1SzdkTGV5S0pCdnMydFBKUE1SVmwwU1Fub0NncWdLRzNyUG04V1RDVW9aX2NXeFd6VzQ3c19zR1V1amNWQ21XSUFnVjRVaWVCOFRwcUliRmVmem9WcjRPbFF4UHFhYm9Ld3dLRE5wXzRhbG90OEhvQQ?oc=5",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal - Microsoft",
+      "summary": "Behind the prompts: What agentic attackers’ own conversations reveal Microsoft",
+      "source": "Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVZNZVR0NHk3NEo2SHNDZ1BkYWNwWmZpTzhERC10bVduT0xtQTRqdmxQbkEydjB2UVFpM05FbW1tZmN6MUt3c2NKQXk3ZWhRYzd1SzdkTGV5S0pCdnMydFBKUE1SVmwwU1Fub0NncWdLRzNyUG04V1RDVW9aX2NXeFd6VzQ3c19zR1V1amNWQ21XSUFnVjRVaWVCOFRwcUliRmVmem9WcjRPbFF4UHFhYm9Ld3dLRE5wXzRhbG90OEhvQQ?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "microsoft"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "ai智能体 云平台 一人公司自动化选型与成本估算",
+      "normalized_title": "ai智能体 云平台 一人公司自动化选型与成本估算",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTHRaV0JselozUTdxN05FcEg0Q0ExSGdBX0tPRFZTLUh1Yl9oSUhxSGhnQ3dManQxVTNET0ZOa3VCWlFxSGFic3cyZWdud1lfU1B1Q2JJcG5SV2gtSk1j?oc=5",
+      "title": "AI智能体+云平台：一人公司自动化选型与成本估算 - CSDN",
+      "summary": "AI智能体+云平台：一人公司自动化选型与成本估算 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTHRaV0JselozUTdxN05FcEg0Q0ExSGdBX0tPRFZTLUh1Yl9oSUhxSGhnQ3dManQxVTNET0ZOa3VCWlFxSGFic3cyZWdud1lfU1B1Q2JJcG5SV2gtSk1j?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_transformation",
+        "cloud",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_transformation",
+          "cloud",
+          "cloud_platform",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "硅谷ai的浪漫竟是中式的 17个智能体办婚礼 5小时造出仙侠世界",
+      "normalized_title": "硅谷ai的浪漫竟是中式的 17个智能体办婚礼 5小时造出仙侠世界",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tTjQzZ1Frc1pad2VEMFF2dFBxb0NfYUtHbmRKUzk1RVlQeWFTc1VidjYtMllkamp2ekZfTXBfc2pqV242QjlMbA?oc=5",
+      "title": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 - 财联社",
+      "summary": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 财联社 OpenAI发布EIM-1调查报告 披露智能体非预期创作与社交行为 品玩 OpenAI披露AI智能体“集体婚礼”：竟是一场中国仙侠风婚礼 新浪网",
+      "source": "财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tTjQzZ1Frc1pad2VEMFF2dFBxb0NfYUtHbmRKUzk1RVlQeWFTc1VidjYtMllkamp2ekZfTXBfc2pqV242QjlMbA?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "in defense of openai s anti",
+      "normalized_title": "in defense of openai s anti",
+      "normalized_link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24",
+      "canonical_key": "inside anthropic ai agents run the show and humans try to catch up",
+      "normalized_title": "inside anthropic ai agents run the show and humans try to catch up",
+      "normalized_link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent"
         ]
       },
       "seen_count": 1
