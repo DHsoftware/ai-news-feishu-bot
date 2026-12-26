@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:11:24.298874+08:00",
+  "updated_at": "2026-12-26T10:17:32.093598+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6214,7 +6214,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-25",
@@ -6246,7 +6246,7 @@
           "security"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-25",
@@ -6309,6 +6309,83 @@
         "products": [],
         "actions": [
           "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "ai重塑职场竞争格局 从工具应用到智能协作的进化之路",
+      "normalized_title": "ai重塑职场竞争格局 从工具应用到智能协作的进化之路",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HdUF1T0NlNXpmbXlZdm54Zl82TUtZOUVDMXNUd0ZxYkVJTmZMc3B3MVVhYnJPaVlONGxrV1NkUXBwcG5Zd3d2bTRVZ0IxWVZCOWdQNTRoM0RrU28?oc=5",
+      "title": "AI重塑职场竞争格局：从工具应用到智能协作的进化之路 - Baidu AI Cloud",
+      "summary": "AI重塑职场竞争格局：从工具应用到智能协作的进化之路 Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HdUF1T0NlNXpmbXlZdm54Zl82TUtZOUVDMXNUd0ZxYkVJTmZMc3B3MVVhYnJPaVlONGxrV1NkUXBwcG5Zd3d2bTRVZ0IxWVZCOWdQNTRoM0RrU28?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "cloud",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "cloud",
+          "cloud_platform",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "nvidia s open source nano code2video agent turns code into editable 3d scenes",
+      "normalized_title": "nvidia s open source nano code2video agent turns code into editable 3d scenes",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGFaXzRMRzBGYVNQY2tMWTliZHlvZkdnVEdwWERaTmM2UlFuRFU1UzhtRnFFSGVCUXZiR0g4YURUXzZqcWdHbngxa0FuQmszSVBmYTV5M0JTTTIyR19jX3lmNkVhNmwzTEt6bi1RZXRFZEdDZTJTMDJYOWtkejdrWFJ5VUIycHRkaFdLRUloUmlhNUM5cUR3ZW9BdjZhdDdWZG5R?oc=5",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes - The Decoder",
+      "summary": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes The Decoder",
+      "source": "The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGFaXzRMRzBGYVNQY2tMWTliZHlvZkdnVEdwWERaTmM2UlFuRFU1UzhtRnFFSGVCUXZiR0g4YURUXzZqcWdHbngxa0FuQmszSVBmYTV5M0JTTTIyR19jX3lmNkVhNmwzTEt6bi1RZXRFZEdDZTJTMDJYOWtkejdrWFJ5VUIycHRkaFdLRUloUmlhNUM5cUR3ZW9BdjZhdDdWZG5R?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "opensource"
         ],
         "topics": [
           "agent",
