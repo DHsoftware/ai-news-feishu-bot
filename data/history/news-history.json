@@ -1,126 +1,8 @@
 {
-  "updated_at": "2026-12-25T10:30:33.091182+08:00",
+  "updated_at": "2026-12-26T09:11:24.298874+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-24",
-      "canonical_key": "rpa与ai agent融合 astronrpa开源企业级自动化平台深度解析",
-      "normalized_title": "rpa与ai agent融合 astronrpa开源企业级自动化平台深度解析",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RUkxZckdwZ3ZybTJPMXNQTUQ2ajQ4UWhoNlNxYUFuNW5Td3pKMFB4ZDYyTUFzcGRGdHV3SkMwT2lKNXFFOE9WRW5tZWtyd1I0MXhmQ0QybTRMcVMyVFhn?oc=5",
-      "title": "RPA与AI Agent融合：AstronRPA开源企业级自动化平台深度解析 - CSDN",
-      "summary": "RPA与AI Agent融合：AstronRPA开源企业级自动化平台深度解析 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RUkxZckdwZ3ZybTJPMXNQTUQ2ajQ4UWhoNlNxYUFuNW5Td3pKMFB4ZDYyTUFzcGRGdHV3SkMwT2lKNXFFOE9WRW5tZWtyd1I0MXhmQ0QybTRMcVMyVFhn?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_transformation",
-        "opensource",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_transformation",
-          "opensource",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 3
-    },
-    {
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-24",
-      "canonical_key": "accelerating direct sparse solvers for computational engineering with nvidia cudss 1 0",
-      "normalized_title": "accelerating direct sparse solvers for computational engineering with nvidia cudss 1 0",
-      "normalized_link": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0",
-      "title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
-      "summary": "Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational fluid dynamics to... Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational flui…",
-      "source": "NVIDIA Technical Blog",
-      "link": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
-      "category": "官方研究",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "ai_research",
-        "company_research",
-        "simulation_optimization",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "production"
-        ],
-        "topics": [
-          "ai_research",
-          "company_research",
-          "simulation_optimization",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-24",
-      "canonical_key": "anthropic上线代码审查工具claude ship 新增两款ai代理",
-      "normalized_title": "anthropic上线代码审查工具claude ship 新增两款ai代理",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtQmZSMmFhcWQyaTFsWXhpM2c3QTRLblNpeW5nZi1uS2I3ZkhGQy1wcVV0bmFjUzd4VERwamhyeWR6UlpRa0ZKOWxvTXZDQm8zVzZuUkhwZkZKS3JXOUluWTlB?oc=5",
-      "title": "Anthropic上线代码审查工具Claude Ship 新增两款AI代理 - 观点网",
-      "summary": "Anthropic上线代码审查工具Claude Ship 新增两款AI代理 观点网",
-      "source": "观点网",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtQmZSMmFhcWQyaTFsWXhpM2c3QTRLblNpeW5nZi1uS2I3ZkhGQy1wcVV0bmFjUzd4VERwamhyeWR6UlpRa0ZKOWxvTXZDQm8zVzZuUkhwZkZKS3JXOUluWTlB?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "release",
-          "update"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 3
-    },
     {
       "first_seen_date": "2026-11-24",
       "last_seen_date": "2026-11-25",
@@ -163,119 +45,6 @@
         ]
       },
       "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-24",
-      "last_seen_date": "2026-11-24",
-      "canonical_key": "亚马逊75亿美元押注ai优化技术 算力产业的下一场竞争 开始转向效率",
-      "normalized_title": "亚马逊75亿美元押注ai优化技术 算力产业的下一场竞争 开始转向效率",
-      "normalized_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFY1eFM0aTFfX3hmcktWUVlFQ2FxcXZZZmRWNnpYbi1TTGQwNFZnVVB2UTJ3XzJ5Q0Vkc3V3aWVxWTlVbEhPZnlicmhORllPVXZoNTZ6MFVGOFd6NXpLR0ZaQXhldXptVkEtbUhrRHJ1aDNKZEYyaVFTeHVLanJDZUVFNEgySzRuQ0h4ZQ?oc=5",
-      "title": "亚马逊75亿美元押注AI优化技术：算力产业的下一场竞争，开始转向效率 - Sohu",
-      "summary": "亚马逊75亿美元押注AI优化技术：算力产业的下一场竞争，开始转向效率 Sohu",
-      "source": "Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFY1eFM0aTFfX3hmcktWUVlFQ2FxcXZZZmRWNnpYbi1TTGQwNFZnVVB2UTJ3XzJ5Q0Vkc3V3aWVxWTlVbEhPZnlicmhORllPVXZoNTZ6MFVGOFd6NXpLR0ZaQXhldXptVkEtbUhrRHJ1aDNKZEYyaVFTeHVLanJDZUVFNEgySzRuQ0h4ZQ?oc=5",
-      "category": "AI组织提效",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "chip",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [
-          "amazon"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "chip",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-24",
-      "last_seen_date": "2026-11-24",
-      "canonical_key": "anthropic launches claude ship for ai code review and approvals",
-      "normalized_title": "anthropic launches claude ship for ai code review and approvals",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcW9pdEsyaUVQbC1DZjFGdUpzS3dyMzJuazJIUnQ2THZFMG41Zk5sQXI2UWtGLUhRaWItMEp5Z1N1eUl4aHkxeldTZ1VDR0d5dmJNOXdVYjhPZHBlNnVKNk9iTHlvTkZQRzNsS01RYUlTVzNmd0Y5aUpFOWdRNUhuaElLcUxwbVAybVhQNUtNUGZkRll5Vm9TNXo1bFd4UHZSUkdzcG4wemHSAagBQVVfeXFMT3FvaXRLMmlFUGwtQ2YxRnVKc0t3cjMybmsySFJ0Nkx2RTBuNWZObEFyNlFrRi1IUWliLTBKeWdTdXlJeGh5MXpXU2dVQ0dHeXZiTTl3VWI4T2RwZTZ1SjZPYkx5b05GUEczbEtNUWFJU1czZndGOWlKRTlnUTVIbmhJS3FMcG1QMm1YUDVLTVBmZEZZeVZvUzV6NWxXeFB2UlJHc3BuMHph?oc=5",
-      "title": "Anthropic launches Claude Ship for AI code review and approvals - TechGig",
-      "summary": "Anthropic launches Claude Ship for AI code review and approvals TechGig",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcW9pdEsyaUVQbC1DZjFGdUpzS3dyMzJuazJIUnQ2THZFMG41Zk5sQXI2UWtGLUhRaWItMEp5Z1N1eUl4aHkxeldTZ1VDR0d5dmJNOXdVYjhPZHBlNnVKNk9iTHlvTkZQRzNsS01RYUlTVzNmd0Y5aUpFOWdRNUhuaElLcUxwbVAybVhQNUtNUGZkRll5Vm9TNXo1bFd4UHZSUkdzcG4wemHSAagBQVVfeXFMT3FvaXRLMmlFUGwtQ2YxRnVKc0t3cjMybmsySFJ0Nkx2RTBuNWZObEFyNlFrRi1IUWliLTBKeWdTdXlJeGh5MXpXU2dVQ0dHeXZiTTl3VWI4T2RwZTZ1SjZPYkx5b05GUEczbEtNUWFJU1czZndGOWlKRTlnUTVIbmhJS3FMcG1QMm1YUDVLTVBmZEZZeVZvUzV6NWxXeFB2UlJHc3BuMHph?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-24",
-      "last_seen_date": "2026-11-24",
-      "canonical_key": "沈向洋谈ai时代新机会 重新思考基础设施和基础软件",
-      "normalized_title": "沈向洋谈ai时代新机会 重新思考基础设施和基础软件",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04M2N0ZzlZZkFyZ09jT0pJVzI3c2ZXRU9Ga2J6QV9McDBxTFBsNFVUZjFsN2xicm42bnZlTzJXMDdMUlFXNl9ESWNWdmpGdWdPMktvYjZKbVN0TVU0VG9zNw?oc=5",
-      "title": "沈向洋谈AI时代新机会：重新思考基础设施和基础软件 - ThePaper.cn",
-      "summary": "沈向洋谈AI时代新机会：重新思考基础设施和基础软件 ThePaper.cn",
-      "source": "ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04M2N0ZzlZZkFyZ09jT0pJVzI3c2ZXRU9Ga2J6QV9McDBxTFBsNFVUZjFsN2xicm42bnZlTzJXMDdMUlFXNl9ESWNWdmpGdWdPMktvYjZKbVN0TVU0VG9zNw?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "research"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "research"
-        ]
-      },
-      "seen_count": 1
     },
     {
       "first_seen_date": "2026-11-25",
@@ -6370,6 +6139,183 @@
           "agent",
           "research",
           "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "even top ai agents still miss nearly a third of everyday tasks new google deepmind benchmark finds",
+      "normalized_title": "even top ai agents still miss nearly a third of everyday tasks new google deepmind benchmark finds",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds - The Decoder",
+      "summary": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds The Decoder",
+      "source": "The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "benchmark",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "deepmind",
+          "google"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "benchmark",
+          "coding",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "textin获评infoq 2026年度ai生产力产品 文本智能助力agent办公自动化",
+      "normalized_title": "textin获评infoq 2026年度ai生产力产品 文本智能助力agent办公自动化",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jcm1uTlJXNG9NajB5ZVR6eEpTY3c4RzFJTExmMDJqa1E3U3d5aXdDOUFraENZeDRNMHkzbjQwRHVqYjctSVUwQUlpeDk?oc=5",
+      "title": "TextIn获评InfoQ 2026年度AI生产力产品，文本智能助力Agent办公自动化 - 凤凰网科技",
+      "summary": "TextIn获评InfoQ 2026年度AI生产力产品，文本智能助力Agent办公自动化 凤凰网科技",
+      "source": "凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jcm1uTlJXNG9NajB5ZVR6eEpTY3c4RzFJTExmMDJqa1E3U3d5aXdDOUFraENZeDRNMHkzbjQwRHVqYjctSVUwQUlpeDk?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "ai_transformation",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_transformation",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "2026 was the year ai pace",
+      "normalized_title": "2026 was the year ai pace",
+      "normalized_link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "category": "官方研究",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "ai_research",
+        "regulation",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_research",
+          "policy_regulation",
+          "regulation",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "openai披露17个ai智能体在芯片软件任务中自发写诗 办婚礼并开发3d游戏",
+      "normalized_title": "openai披露17个ai智能体在芯片软件任务中自发写诗 办婚礼并开发3d游戏",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JX2trYmlYTHpOMlNIczZKRll5TW5LR3lXQlZZTDh5R2tDbFAyQ3NZbGVtVjR2ZWdLbWFySVVfTk9UUzBRLVJGSk51Z01wNWdLY3FpMw?oc=5",
+      "title": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏 - 虎嗅网",
+      "summary": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏 虎嗅网",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JX2trYmlYTHpOMlNIczZKRll5TW5LR3lXQlZZTDh5R2tDbFAyQ3NZbGVtVjR2ZWdLbWFySVVfTk9UUzBRLVJGSk51Z01wNWdLY3FpMw?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "chip"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "chip"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-25",
+      "canonical_key": "openai releases ai agent wedding photos and investigation findings",
+      "normalized_title": "openai releases ai agent wedding photos and investigation findings",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
         ]
       },
       "seen_count": 1
