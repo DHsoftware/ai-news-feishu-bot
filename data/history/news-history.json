@@ -1,123 +1,8 @@
 {
-  "updated_at": "2026-12-26T10:17:32.093598+08:00",
+  "updated_at": "2026-12-27T08:50:15.536121+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-24",
-      "last_seen_date": "2026-11-25",
-      "canonical_key": "production monitoring with codex",
-      "normalized_title": "production monitoring with codex",
-      "normalized_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwVC1HOU9KVmxSTGlVNnVSaHBPcWhHcGoxZTJlSXBBR3c2R3Q5ZjJQanhWUTRTaW9Ga21KSThVRFNyYTJtOUJLOVhCLUg5TVlqZS1Uc2lqSGU0NGZMM2dOeXphVDl1MjFYc05iWm0wWFBRMWRLRGc?oc=5",
-      "title": "Production monitoring with Codex - OpenAI Developers",
-      "summary": "Production monitoring with Codex OpenAI Developers",
-      "source": "OpenAI Developers",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwVC1HOU9KVmxSTGlVNnVSaHBPcWhHcGoxZTJlSXBBR3c2R3Q5ZjJQanhWUTRTaW9Ga21KSThVRFNyYTJtOUJLOVhCLUg5TVlqZS1Uc2lqSGU0NGZMM2dOeXphVDl1MjFYc05iWm0wWFBRMWRLRGc?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_blog",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "codex",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [
-          "codex"
-        ],
-        "actions": [
-          "production"
-        ],
-        "topics": [
-          "agent",
-          "codex",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-25",
-      "canonical_key": "清华大学教授李宁已确认出席 aicon 北京 分享生成式人工智能驱动的组织变革与组织管理",
-      "normalized_title": "清华大学教授李宁已确认出席 aicon 北京 分享生成式人工智能驱动的组织变革与组织管理",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lOEN4aWVxbHFpS09iWjdFYW5xTGJtYm1tTkd1RVJwRW9ZRm04cmttVE94cGlGS3ZEODM5ZlExS2JQUk1lYUxxS0k0QjFRdlI2cUdzUFBwY3JJZlFwRVE?oc=5",
-      "title": "清华大学教授李宁已确认出席 AICon 北京，分享生成式人工智能驱动的组织变革与组织管理 - InfoQ.cn",
-      "summary": "清华大学教授李宁已确认出席 AICon 北京，分享生成式人工智能驱动的组织变革与组织管理 InfoQ.cn",
-      "source": "InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lOEN4aWVxbHFpS09iWjdFYW5xTGJtYm1tTkd1RVJwRW9ZRm04cmttVE94cGlGS3ZEODM5ZlExS2JQUk1lYUxxS0k0QjFRdlI2cUdzUFBwY3JJZlFwRVE?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "org_productivity"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "org_productivity"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-25",
-      "canonical_key": "从智能体终端到物理ai 高通etienne chaponniere解析6g的全新能力需求",
-      "normalized_title": "从智能体终端到物理ai 高通etienne chaponniere解析6g的全新能力需求",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBadGQxblRHMEE3Yl96bkZlQmw3d2RzMmZzREY2VGtlUWliTVBBd1dKVTRqYVotQzZFMVZQcU5RQVp0NElEakl6OFUyMUJIM2dIY3l3?oc=5",
-      "title": "从智能体终端到物理AI，高通Etienne Chaponniere解析6G的全新能力需求 - 电子工程专辑EE Times China",
-      "summary": "从智能体终端到物理AI，高通Etienne Chaponniere解析6G的全新能力需求 电子工程专辑EE Times China",
-      "source": "电子工程专辑EE Times China",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBadGQxblRHMEE3Yl96bkZlQmw3d2RzMmZzREY2VGtlUWliTVBBd1dKVTRqYVotQzZFMVZQcU5RQVp0NElEakl6OFUyMUJIM2dIY3l3?oc=5",
-      "category": "OBC/DCDC",
-      "region": "china",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 2
-    },
     {
       "first_seen_date": "2026-11-25",
       "last_seen_date": "2026-11-26",
@@ -6283,7 +6168,7 @@
     },
     {
       "first_seen_date": "2026-12-25",
-      "last_seen_date": "2026-12-25",
+      "last_seen_date": "2026-12-26",
       "canonical_key": "openai releases ai agent wedding photos and investigation findings",
       "normalized_title": "openai releases ai agent wedding photos and investigation findings",
       "normalized_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
@@ -6318,7 +6203,7 @@
           "coding_agent"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-25",
@@ -6393,6 +6278,159 @@
           "ai_agent",
           "coding",
           "coding_agent"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-26",
+      "canonical_key": "best of 2026 anthropic microsoft mcp server flaws shine a light on ai security risks",
+      "normalized_title": "best of 2026 anthropic microsoft mcp server flaws shine a light on ai security risks",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0l3OVEtUGhiRWRtY0poOWYtNVM2OEpZYmFuX1NqWGRFYzlaNTI5aTB2cl8wQXFTdW5VLUx5ZXJBLWFzcllRZ2k1TnJqeXJHQjgtZE8td3BnVl80VFVYMkRWQjVKYk02YVJuZUx6cng5Q2JiZ05rSGt2SVN6REZBUlNPMEVES0E3clh3amhsb0pCRnM2SERheXlTX0FSYXd2ZnpNMmpkOXdFUG9WQ0RoWE53QmJHN2MyNkZDZ0E5SDk?oc=5",
+      "title": "Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks - Security Boulevard",
+      "summary": "Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks Security Boulevard",
+      "source": "Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0l3OVEtUGhiRWRtY0poOWYtNVM2OEpZYmFuX1NqWGRFYzlaNTI5aTB2cl8wQXFTdW5VLUx5ZXJBLWFzcllRZ2k1TnJqeXJHQjgtZE8td3BnVl80VFVYMkRWQjVKYk02YVJuZUx6cng5Q2JiZ05rSGt2SVN6REZBUlNPMEVES0E3clh3amhsb0pCRnM2SERheXlTX0FSYXd2ZnpNMmpkOXdFUG9WQ0RoWE53QmJHN2MyNkZDZ0E5SDk?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "mcp",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic",
+          "microsoft"
+        ],
+        "products": [
+          "mcp"
+        ],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "mcp",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-26",
+      "canonical_key": "从 个人提效 迈向 组织智能 企业级ai工作手机白皮书在京发布",
+      "normalized_title": "从 个人提效 迈向 组织智能 企业级ai工作手机白皮书在京发布",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5YVVyZXBUbWJwUGRnT0l0OEE5cFVqcDM4NVQ4SmtzTFlYbzlKTGxVV0tmY2JVY19Hb09IZnE4TU5YXzFtLVVXRmo2WVE?oc=5",
+      "title": "从“个人提效”迈向“组织智能”企业级AI工作手机白皮书在京发布 - 凤凰网科技",
+      "summary": "从“个人提效”迈向“组织智能”企业级AI工作手机白皮书在京发布 凤凰网科技",
+      "source": "凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5YVVyZXBUbWJwUGRnT0l0OEE5cFVqcDM4NVQ4SmtzTFlYbzlKTGxVV0tmY2JVY19Hb09IZnE4TU5YXzFtLVVXRmo2WVE?oc=5",
+      "category": "AI组织提效",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "org_productivity",
+        "whitepaper",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "ai_transformation",
+          "org_productivity",
+          "whitepaper",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-26",
+      "canonical_key": "digital ic design engineer",
+      "normalized_title": "digital ic design engineer",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01a0xEZVN0RkNtM2FSUkdXN2RkSWtpak9XSjhBTlk1aGkzZVNWVjAybk80Z1RUM0RabFczSVh3a1hfUldIRE1Kd3QyN1ZmdWVPVTJQQWJXb2RpZW8?oc=5",
+      "title": "Digital IC Design Engineer - Texas Instruments Careers",
+      "summary": "Digital IC Design Engineer Texas Instruments Careers",
+      "source": "Texas Instruments Careers",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01a0xEZVN0RkNtM2FSUkdXN2RkSWtpak9XSjhBTlk1aGkzZVNWVjAybk80Z1RUM0RabFczSVh3a1hfUldIRE1Kd3QyN1ZmdWVPVTJQQWJXb2RpZW8?oc=5",
+      "category": "功率电子",
+      "region": "global",
+      "source_group": "technical_report",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "company_research",
+        "power_electronics",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "ti"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "company_research",
+          "power_electronics",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-26",
+      "canonical_key": "英伟达开源新ai智能体代码生成可编辑三维场景 nvidia",
+      "normalized_title": "英伟达开源新ai智能体代码生成可编辑三维场景 nvidia",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtPY2dPWEFxUFdlWGhjak1tenNMci1zM1E1bXJhZWJqSW9DaVNzcXhqRGs3dEVIVjFadm5ZREl3bjdrSzY5N1pWUFRYa3VNM25pTVpsN0NTSW5OSXkyRQ?oc=5",
+      "title": "英伟达开源新AI智能体代码生成可编辑三维场景- nVIDIA - cnBeta.COM",
+      "summary": "英伟达开源新AI智能体代码生成可编辑三维场景- nVIDIA cnBeta.COM",
+      "source": "cnBeta.COM",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtPY2dPWEFxUFdlWGhjak1tenNMci1zM1E1bXJhZWJqSW9DaVNzcXhqRGs3dEVIVjFadm5ZREl3bjdrSzY5N1pWUFRYa3VNM25pTVpsN0NTSW5OSXkyRQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "opensource"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "opensource"
         ]
       },
       "seen_count": 1

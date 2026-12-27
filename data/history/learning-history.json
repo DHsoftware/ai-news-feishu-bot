@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:17:32.093598+08:00",
+  "updated_at": "2026-12-27T08:50:15.536121+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -616,6 +616,49 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-26",
+      "canonical_key": "what did you ship in 2026 that you re most proud of",
+      "normalized_title": "what did you ship in 2026 that you re most proud of",
+      "normalized_link": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "summary": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to c…",
+      "source": "OpenAI YouTube",
+      "link": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+      "source_type": "official_video",
+      "source_quality": "high",
+      "summary_quality": "medium",
+      "concept_hint": "MCP",
+      "is_official_source": true,
+      "language": "en",
+      "region": "global",
+      "tags": [
+        "agent",
+        "cli",
+        "codex",
+        "mcp",
+        "memory"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [
+          "mcp"
+        ],
+        "actions": [
+          "expand",
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "cli",
+          "codex",
+          "mcp",
+          "memory"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
