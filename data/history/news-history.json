@@ -1,257 +1,8 @@
 {
-  "updated_at": "2026-12-27T09:27:33.011397+08:00",
+  "updated_at": "2026-12-28T09:06:00.180371+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "how to choose the next safe step in application modernization",
-      "normalized_title": "how to choose the next safe step in application modernization",
-      "normalized_link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary. I used an evid…",
-      "source": "The GitHub Blog",
-      "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "coding",
-        "coding_agent",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "github"
-        ],
-        "products": [
-          "copilot"
-        ],
-        "actions": [],
-        "topics": [
-          "agent",
-          "coding",
-          "coding_agent",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "anthropic launches claude ship for ai code reviews and approvals",
-      "normalized_title": "anthropic launches claude ship for ai code reviews and approvals",
-      "normalized_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3h3NFdiOGRYQXEzaWU3SXYyRzVjMHNWc1Z0R0lBRFEwcENKdDhFYkN0c21yQW1oY0ZZQjBuakR6bkc3WllqMGxOVFFVSW9PcXQxM0ZqVkEtR0tWQWF4eFVVTWxBNENvaERUVElQVlY5OW9WN0tJdDliUFRyVDVsNzJvaUJWdXlpQXlYcG9vcU1tY0U?oc=5",
-      "title": "Anthropic Launches Claude Ship For AI Code Reviews And Approvals - Dataconomy",
-      "summary": "Anthropic Launches Claude Ship For AI Code Reviews And Approvals Dataconomy",
-      "source": "Dataconomy",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3h3NFdiOGRYQXEzaWU3SXYyRzVjMHNWc1Z0R0lBRFEwcENKdDhFYkN0c21yQW1oY0ZZQjBuakR6bkc3WllqMGxOVFFVSW9PcXQxM0ZqVkEtR0tWQWF4eFVVTWxBNENvaERUVElQVlY5OW9WN0tJdDliUFRyVDVsNzJvaUJWdXlpQXlYcG9vcU1tY0U?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 4
-    },
-    {
-      "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "从个人ai提效迈向组织效能跃迁 行业大咖共探人与智能体协同新范式",
-      "normalized_title": "从个人ai提效迈向组织效能跃迁 行业大咖共探人与智能体协同新范式",
-      "normalized_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NR2hNV21KR191RjBSRjk0SlZ0WXFrMnRTa01CS09zbGs4TGZUOVYxWXlXM0hNMHJiZTdUd01wWlNXMkZjRDdiOEhGeXFDbUJ2RHlGTEphWVFTUGZtRWhmc1JFVlVOWGl4am1jRnBPQVFrTkxOWGF2aw?oc=5",
-      "title": "从个人AI提效迈向组织效能跃迁，行业大咖共探人与智能体协同新范式 - 新浪财经",
-      "summary": "从个人AI提效迈向组织效能跃迁，行业大咖共探人与智能体协同新范式 新浪财经",
-      "source": "新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NR2hNV21KR191RjBSRjk0SlZ0WXFrMnRTa01CS09zbGs4TGZUOVYxWXlXM0hNMHJiZTdUd01wWlNXMkZjRDdiOEhGeXFDbUJ2RHlGTEphWVFTUGZtRWhmc1JFVlVOWGl4am1jRnBPQVFrTkxOWGF2aw?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "electronica 2026 energy intelligence and connectivity power the physical ai era",
-      "normalized_title": "electronica 2026 energy intelligence and connectivity power the physical ai era",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5eDhNWWNFVW1Nc2l6dXZ2YjN1dkw2b28tZFI3WUhzNlJUWGZXdjQxSmV5NndfdHphYllEM1kwTFU5Y3hwVTNPdVN5NURWQQ?oc=5",
-      "title": "electronica 2026: energy, intelligence, and connectivity power the physical AI era - STMicroelectronics",
-      "summary": "electronica 2026: energy, intelligence, and connectivity power the physical AI era STMicroelectronics",
-      "source": "STMicroelectronics",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5eDhNWWNFVW1Nc2l6dXZ2YjN1dkw2b28tZFI3WUhzNlJUWGZXdjQxSmV5NndfdHphYllEM1kwTFU5Y3hwVTNPdVN5NURWQQ?oc=5",
-      "category": "功率电子",
-      "region": "global",
-      "source_group": "technical_report",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "company_research",
-        "power_electronics",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "st"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "company_research",
-          "power_electronics",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "anthropic报告 ai职场效率红利分配矛盾与组织重构",
-      "normalized_title": "anthropic报告 ai职场效率红利分配矛盾与组织重构",
-      "normalized_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wb0FhQ3hPdlZyMTA1cnNEWHhuSG5yTDBrOElXbWdnX29JX21HVFBFbHdlWU1ld2VDOXhZbDE4cE84NWl5TUQzNkF2SmVYQ1pVQ2FQanpGREJGUjhsR1pvWld1YVA5S0lJUmVQUGVNVkV4dw?oc=5",
-      "title": "Anthropic报告：AI职场效率红利分配矛盾与组织重构 - https://zgeo.net/",
-      "summary": "Anthropic报告：AI职场效率红利分配矛盾与组织重构 https://zgeo.net/",
-      "source": "https://zgeo.net/",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wb0FhQ3hPdlZyMTA1cnNEWHhuSG5yTDBrOElXbWdnX29JX21HVFBFbHdlWU1ld2VDOXhZbDE4cE84NWl5TUQzNkF2SmVYQ1pVQ2FQanpGREJGUjhsR1pvWld1YVA5S0lJUmVQUGVNVkV4dw?oc=5",
-      "category": "AI组织提效",
-      "region": "china",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "ai_transformation",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_transformation",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "logitech targets developers with ai workflow gadgets",
-      "normalized_title": "logitech targets developers with ai workflow gadgets",
-      "normalized_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlV0R1JBWGN5QW5iMnBOcFBvZjdsNjVjQVpSSmZzR0ZQNWlUV2Q3S01rMjNuV3VFa3pZaXpfTFAzcDhDZFBFTGhpc3l5WXVHZlMwM2VvQ1A4T3FUZ1g4ZVQ1QkM2cFZELUNvQ3pXcXRsd2lnT3djUGlWS3VkUzhvM09FUFRFd3M?oc=5",
-      "title": "Logitech targets developers with AI workflow gadgets - IT Brief New Zealand",
-      "summary": "Logitech targets developers with AI workflow gadgets IT Brief New Zealand",
-      "source": "IT Brief New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlV0R1JBWGN5QW5iMnBOcFBvZjdsNjVjQVpSSmZzR0ZQNWlUV2Q3S01rMjNuV3VFa3pZaXpfTFAzcDhDZFBFTGhpc3l5WXVHZlMwM2VvQ1A4T3FUZ1g4ZVQ1QkM2cFZELUNvQ3pXcXRsd2lnT3djUGlWS3VkUzhvM09FUFRFd3M?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-26",
-      "canonical_key": "nvidia hits pause on chip shipments to southeast asia",
-      "normalized_title": "nvidia hits pause on chip shipments to southeast asia",
-      "normalized_link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "category": "AI芯片",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "partnership"
-        ],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-27",
       "last_seen_date": "2026-11-27",
@@ -6434,6 +6185,199 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-27",
+      "last_seen_date": "2026-12-27",
+      "canonical_key": "dedicated cryptanalysis safeguards for gemini",
+      "normalized_title": "dedicated cryptanalysis safeguards for gemini",
+      "normalized_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5",
+      "title": "Dedicated cryptanalysis safeguards for Gemini - Google DeepMind",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini Google DeepMind",
+      "source": "Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "company_research"
+      ],
+      "event_signature": {
+        "entities": [
+          "deepmind",
+          "google"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "company_research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-27",
+      "last_seen_date": "2026-12-27",
+      "canonical_key": "ai productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains mckinsey",
+      "normalized_title": "ai productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains mckinsey",
+      "normalized_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVV3TGFlV2MzSWZ6Smw1N3oyOGpUOU9VSU9PbFA4bUxnU29lUXkyWU93MkFiSXo3VXAycWItTEJNNkVxQ2VhNzVvZVdhQmpDVGt6ZDR2dVF0Z0pBQ0R5RUs1cVh3dmhRMEZIQnpkck13eVBWYWpNSEYzd2dTY3VYSGY5aVVfTVlzWk1WSk8wOTFGb2N6NTAtVjM5dy1pa3V2X3FVdHVOSEd6QzJkSXJzdmRNMzFxaTNja1cyRlYybHY5QkhGd1NoWlhSTWdsZjN3YklTQzZNc2k4cVh0TlN1MmpxenEzZG5TVzRPMl9hVE8?oc=5",
+      "title": "AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKinsey - ANI News",
+      "summary": "AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKinsey ANI News",
+      "source": "ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVV3TGFlV2MzSWZ6Smw1N3oyOGpUOU9VSU9PbFA4bUxnU29lUXkyWU93MkFiSXo3VXAycWItTEJNNkVxQ2VhNzVvZVdhQmpDVGt6ZDR2dVF0Z0pBQ0R5RUs1cVh3dmhRMEZIQnpkck13eVBWYWpNSEYzd2dTY3VYSGY5aVVfTVlzWk1WSk8wOTFGb2N6NTAtVjM5dy1pa3V2X3FVdHVOSEd6QzJkSXJzdmRNMzFxaTNja1cyRlYybHY5QkhGd1NoWlhSTWdsZjN3YklTQzZNc2k4cVh0TlN1MmpxenEzZG5TVzRPMl9hVE8?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "org_productivity"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "org_productivity"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-27",
+      "last_seen_date": "2026-12-27",
+      "canonical_key": "英伟达开源新ai智能体 代码生成可编辑三维场景 nvidia",
+      "normalized_title": "英伟达开源新ai智能体 代码生成可编辑三维场景 nvidia",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtPY2dPWEFxUFdlWGhjak1tenNMci1zM1E1bXJhZWJqSW9DaVNzcXhqRGs3dEVIVjFadm5ZREl3bjdrSzY5N1pWUFRYa3VNM25pTVpsN0NTSW5OSXkyRQ?oc=5",
+      "title": "英伟达开源新AI智能体 代码生成可编辑三维场景 - nVIDIA - cnBeta.COM",
+      "summary": "英伟达开源新AI智能体 代码生成可编辑三维场景 - nVIDIA cnBeta.COM",
+      "source": "cnBeta.COM",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtPY2dPWEFxUFdlWGhjak1tenNMci1zM1E1bXJhZWJqSW9DaVNzcXhqRGs3dEVIVjFadm5ZREl3bjdrSzY5N1pWUFRYa3VNM25pTVpsN0NTSW5OSXkyRQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "opensource"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "opensource"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-27",
+      "last_seen_date": "2026-12-27",
+      "canonical_key": "nvidia开源新ai智能体可将代码转化为可编辑的3d场景美股us stocks quote 外围新闻内容golbal news content",
+      "normalized_title": "nvidia开源新ai智能体可将代码转化为可编辑的3d场景美股us stocks quote 外围新闻内容golbal news content",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhnNHNfekE1QnZ2TERGRFk5eXZnSXVXUDl6RjFtMlk4eWc4ZDlXeHc5Tkd2dkhNa25wMW9iUGREVURxOW10NjlnUlk0OUJCRnVIMkdZaG53dmJUeDZpRlB3Vnp2a2h3RDFMY2dYVmFCVVI0TDRIX0dac3pjYVItQjAwOFZPcFRDWUE?oc=5",
+      "title": "Nvidia开源新AI智能体可将代码转化为可编辑的3D场景美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
+      "summary": "Nvidia开源新AI智能体可将代码转化为可编辑的3D场景美股US Stocks Quote - 外围新闻内容Golbal News Content AASTOCKS.com",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhnNHNfekE1QnZ2TERGRFk5eXZnSXVXUDl6RjFtMlk4eWc4ZDlXeHc5Tkd2dkhNa25wMW9iUGREVURxOW10NjlnUlk0OUJCRnVIMkdZaG53dmJUeDZpRlB3Vnp2a2h3RDFMY2dYVmFCVVI0TDRIX0dac3pjYVItQjAwOFZPcFRDWUE?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "opensource"
+      ],
+      "event_signature": {
+        "entities": [
+          "nvidia"
+        ],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "opensource"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-27",
+      "last_seen_date": "2026-12-27",
+      "canonical_key": "claude is back up anthropic confirms outage over after 1 hour and 55 minutes",
+      "normalized_title": "claude is back up anthropic confirms outage over after 1 hour and 55 minutes",
+      "normalized_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5",
+      "title": "Claude is back up: Anthropic confirms outage over after 1 hour and 55 minutes - PC Guide",
+      "summary": "Claude is back up: Anthropic confirms outage over after 1 hour and 55 minutes PC Guide",
+      "source": "PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "incident"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
