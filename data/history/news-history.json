@@ -1,208 +1,8 @@
 {
-  "updated_at": "2026-12-28T10:05:56.888246+08:00",
+  "updated_at": "2026-12-29T11:42:27.311601+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
-      "canonical_key": "advent of code 2026 tis the season to code in kotlin",
-      "normalized_title": "advent of code 2026 tis the season to code in kotlin",
-      "normalized_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsR0cxcUxxdGc2d0lyOVBhb0hMOTFGX3RBWVpTdTBMcXhPankybXBlb1ZwRXZJV2lTSjlZWXBZMkZhWHluNDZuMHp3U2VuNElZMjlTM29BOVpmRnAtUU1DeXZ4V0s4R1I2ZVlRdXhTdUhjcTluUVcxcVNYUlM?oc=5",
-      "title": "Advent of Code 2026: ’Tis the Season to Code in Kotlin - The JetBrains Blog",
-      "summary": "Advent of Code 2026: ’Tis the Season to Code in Kotlin The JetBrains Blog",
-      "source": "The JetBrains Blog",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsR0cxcUxxdGc2d0lyOVBhb0hMOTFGX3RBWVpTdTBMcXhPankybXBlb1ZwRXZJV2lTSjlZWXBZMkZhWHluNDZuMHp3U2VuNElZMjlTM29BOVpmRnAtUU1DeXZ4V0s4R1I2ZVlRdXhTdUhjcTluUVcxcVNYUlM?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "company_blog",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "agent",
-        "coding_agent",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "coding_agent",
-          "company_research",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
-      "canonical_key": "banks may use ai coding agents instead of hiring more software developers bfsi economictimes indiatimes com",
-      "normalized_title": "banks may use ai coding agents instead of hiring more software developers bfsi economictimes indiatimes com",
-      "normalized_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd21HNzhKRjA4WFNYRldrdnRUcllOeERKcHdGeGhWd2RkRm95VHdUeVdVWnZQX1Nic0hxZ0RGRHBSdEExRGJ5dmhpbHUybHJSVGMxUk9VVXNtcUlpNUljcG5NVUVlOG1sYk96bDJjR1J3TmV1VENrUXA1QUkwVEJOZVl3U1EzZkJVTnp4MlJSMHlaa0dub2MycFpicVhJYzVFME14LW1ydG9mMnE4dWJJNHlYUExnU25KWVEzdmFzRWk0SkhzWVhYOUFSZ0V2c3PSAdQBQVVfeXFMUHhyQUc5ZG5MUDNwUXVON3RFOW5PdUhSYWRMbTB0VmRwaWFuXzhTeHBIU2NOWUstd0pkbEEtMEZFMVUxY2I4UEpRUmtHTExUMW1CTS0tMlR3V0hIdnRmUWlkcHhMamlFeGRNczNMQVJZdEV4eDYxaEUtdVlRbnBvQ1VYVE00cEZSRFRvYjNVaUpsQUFYXzFGN1FVWC1JQ0oyR240ZjRNY1o4VlJVWnpBUlI0Q2NCaFRQSTlIbUlFRHVGQmkzS2xNTzJkU3ZkU0xyMmpockQ?oc=5",
-      "title": "Banks may use AI coding agents instead of hiring more software developers - bfsi.economictimes.indiatimes.com",
-      "summary": "Banks may use AI coding agents instead of hiring more software developers bfsi.economictimes.indiatimes.com",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd21HNzhKRjA4WFNYRldrdnRUcllOeERKcHdGeGhWd2RkRm95VHdUeVdVWnZQX1Nic0hxZ0RGRHBSdEExRGJ5dmhpbHUybHJSVGMxUk9VVXNtcUlpNUljcG5NVUVlOG1sYk96bDJjR1J3TmV1VENrUXA1QUkwVEJOZVl3U1EzZkJVTnp4MlJSMHlaa0dub2MycFpicVhJYzVFME14LW1ydG9mMnE4dWJJNHlYUExnU25KWVEzdmFzRWk0SkhzWVhYOUFSZ0V2c3PSAdQBQVVfeXFMUHhyQUc5ZG5MUDNwUXVON3RFOW5PdUhSYWRMbTB0VmRwaWFuXzhTeHBIU2NOWUstd0pkbEEtMEZFMVUxY2I4UEpRUmtHTExUMW1CTS0tMlR3V0hIdnRmUWlkcHhMamlFeGRNczNMQVJZdEV4eDYxaEUtdVlRbnBvQ1VYVE00cEZSRFRvYjNVaUpsQUFYXzFGN1FVWC1JQ0oyR240ZjRNY1o4VlJVWnpBUlI0Q2NCaFRQSTlIbUlFRHVGQmkzS2xNTzJkU3ZkU0xyMmpockQ?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_productivity",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "ai_transformation",
-        "coding",
-        "coding_agent",
-        "org_productivity",
-        "workflow_automation"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_transformation",
-          "coding",
-          "coding_agent",
-          "org_productivity",
-          "workflow_automation"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
-      "canonical_key": "building on nemotron 3 5 parse open data fine",
-      "normalized_title": "building on nemotron 3 5 parse open data fine",
-      "normalized_link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "",
-      "source": "Hugging Face - Blog",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "category": "官方研究",
-      "region": "global",
-      "source_group": "company_research",
-      "source_type": "technical_blog",
-      "topic_tags": [
-        "ai_research",
-        "chip",
-        "company_research",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "ai_research",
-          "chip",
-          "company_research",
-          "inference",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
-      "canonical_key": "anthropic launches claude ship to review fix and approve github pull requests",
-      "normalized_title": "anthropic launches claude ship to review fix and approve github pull requests",
-      "normalized_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzZmVHNueXZlYVlWR3kySVdJTkptRkVsTDR2dmxGV3l4ejdpbjBlLVR1cTVkS1RVbXhQSEVyX3NFX0ZkYmU1Y2VTQ1lCYXlYTU5LaVZlUmxZcmVlZ3p0N0FZY2Z1RzdfY1J6Y3MxODg1eVBTN09QUnUtTHNXLU5pTl9xVkZJWXZYMk13bFd3?oc=5",
-      "title": "Anthropic Launches Claude Ship to Review, Fix and Approve GitHub Pull Requests - TechRepublic",
-      "summary": "Anthropic Launches Claude Ship to Review, Fix and Approve GitHub Pull Requests TechRepublic",
-      "source": "TechRepublic",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzZmVHNueXZlYVlWR3kySVdJTkptRkVsTDR2dmxGV3l4ejdpbjBlLVR1cTVkS1RVbXhQSEVyX3NFX0ZkYmU1Y2VTQ1lCYXlYTU5LaVZlUmxZcmVlZ3p0N0FZY2Z1RzdfY1J6Y3MxODg1eVBTN09QUnUtTHNXLU5pTl9xVkZJWXZYMk13bFd3?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic",
-          "github"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
-      "canonical_key": "sessiongraph visualize all your coding agent sessions in one interactive graph",
-      "normalized_title": "sessiongraph visualize all your coding agent sessions in one interactive graph",
-      "normalized_link": "https://sessiongraph.ai",
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://sessiongraph.ai/",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "agent",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "coding_agent"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
-      "canonical_key": "prospero bloat free native ai coding harness with imgui",
-      "normalized_title": "prospero bloat free native ai coding harness with imgui",
-      "normalized_link": "https://github.com/skeeto/prospero",
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://github.com/skeeto/prospero",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "coding"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "coding"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-28",
       "last_seen_date": "2026-11-28",
@@ -6378,6 +6178,188 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "canonical_key": "re architecting github s dns building a simpler more resilient stack",
+      "normalized_title": "re architecting github s dns building a simpler more resilient stack",
+      "normalized_link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed…",
+      "source": "The GitHub Blog",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "coding_agent",
+        "company_research",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "github"
+        ],
+        "products": [],
+        "actions": [
+          "expand",
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "coding_agent",
+          "company_research",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "canonical_key": "ai productivity gap may widen in 2027 as workflow redesign separates leaders report",
+      "normalized_title": "ai productivity gap may widen in 2027 as workflow redesign separates leaders report",
+      "normalized_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUh2OEFENkNDUjZuY0RGMzVMWHFmYTkzTmxNaTh3dDVwYnNJaVBzNEtHU0NpSFJjeUNKWkJFX1RVdDVyZ0t4aGpiVW5DSGR0YkN0eHBtV2VHQUFfZjM1VkdSZUNKY3pjcC1tT0JoQmIwdERwaC03TE15YXowTklzczNsRy02VjNVUTE4NVVIdUlfajZDTlJOWWdXSE1VTDdEeFFfdGFvVXhlcWF6bGVDVXRHLVVpM1ZnRkpMSnpZLVoySzR1akE?oc=5",
+      "title": "AI Productivity Gap May Widen In 2027 As Workflow Redesign Separates Leaders: Report - BW Businessworld",
+      "summary": "AI Productivity Gap May Widen In 2027 As Workflow Redesign Separates Leaders: Report BW Businessworld",
+      "source": "BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUh2OEFENkNDUjZuY0RGMzVMWHFmYTkzTmxNaTh3dDVwYnNJaVBzNEtHU0NpSFJjeUNKWkJFX1RVdDVyZ0t4aGpiVW5DSGR0YkN0eHBtV2VHQUFfZjM1VkdSZUNKY3pjcC1tT0JoQmIwdERwaC03TE15YXowTklzczNsRy02VjNVUTE4NVVIdUlfajZDTlJOWWdXSE1VTDdEeFFfdGFvVXhlcWF6bGVDVXRHLVVpM1ZnRkpMSnpZLVoySzR1akE?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "org_productivity"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "org_productivity"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "canonical_key": "华为云与特来电联合推动ai智慧能源网络加速落地",
+      "normalized_title": "华为云与特来电联合推动ai智慧能源网络加速落地",
+      "normalized_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qYldFWjJlcG4ya2pJMlh6clQ4aHZ6MkM0WnpIdVY4UDEzSUlHSWU4MERtdjNWWUw2QXJINTBqSnZBVWJ3YklNSjBzamkwWlM4WjlUMHZIa1RmVVl5WHpRSlNyNEVfZGhVbEVYTVNDSQ?oc=5",
+      "title": "华为云与特来电联合推动AI智慧能源网络加速落地 - 证券日报",
+      "summary": "华为云与特来电联合推动AI智慧能源网络加速落地 证券日报",
+      "source": "证券日报",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qYldFWjJlcG4ya2pJMlh6clQ4aHZ6MkM0WnpIdVY4UDEzSUlHSWU4MERtdjNWWUw2QXJINTBqSnZBVWJ3YklNSjBzamkwWlM4WjlUMHZIa1RmVVl5WHpRSlNyNEVfZGhVbEVYTVNDSQ?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "cloud",
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [
+          "huawei"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "cloud",
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "canonical_key": "建议连夜卸载claude 这才叫ai 安全",
+      "normalized_title": "建议连夜卸载claude 这才叫ai 安全",
+      "normalized_link": "https://www.huxiu.com/article/4917894.html?f=rss",
+      "title": "建议连夜卸载Claude，这才叫AI 安全",
+      "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《建议连夜卸载 Claude，这才叫 AI 安全》 Anthropic，你是不是对AI安全有什么误解？ 天天教育别人如何负责任地使用AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来嘲讽。今天早上，OpenAI核心产品负责人Tibo Sottiaux在宣布重置Codex使用额度时，还特意痛打落水狗。 「我们本来考虑发布一些间谍软件，不过最后还是决定按原计划来，给大家重置一次额度。用得开心。」 而让OpenAI逮着机会嘲讽的…",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4917894.html?f=rss",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "codex",
+        "coding",
+        "coding_agent",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic",
+          "openai"
+        ],
+        "products": [
+          "codex"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "codex",
+          "coding",
+          "coding_agent",
+          "research",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "canonical_key": "claymation with three js",
+      "normalized_title": "claymation with three js",
+      "normalized_link": "https://github.com/fournarin/claymation",
+      "title": "Claymation with Three.js",
+      "summary": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation",
+      "source": "Hacker News",
+      "link": "https://github.com/fournarin/claymation",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "global",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "coding_agent"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
