@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-29T11:42:27.311601+08:00",
+  "generated_at": "2026-12-29T12:12:17.218527+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
@@ -32,13 +32,13 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 176,
-    "history_size_after": 175,
+    "history_size_before": 175,
+    "history_size_after": 176,
     "history_duplicate_count": 21
   },
-  "raw_item_count": 5207,
-  "deduped_item_count": 3920,
-  "filtered_item_count": 287,
+  "raw_item_count": 5206,
+  "deduped_item_count": 3911,
+  "filtered_item_count": 281,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -140,13 +140,13 @@
       "selection_reason": "power_electronics_boost"
     },
     {
-      "title": "建议连夜卸载Claude，这才叫AI 安全",
-      "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《建议连夜卸载 Claude，这才叫 AI 安全》 Anthropic，你是不是对AI安全有什么误解？ 天天教育别人如何负责任地使用AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来嘲讽。今天早上，OpenAI核心产品负责人Tibo Sottiaux在宣布重置Codex使用额度时，还特意痛打落水狗。 「我们本来考虑发布一些间谍软件，不过最后还是决定按原计划来，给大家重置一次额度。用得开心。」 而让OpenAI逮着机会嘲讽的，是一个名为Umber Finch的加密模块。就在几天前，国内开发者@WildVariable01发现，它一直藏在Claude Desktop的安装包里，能够检查大量用户设备信息。 从电脑的CPU、显卡、主板，到网络代理、系统安全软件，甚至用户五秒钟内在Claude主窗口敲了几次键盘、操作了几次鼠标，都在检测范围之内。 好家伙，花钱买个AI会员，怎么连自己的电脑都要接受Anthropic的检查了？ Claude到底在我的电脑里查了什么？ 事情最早源于几个被封禁的Claude账号。 LiteLoaderCC项目的开发者@WildVariable01在多个Claude账号遭到封禁后，开始研究Windows版Claude Desktop的代码及网络流量。 圣诞节当天，开发者发现，客户端里面藏着一个经过AES-256-GCM加密的文件，名叫Umber Finch。 一旦符合条件的账号触发检测，Anthropic服务器便会下发密钥和检测指令，客户端随即解密、执行程序，并提交报告。 此外，开发者甚至没有找到面向个人用户的关闭选项。 上下滑动查看更多内容 开发者@WildVariable01随后在X…",
+      "title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
+      "summary": "本文来自微信公众号： 夕小瑶科技说 ，作者：阿雅 为了抓倒卖账号的人，Anthropic到底有多拼？ 竟然在大家使用的Claude桌面端里，偷偷塞了一个加密程序，专门用来监控我们的电脑。 监控的内容也是事无巨细啊，包括电脑上装了什么杀毒软件、有没有使用代理、硬盘有没有加密，甚至连在Claude窗口里5秒钟敲了几次键盘、动了几次鼠标，它都能统计。 事情曝光后，Anthropic的工程师赶紧出来解释，说这是为了打击批量养号和倒卖账号的行为，没有读取用户的聊天内容，目前已经停止了这项测试。 虽然官方目前已经删除了加密程序，但网友们并不买账，直接指出： 未经用户同意收集设备数据，符合间谍软件（Spyware）的一种常见定义。 咱也是没想到，有一天，天天把AI安全挂在嘴边的Anthropic，竟然会因为涉嫌在用户电脑里安装间谍软件，遭到这么多人的质疑。 那么，Claude到底背着我们查了多少东西？ ◈开发者拆开Claude，发现一个隐藏的加密程序 最近，有个开发者团队LiteLoaderCC在GitHub上发布了一个有趣的调查项目，叫《他们到底在看你什么？》。 他们分别拆解了Claude桌面端、Claude Code命令行工具和安卓版Claude，想看看我们平时使用这些产品的时候，都往Anthropic那边发送了什么信息。 这一查，还真让他们发现了不少东西。 在Claude桌面端的安装目录里，有一个名叫umber-finch.bin的加密文件，随着Claude的安装包一起装进了用户的电脑。 当符合测试条件的用户登录Claude后，Anthropic就可以远程下发一把密钥和一份检查清单，解开这个程序，对用户的电脑进行检查，再将检查结果传回去。 整个结果大概是这样的： 用户登录Claude。 大约30秒后，符合测试条件的客户端向Anthropic服务器发起请求。 服务器下发临时密钥和需…",
       "summary_source": "rss_description",
       "summary_quality": "medium",
-      "published_at": "2026-12-29T09:53:28+08:00",
+      "published_at": "2026-12-29T10:55:59+08:00",
       "source": "虎嗅",
-      "link": "https://www.huxiu.com/article/4917894.html?f=rss",
+      "link": "https://www.huxiu.com/article/4917932.html?f=rss",
       "language": "zh",
       "region": "china",
       "source_group": "china",
@@ -155,17 +155,14 @@
       "is_official_source": false,
       "tags": [],
       "topic_tags": [
-        "agent",
-        "codex",
-        "coding",
         "coding_agent",
         "security"
       ],
       "category": "AI编程工具",
-      "dedupe_key": "建议连夜卸载claude 这才叫ai 安全",
-      "canonical_key": "建议连夜卸载claude 这才叫ai 安全",
-      "normalized_link": "https://www.huxiu.com/article/4917894.html?f=rss",
-      "score": 61,
+      "dedupe_key": "claude 被曝安装间谍程序 你的电脑被扒光了",
+      "canonical_key": "claude 被曝安装间谍程序 你的电脑被扒光了",
+      "normalized_link": "https://www.huxiu.com/article/4917932.html?f=rss",
+      "score": 39,
       "selection_reason": "china_quota"
     },
     {
@@ -196,14 +193,14 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 1287,
+    "duplicate": 1295,
     "history_duplicate": 21,
-    "weak_relevance": 194,
+    "weak_relevance": 195,
     "same_source_limit": 0,
     "china_limit": 7,
     "auto_china_limit": 0,
-    "old_news": 3439,
-    "same_entity_limit": 112,
+    "old_news": 3435,
+    "same_entity_limit": 105,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,

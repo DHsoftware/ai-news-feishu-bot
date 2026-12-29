@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:42:27.311601+08:00",
+  "updated_at": "2026-12-29T12:12:17.218527+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6215,7 +6215,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-28",
@@ -6252,7 +6252,7 @@
           "org_productivity"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-28",
@@ -6287,7 +6287,7 @@
           "power_electronics"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-28",
@@ -6357,6 +6357,42 @@
         "topics": [
           "agent",
           "coding_agent"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "canonical_key": "claude 被曝安装间谍程序 你的电脑被扒光了",
+      "normalized_title": "claude 被曝安装间谍程序 你的电脑被扒光了",
+      "normalized_link": "https://www.huxiu.com/article/4917932.html?f=rss",
+      "title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
+      "summary": "本文来自微信公众号： 夕小瑶科技说 ，作者：阿雅 为了抓倒卖账号的人，Anthropic到底有多拼？ 竟然在大家使用的Claude桌面端里，偷偷塞了一个加密程序，专门用来监控我们的电脑。 监控的内容也是事无巨细啊，包括电脑上装了什么杀毒软件、有没有使用代理、硬盘有没有加密，甚至连在Claude窗口里5秒钟敲了几次键盘、动了几次鼠标，它都能统计。 事情曝光后，Anthropic的工程师赶紧出来解释，说这是为了打击批量养号和倒卖账号的行为，没有读取用户的聊天内容，目前已经停止了这项测试。 虽然官方目前已经删除了加密程序，但网友们并不买账，直接指出： 未经用户同意收集设备数据，符合间谍软件（Spy…",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4917932.html?f=rss",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "coding_agent",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic",
+          "github"
+        ],
+        "products": [
+          "claude_code"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "coding_agent",
+          "security"
         ]
       },
       "seen_count": 1
