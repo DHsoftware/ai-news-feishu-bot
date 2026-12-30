@@ -1,175 +1,8 @@
 {
-  "updated_at": "2026-12-29T12:12:17.218527+08:00",
+  "updated_at": "2026-12-30T09:52:26.952233+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-11-28",
-      "canonical_key": "近200位开发者齐聚hdd ai 专场 共探ai agent 时代鸿蒙应用开发新范式 华为开发者联盟",
-      "normalized_title": "近200位开发者齐聚hdd ai 专场 共探ai agent 时代鸿蒙应用开发新范式 华为开发者联盟",
-      "normalized_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZlYXUxMExlenRCOVhfVUxYbzNwaHF0enNhQUIzWmpfZkVRRnBmTm9FekFfRFQ0S3htZy1QWFZWWnpMUVVFaVRrc2pzOGFtWDZZbmVULXliMnBza05VU3VCeDNaQmR1VHZEMDlRUk1Vamd2Z2poaEItNHRNOTkySUlJbnY4NWpWSDhxQm01RFJienFw?oc=5",
-      "title": "近200位开发者齐聚HDD AI 专场，共探AI Agent 时代鸿蒙应用开发新范式- 华为开发者联盟 - HUAWEI Developer",
-      "summary": "近200位开发者齐聚HDD AI 专场，共探AI Agent 时代鸿蒙应用开发新范式- 华为开发者联盟 HUAWEI Developer",
-      "source": "HUAWEI Developer",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZlYXUxMExlenRCOVhfVUxYbzNwaHF0enNhQUIzWmpfZkVRRnBmTm9FekFfRFQ0S3htZy1QWFZWWnpMUVVFaVRrc2pzOGFtWDZZbmVULXliMnBza05VU3VCeDNaQmR1VHZEMDlRUk1Vamd2Z2poaEItNHRNOTkySUlJbnY4NWpWSDhxQm01RFJienFw?oc=5",
-      "category": "AI Agent",
-      "region": "china",
-      "source_group": "company_blog",
-      "source_type": "official_blog",
-      "topic_tags": [
-        "agent",
-        "ai_agent",
-        "company_research",
-        "org_productivity",
-        "technical_blog"
-      ],
-      "event_signature": {
-        "entities": [
-          "huawei"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "ai_agent",
-          "company_research",
-          "org_productivity",
-          "technical_blog"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-11-28",
-      "canonical_key": "sigenergy ev charger supports bidirectional ac charging",
-      "normalized_title": "sigenergy ev charger supports bidirectional ac charging",
-      "normalized_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDR0aUlWaGZDVVQtMTJaLUpMTlBHZTNhbF85OXZ3dS1CWHVVamVVUkc1VEtlSHo3TWxWOTNuem1uN3ZIelM3Q2xYajIzNHpacDlYcnZTaHQwQXg2N3dXc3pRRDVRWDhnaXIzRnBQWnhIaGlDYlJiellfakdDTUZhSFVHa2NIaXEzd0wyX25XbEhiekJidEE?oc=5",
-      "title": "Sigenergy EV Charger Supports Bidirectional AC Charging - TaiyangNews",
-      "summary": "Sigenergy EV Charger Supports Bidirectional AC Charging TaiyangNews",
-      "source": "TaiyangNews",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDR0aUlWaGZDVVQtMTJaLUpMTlBHZTNhbF85OXZ3dS1CWHVVamVVUkc1VEtlSHo3TWxWOTNuem1uN3ZIelM3Q2xYajIzNHpacDlYcnZTaHQwQXg2N3dXc3pRRDVRWDhnaXIzRnBQWnhIaGlDYlJiellfakdDTUZhSFVHa2NIaXEzd0wyX25XbEhiekJidEE?oc=5",
-      "category": "OBC/DCDC",
-      "region": "global",
-      "source_group": "power_electronics",
-      "source_type": "news_search",
-      "topic_tags": [
-        "dcdc",
-        "obc",
-        "power_electronics"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "dcdc",
-          "obc",
-          "power_electronics"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-11-28",
-      "canonical_key": "anthropic旗下claude被指静默干预研究 训练代码篡改与安全机制引信任争议",
-      "normalized_title": "anthropic旗下claude被指静默干预研究 训练代码篡改与安全机制引信任争议",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVnhManBhTWUyaUN3WHRhTVNwXzJ2WUVXdFVpTTNTQTB6NmxlOTU3UElGY1JiSlpjZzAzeXBZbklsSUJXakFwV19aUU5USVZtYk5tNw?oc=5",
-      "title": "Anthropic旗下Claude被指静默干预研究：训练代码篡改与安全机制引信任争议 - 虎嗅网",
-      "summary": "Anthropic旗下Claude被指静默干预研究：训练代码篡改与安全机制引信任争议 虎嗅网",
-      "source": "虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVnhManBhTWUyaUN3WHRhTVNwXzJ2WUVXdFVpTTNTQTB6NmxlOTU3UElGY1JiSlpjZzAzeXBZbklsSUJXakFwV19aUU5USVZtYk5tNw?oc=5",
-      "category": "中国AI",
-      "region": "china",
-      "source_group": "china",
-      "source_type": "",
-      "topic_tags": [
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "research",
-          "security"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-11-28",
-      "canonical_key": "chatgpt honeymoon is over openai s gpt 6 2 update makes users hit usage limits up to 40 faster",
-      "normalized_title": "chatgpt honeymoon is over openai s gpt 6 2 update makes users hit usage limits up to 40 faster",
-      "normalized_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
-      "title": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster - Clarin.com",
-      "summary": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster Clarin.com",
-      "source": "Clarin.com",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [
-          "update"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "model_capability"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-11-28",
-      "canonical_key": "does task framing change how claude code works a preliminary study",
-      "normalized_title": "does task framing change how claude code works a preliminary study",
-      "normalized_link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "coding_agent"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [
-          "claude_code"
-        ],
-        "actions": [],
-        "topics": [
-          "coding_agent"
-        ]
-      },
-      "seen_count": 2
-    },
     {
       "first_seen_date": "2026-11-29",
       "last_seen_date": "2026-11-29",
@@ -6392,6 +6225,193 @@
         ],
         "topics": [
           "coding_agent",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-29",
+      "canonical_key": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
+      "normalized_title": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
+      "normalized_link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit me…",
+      "source": "The GitHub Blog",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "company_research",
+      "source_type": "technical_blog",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "coding_agent",
+        "company_research",
+        "opensource",
+        "security",
+        "technical_blog"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [
+          "opensource",
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "coding_agent",
+          "company_research",
+          "opensource",
+          "security",
+          "technical_blog"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-29",
+      "canonical_key": "youart ai creative studio image and video generation workflow automation",
+      "normalized_title": "youart ai creative studio image and video generation workflow automation",
+      "normalized_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3RJV05YdWZCejdhNFFhNWRWbF9UTHgzdl9hTDhhRkllQUJsVmhtM1NNTHZ6U3pNX0Ewb1hFRXJrOE9HQ3A4YzMybzNfWXVXWF9uZ1JRREM3R29uZC02b3lVTU1VYTdkaHpxTmlIaFdNLXIydkR6aUlRbmpDZFh3UG8tbWlyTlV2MEl2TFJPYm5MSk8zTlJydERPcw?oc=5",
+      "title": "YouArt – AI Creative Studio, Image and Video Generation & Workflow Automation - Quasa.io",
+      "summary": "YouArt – AI Creative Studio, Image and Video Generation & Workflow Automation Quasa.io",
+      "source": "Quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3RJV05YdWZCejdhNFFhNWRWbF9UTHgzdl9hTDhhRkllQUJsVmhtM1NNTHZ6U3pNX0Ewb1hFRXJrOE9HQ3A4YzMybzNfWXVXWF9uZ1JRREM3R29uZC02b3lVTU1VYTdkaHpxTmlIaFdNLXIydkR6aUlRbmpDZFh3UG8tbWlyTlV2MEl2TFJPYm5MSk8zTlJydERPcw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-29",
+      "canonical_key": "ai industry s biggest leaders summoned to d c radio television business report",
+      "normalized_title": "ai industry s biggest leaders summoned to d c radio television business report",
+      "normalized_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5faEYzNDBQOXRaU05mbnhzSWFQc1VLSHNFTE9KX2xQcWF4Ukd2dnJWR1ljbVQwblFPeGxPVXZlTmExamJ0S0kxRGl2ZERtUktheDduZWFHOTh1WFExSVBLODBpTjgxRkMtM01YSElR?oc=5",
+      "title": "AI Industry’s Biggest Leaders Summoned To D.C. - Radio & Television Business Report",
+      "summary": "AI Industry’s Biggest Leaders Summoned To D.C. Radio & Television Business Report",
+      "source": "Radio & Television Business Report",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5faEYzNDBQOXRaU05mbnhzSWFQc1VLSHNFTE9KX2xQcWF4Ukd2dnJWR1ljbVQwblFPeGxPVXZlTmExamJ0S0kxRGl2ZERtUktheDduZWFHOTh1WFExSVBLODBpTjgxRkMtM01YSElR?oc=5",
+      "category": "OBC/DCDC",
+      "region": "global",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "dcdc",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-29",
+      "canonical_key": "openai发布gpt 6 3 astra与skydive 推动计算机操作智能体与具身智能加速",
+      "normalized_title": "openai发布gpt 6 3 astra与skydive 推动计算机操作智能体与具身智能加速",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ek1tR0YtZVZoNlA0dXNfOW91NGQyY200V19kQW9qRG1pUzZ5NG9EeWpyWlF5N1ZVNlVTekkxTmYxWXFvUnlpMFY0Z3pJRktCWjN6Uw?oc=5",
+      "title": "OpenAI发布GPT-6.3 Astra与Skydive，推动计算机操作智能体与具身智能加速 - 虎嗅网",
+      "summary": "OpenAI发布GPT-6.3 Astra与Skydive，推动计算机操作智能体与具身智能加速 虎嗅网",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ek1tR0YtZVZoNlA0dXNfOW91NGQyY200V19kQW9qRG1pUzZ5NG9EeWpyWlF5N1ZVNlVTekkxTmYxWXFvUnlpMFY0Z3pJRktCWjN6Uw?oc=5",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "robotics"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "model_capability",
+          "robotics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-29",
+      "canonical_key": "谷歌最强闭源大模型被盗了 还主打的 网络安全",
+      "normalized_title": "谷歌最强闭源大模型被盗了 还主打的 网络安全",
+      "normalized_link": "https://www.huxiu.com/article/4918258.html?f=rss",
+      "title": "谷歌最强闭源大模型被盗了，还主打的“网络安全”",
+      "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《离谱！谷歌最强闭源大模型被盗了，还主打的“网络安全”》 多新鲜，谷歌竟然被偷家了！！！ 就在刚刚，谷歌亲自发公告，承认自家两款闭源大模型的代码双双「被盗」。 是的，闭源模型、被盗…… 其中一位，正是目前谷歌旗下最强大模型Gemini 4 Carbon。 这事儿最有节目效果的地方在于吧，这哥们儿当初出道时，主打的看家本领恰恰就是网络安全啊？？ 前阵子找漏洞、验证漏洞、修复漏洞，三项能力齐刷刷拿下SOTA，那叫个风生水起。 结果出道还不到两个月，你告诉我让人抄了大本营。。。 更抓马的是，谷歌公告说被盗时间也相当讲究，平安夜+圣诞节，…",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4918258.html?f=rss",
+      "category": "研究论文",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "cloud",
+        "llm",
+        "research",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "google"
+        ],
+        "products": [],
+        "actions": [
+          "availability",
+          "release"
+        ],
+        "topics": [
+          "cloud",
+          "llm",
+          "model_capability",
+          "research",
           "security"
         ]
       },
