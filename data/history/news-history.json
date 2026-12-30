@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:52:26.952233+08:00",
+  "updated_at": "2026-12-30T10:39:36.592040+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6272,7 +6272,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-29",
@@ -6309,7 +6309,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-29",
@@ -6340,7 +6340,7 @@
           "power_electronics"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-29",
@@ -6376,7 +6376,7 @@
           "robotics"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-29",
@@ -6412,6 +6412,35 @@
           "llm",
           "model_capability",
           "research",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-29",
+      "canonical_key": "anthropic claude desktop 被曝内置加密检测模块 引发ai安全与用户权限争议",
+      "normalized_title": "anthropic claude desktop 被曝内置加密检测模块 引发ai安全与用户权限争议",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56cVhBRVkxRlZ4T0dZNlpwejhzMTAyTDlQbXl6WHRiMkEtNElaakZ4dmpWeWJIdkc1MkEwYVg3V2JYZmJmalNGOWpjLWk0LWZfcms2Sg?oc=5",
+      "title": "Anthropic Claude Desktop 被曝内置加密检测模块，引发AI安全与用户权限争议 - 虎嗅网",
+      "summary": "Anthropic Claude Desktop 被曝内置加密检测模块，引发AI安全与用户权限争议 虎嗅网",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56cVhBRVkxRlZ4T0dZNlpwejhzMTAyTDlQbXl6WHRiMkEtNElaakZ4dmpWeWJIdkc1MkEwYVg3V2JYZmJmalNGOWpjLWk0LWZfcms2Sg?oc=5",
+      "category": "中国AI",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
           "security"
         ]
       },

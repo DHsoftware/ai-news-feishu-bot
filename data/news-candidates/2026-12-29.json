@@ -1,15 +1,15 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-30T09:52:26.952233+08:00",
+  "generated_at": "2026-12-30T10:39:36.592040+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 230,
-    "success_count": 225,
-    "failed_count": 5,
+    "success_count": 228,
+    "failed_count": 2,
     "global_source_count": 16,
     "global_success_count": 15,
     "china_source_count": 34,
-    "china_success_count": 210
+    "china_success_count": 213
   },
   "selection_config": {
     "news_region_mode": "balanced",
@@ -33,12 +33,12 @@
     "retention_days": 30,
     "similarity_threshold": 0.82,
     "history_size_before": 176,
-    "history_size_after": 176,
-    "history_duplicate_count": 22
+    "history_size_after": 177,
+    "history_duplicate_count": 25
   },
-  "raw_item_count": 5105,
-  "deduped_item_count": 3846,
-  "filtered_item_count": 327,
+  "raw_item_count": 5180,
+  "deduped_item_count": 3899,
+  "filtered_item_count": 326,
   "curated_item_count": 5,
   "curated_items": [
     {
@@ -169,13 +169,13 @@
       "selection_reason": "china_quota"
     },
     {
-      "title": "谷歌最强闭源大模型被盗了，还主打的“网络安全”",
-      "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《离谱！谷歌最强闭源大模型被盗了，还主打的“网络安全”》 多新鲜，谷歌竟然被偷家了！！！ 就在刚刚，谷歌亲自发公告，承认自家两款闭源大模型的代码双双「被盗」。 是的，闭源模型、被盗…… 其中一位，正是目前谷歌旗下最强大模型Gemini 4 Carbon。 这事儿最有节目效果的地方在于吧，这哥们儿当初出道时，主打的看家本领恰恰就是网络安全啊？？ 前阵子找漏洞、验证漏洞、修复漏洞，三项能力齐刷刷拿下SOTA，那叫个风生水起。 结果出道还不到两个月，你告诉我让人抄了大本营。。。 更抓马的是，谷歌公告说被盗时间也相当讲究，平安夜+圣诞节，连着两天，属实是惊吓大礼包了。 这下连各方都惊动了，谷歌母公司Alphabet也已向SEC申报重大网络安全事件，直接一个大报警状态。 但整份公告看下来，谷歌唯独没交代一件最云山雾罩的核心—— 大模型最值钱的那部分：模型权重。 到底丢没丢？ 发布不到两个月，两款Gemini 4遭殃 咱先来看看，这次谷歌究竟报案的宝贝是什么？ 两款遭殃的模型，分别是Gemini 4 Carbon（碳）和Gemini 4 Hydrogen（氢），距离正式大范围开放都还不到两个月。 尤其是Carbon，颇有一种黑色幽默的意味。。。 今年10月谷歌首次公布这款模型时，重点炫耀的能力恰恰就是「网络安全」。 在Artificial Analysis Intelligence Index v5.0智能指数榜单上，Carbon拿下了59分，超过同期的Claude Opus 5.5和GPT-6 Astra。 而在专门考察AI发现真实软件漏洞能力的SEC-bench Pro测试中，Carbon更是拿下了88.2%的成绩。 谷歌Chrome团队也曾透露，在生成高质量安全补丁这件事上，Carbon的表现超过了另一家头部AI实验…",
+      "title": "Anthropic Claude Desktop 被曝内置加密检测模块，引发AI安全与用户权限争议 - 虎嗅网",
+      "summary": "Anthropic Claude Desktop 被曝内置加密检测模块，引发AI安全与用户权限争议 虎嗅网",
       "summary_source": "rss_description",
-      "summary_quality": "medium",
-      "published_at": "2026-12-30T08:46:34+08:00",
-      "source": "虎嗅",
-      "link": "https://www.huxiu.com/article/4918258.html?f=rss",
+      "summary_quality": "low",
+      "published_at": "2026-12-29T09:53:28+08:00",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56cVhBRVkxRlZ4T0dZNlpwejhzMTAyTDlQbXl6WHRiMkEtNElaakZ4dmpWeWJIdkc1MkEwYVg3V2JYZmJmalNGOWpjLWk0LWZfcms2Sg?oc=5",
       "language": "zh",
       "region": "china",
       "source_group": "china",
@@ -184,28 +184,25 @@
       "is_official_source": false,
       "tags": [],
       "topic_tags": [
-        "cloud",
-        "llm",
-        "research",
         "security"
       ],
-      "category": "研究论文",
-      "dedupe_key": "谷歌最强闭源大模型被盗了 还主打的 网络安全",
-      "canonical_key": "谷歌最强闭源大模型被盗了 还主打的 网络安全",
-      "normalized_link": "https://www.huxiu.com/article/4918258.html?f=rss",
-      "score": 32,
+      "category": "中国AI",
+      "dedupe_key": "anthropic claude desktop 被曝内置加密检测模块 引发ai安全与用户权限争议",
+      "canonical_key": "anthropic claude desktop 被曝内置加密检测模块 引发ai安全与用户权限争议",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56cVhBRVkxRlZ4T0dZNlpwejhzMTAyTDlQbXl6WHRiMkEtNElaakZ4dmpWeWJIdkc1MkEwYVg3V2JYZmJmalNGOWpjLWk0LWZfcms2Sg?oc=5",
+      "score": 14,
       "selection_reason": "china_quota"
     }
   ],
   "rejected_stats": {
-    "duplicate": 1259,
-    "history_duplicate": 22,
-    "weak_relevance": 203,
+    "duplicate": 1281,
+    "history_duplicate": 25,
+    "weak_relevance": 188,
     "same_source_limit": 0,
     "china_limit": 0,
     "auto_china_limit": 0,
-    "old_news": 3316,
-    "same_entity_limit": 71,
+    "old_news": 3385,
+    "same_entity_limit": 104,
     "similar_selected": 0,
     "company_research_limit": 0,
     "auto_driving_limit": 0,
