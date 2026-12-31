@@ -1,339 +1,8 @@
 {
-  "updated_at": "2026-12-30T10:39:36.592040+08:00",
+  "updated_at": "2026-12-31T09:42:58.663371+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "ai编码进入开源社区 debian投票背后的责任契约与代码审查",
-      "normalized_title": "ai编码进入开源社区 debian投票背后的责任契约与代码审查",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVdYTVpfQ21QLUV0X3hVelJLNHNQZ0dtb2R1MFNWTkthWnJFVkQ2bm53WkN0SmFGTlFfcHpNSUo3Z2pmWjlxUzBzWDRmM05lUUJvMXRwS0hJM1hCRmVz?oc=5",
-      "title": "AI编码进入开源社区：Debian投票背后的责任契约与代码审查 - CSDN",
-      "summary": "AI编码进入开源社区：Debian投票背后的责任契约与代码审查 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVdYTVpfQ21QLUV0X3hVelJLNHNQZ0dtb2R1MFNWTkthWnJFVkQ2bm53WkN0SmFGTlFfcHpNSUo3Z2pmWjlxUzBzWDRmM05lUUJvMXRwS0hJM1hCRmVz?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_code_review",
-        "coding",
-        "coding_agent",
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_code_review",
-          "coding",
-          "coding_agent",
-          "opensource"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "sofigate bets on end to end ai transformation with new nordic unit",
-      "normalized_title": "sofigate bets on end to end ai transformation with new nordic unit",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVQ3dndJcGJwbGp3OGZRZFhzVWhrNWdYQUFPUGR2T1RReC0wc092NGhRSGpDaDMxdHFaTm1lWWFLbU1IdGVxLTR2ZkQ1dFJoNDhNbmNBLTBsYy1CbzhENXlqaDN5RHpoU3hYZWcyQUU5dnpfMGlFb0FsRmUwd0U1MEtVcURqLWxVQTRaVWVRdFFxaURHei1FOTVKWjZCbW5vbU1v?oc=5",
-      "title": "Sofigate Bets on End-to-End AI Transformation With New Nordic Unit - The Futurum Group",
-      "summary": "Sofigate Bets on End-to-End AI Transformation With New Nordic Unit The Futurum Group",
-      "source": "The Futurum Group",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVQ3dndJcGJwbGp3OGZRZFhzVWhrNWdYQUFPUGR2T1RReC0wc092NGhRSGpDaDMxdHFaTm1lWWFLbU1IdGVxLTR2ZkQ1dFJoNDhNbmNBLTBsYy1CbzhENXlqaDN5RHpoU3hYZWcyQUU5dnpfMGlFb0FsRmUwd0U1MEtVcURqLWxVQTRaVWVRdFFxaURHei1FOTVKWjZCbW5vbU1v?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "ai_transformation",
-        "coding",
-        "coding_agent",
-        "org_productivity"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "ai_transformation",
-          "coding",
-          "coding_agent",
-          "org_productivity"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "openai与思科推出工具让ai智能体安全阻断漏洞利用",
-      "normalized_title": "openai与思科推出工具让ai智能体安全阻断漏洞利用",
-      "normalized_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ER1QzN3U4cTVQblhYaUROckNQQTFpdTNtWVN5Y3UtdjllVFBSdXNtbGhZanl6MWJ6M1RXV1R6Z0hkemc0QWphTzBMbjBjUThmMFgxNGhPd1dEeGJzTGp0NGExV3I3RUtZVUtnYWY2Nmw?oc=5",
-      "title": "OpenAI与思科推出工具让AI智能体安全阻断漏洞利用 - 至顶网",
-      "summary": "OpenAI与思科推出工具让AI智能体安全阻断漏洞利用 至顶网",
-      "source": "至顶网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ER1QzN3U4cTVQblhYaUROckNQQTFpdTNtWVN5Y3UtdjllVFBSdXNtbGhZanl6MWJ6M1RXV1R6Z0hkemc0QWphTzBMbjBjUThmMFgxNGhPd1dEeGJzTGp0NGExV3I3RUtZVUtnYWY2Nmw?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "security"
-      ],
-      "event_signature": {
-        "entities": [
-          "openai"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "security"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
-      "normalized_title": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
-      "normalized_link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "summary": "The HyperX Omen 15 has a few affordable-ish offerings, in both Intel and AMD versions. | Photo: Antonio G. Di Benedetto / The Verge Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices b…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "category": "AI芯片",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 2
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "anthropic introduces claude ship to review fix and approve pull requests by policy",
-      "normalized_title": "anthropic introduces claude ship to review fix and approve pull requests by policy",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5",
-      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy - infoq.com",
-      "summary": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy infoq.com",
-      "source": "infoq.com",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5",
-      "category": "AI编程工具",
-      "region": "global",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "regulation"
-      ],
-      "event_signature": {
-        "entities": [
-          "anthropic"
-        ],
-        "products": [],
-        "actions": [
-          "release"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "policy_regulation",
-          "regulation"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "阿里开源qoder编码智能体 本地部署ai程序员与阿里云百炼接入指南",
-      "normalized_title": "阿里开源qoder编码智能体 本地部署ai程序员与阿里云百炼接入指南",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RURuQ2QxLW5IWlNUVXZzbnp2WkZHeFd1Q1pSXzBwckFWTFMxTUlsTS1rMFRzYU54U1BUcE1UMExYWFBNd0I1Rll3R2RBSVVqTEhaZ1RwUFUzRkFEQkVibA?oc=5",
-      "title": "阿里开源Qoder编码智能体：本地部署AI程序员与阿里云百炼接入指南 - CSDN",
-      "summary": "阿里开源Qoder编码智能体：本地部署AI程序员与阿里云百炼接入指南 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RURuQ2QxLW5IWlNUVXZzbnp2WkZHeFd1Q1pSXzBwckFWTFMxTUlsTS1rMFRzYU54U1BUcE1UMExYWFBNd0I1Rll3R2RBSVVqTEhaZ1RwUFUzRkFEQkVibA?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "cloud",
-        "coding",
-        "coding_agent",
-        "opensource"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [
-          "opensource",
-          "update"
-        ],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "cloud",
-          "coding",
-          "coding_agent",
-          "opensource"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "个人开发者效率革命 ai编程助手 自动化脚本与代码质量实战指南",
-      "normalized_title": "个人开发者效率革命 ai编程助手 自动化脚本与代码质量实战指南",
-      "normalized_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85YVpvNE9rZ3JfYlByMk5LZFlENVVWOXltNXNTZHgzTGhjdm1QXzVOeEx3ZVdlV1RhWEY2V0VvaUhhT3BZVFlwUGhfb2l0TWt4ZVdtQi1IdnB3b2liRkNvTQ?oc=5",
-      "title": "个人开发者效率革命：AI编程助手、自动化脚本与代码质量实战指南 - CSDN",
-      "summary": "个人开发者效率革命：AI编程助手、自动化脚本与代码质量实战指南 CSDN",
-      "source": "CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85YVpvNE9rZ3JfYlByMk5LZFlENVVWOXltNXNTZHgzTGhjdm1QXzVOeEx3ZVdlV1RhWEY2V0VvaUhhT3BZVFlwUGhfb2l0TWt4ZVdtQi1IdnB3b2liRkNvTQ?oc=5",
-      "category": "AI编程工具",
-      "region": "china",
-      "source_group": "ai_agent",
-      "source_type": "news_search",
-      "topic_tags": [
-        "agent",
-        "agentic_ai",
-        "ai_agent",
-        "coding",
-        "coding_agent",
-        "developer_productivity"
-      ],
-      "event_signature": {
-        "entities": [],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "agent",
-          "agentic_ai",
-          "ai_agent",
-          "coding",
-          "coding_agent",
-          "developer_productivity"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "nvidia reportedly cuts gaming gpu supply by another 20",
-      "normalized_title": "nvidia reportedly cuts gaming gpu supply by another 20",
-      "normalized_link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "summary": "Comments",
-      "source": "Hacker News",
-      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "category": "AI芯片",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "chip"
-      ],
-      "event_signature": {
-        "entities": [
-          "nvidia"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "chip"
-        ]
-      },
-      "seen_count": 1
-    },
-    {
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-11-29",
-      "canonical_key": "2026 kindle paperwhite review page turn buttons are back for a price",
-      "normalized_title": "2026 kindle paperwhite review page turn buttons are back for a price",
-      "normalized_link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "summary": "Supply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and even basic gadgets haven't been immune. That's why you can spend $385 on a Raspberry Pi, or why the cheapest Amazon Kindle in 2026 costs more than the midrange one from a few years…",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "category": "研究论文",
-      "region": "global",
-      "source_group": "global",
-      "source_type": "",
-      "topic_tags": [
-        "research"
-      ],
-      "event_signature": {
-        "entities": [
-          "amazon"
-        ],
-        "products": [],
-        "actions": [],
-        "topics": [
-          "research"
-        ]
-      },
-      "seen_count": 1
-    },
     {
       "first_seen_date": "2026-11-30",
       "last_seen_date": "2026-11-30",
@@ -6232,7 +5901,7 @@
     },
     {
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2026-12-29",
+      "last_seen_date": "2026-12-30",
       "canonical_key": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
       "normalized_title": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
       "normalized_link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
@@ -6272,7 +5941,7 @@
           "technical_blog"
         ]
       },
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "first_seen_date": "2026-12-29",
@@ -6442,6 +6111,155 @@
         "actions": [],
         "topics": [
           "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30",
+      "canonical_key": "whispercare ai top ai powered healthcare workflow automation solutio",
+      "normalized_title": "whispercare ai top ai powered healthcare workflow automation solutio",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqSDR0aGZOcmZJc2dSOVpBX2d6R29GNjBqaE1seGRDbkgyTnVjYWFFR0ZZcGgtZ0JLMDAzRW8tcDJNaXB2bFd6Mm5RZUEwZ1lhS0xqS1g3LVJOSkJPQV9aSnJ0dzBQZGla?oc=5",
+      "title": "WhisperCare AI | Top AI-Powered Healthcare Workflow Automation Solutio - Healthcare Tech Outlook",
+      "summary": "WhisperCare AI | Top AI-Powered Healthcare Workflow Automation Solutio Healthcare Tech Outlook",
+      "source": "Healthcare Tech Outlook",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqSDR0aGZOcmZJc2dSOVpBX2d6R29GNjBqaE1seGRDbkgyTnVjYWFFR0ZZcGgtZ0JLMDAzRW8tcDJNaXB2bFd6Mm5RZUEwZ1lhS0xqS1g3LVJOSkJPQV9aSnJ0dzBQZGla?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30",
+      "canonical_key": "英飞凌推5 6 kw m crps psu参考设计 打造高密度企业级ai服务器电源",
+      "normalized_title": "英飞凌推5 6 kw m crps psu参考设计 打造高密度企业级ai服务器电源",
+      "normalized_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVVDc1dXckhHV0JacXdJNkhROTdwZk8wQ3ZBTzJfTUh6Mm0xbzdwbDJxVVBySFBJbW5GU1NMUHpwc3duS1o0S3gtc0dwYUFYVFozeFdLSEhQekxMUjdXQXVDZjQwekJwdDc0bnJYR1VsbGRCbDJ5SzN0N21yNEpHUDFPZ011MUdLeXhGSnplUE40ajd5QUZVQVJTbnp4T1Nrc1V2aHd2WQ?oc=5",
+      "title": "英飞凌推5.6 kW M-CRPS PSU参考设计 打造高密度企业级AI服务器电源 - DIGITIMES",
+      "summary": "英飞凌推5.6 kW M-CRPS PSU参考设计 打造高密度企业级AI服务器电源 DIGITIMES",
+      "source": "DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVVDc1dXckhHV0JacXdJNkhROTdwZk8wQ3ZBTzJfTUh6Mm0xbzdwbDJxVVBySFBJbW5GU1NMUHpwc3duS1o0S3gtc0dwYUFYVFozeFdLSEhQekxMUjdXQXVDZjQwekJwdDc0bnJYR1VsbGRCbDJ5SzN0N21yNEpHUDFPZ011MUdLeXhGSnplUE40ajd5QUZVQVJTbnp4T1Nrc1V2aHd2WQ?oc=5",
+      "category": "OBC/DCDC",
+      "region": "china",
+      "source_group": "power_electronics",
+      "source_type": "news_search",
+      "topic_tags": [
+        "dcdc",
+        "design_guide",
+        "obc",
+        "power_electronics"
+      ],
+      "event_signature": {
+        "entities": [
+          "infineon"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "dcdc",
+          "design_guide",
+          "obc",
+          "power_electronics"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30",
+      "canonical_key": "agent 能点按钮 为什么企业还是不敢为 结果 买单",
+      "normalized_title": "agent 能点按钮 为什么企业还是不敢为 结果 买单",
+      "normalized_link": "https://www.huxiu.com/article/4918653.html?f=rss",
+      "title": "Agent 能点按钮，为什么企业还是不敢为“结果”买单？",
+      "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 一份合同被模型读完，风险点列得很清楚；审批系统里的最终意见、提交、退回、复核和责任签字，仍然要由人完成。模型完成了思考，人完成了责任。2026年被反复发布的智能体产品，多数落在这个断点上：窗口里生成得越来越好，窗口外的跨系统操作、审核、提交与结果验收，还是人在做。 需要判定的不是智能体能否回答问题，而是谁确认它做对了、谁为错误负责、谁按最终结果付费。训练阶段卖能力建设，推理阶段卖词元效率，执行阶段卖任务结果；定价对象迁移的背后，是计量单位的迁移。若企业采购从词元、席位转向任务结果，并形成可判定、可审计、可结算的合同，推理才会从独立商品降级为智能…",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4918653.html?f=rss",
+      "category": "AI Agent",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "benchmark",
+        "chip",
+        "research"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "benchmark",
+          "chip",
+          "inference",
+          "research"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30",
+      "canonical_key": "update your claude install to kill anthropic s data theft",
+      "normalized_title": "update your claude install to kill anthropic s data theft",
+      "normalized_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFvOHRPLVZmNW02WENuNUMxU21lc3JaR0R4MXdOUTc4QkJSR0ZSdmhuWEo0b1NWMUxVazJ5bXBtVUZ0M2pzdUlxTHhXX3RFd3VpTnRVVGJsd0ZuSUVmUVJZdlVfS2JnazZINGg3Y2lVLTRydENIQlhBeTdwbVI2bVl2WkxLT3ZxZXBjS3REMEhTSHJRMUJmTnpSdzJYcmFJ?oc=5",
+      "title": "Update your Claude install to kill Anthropic's data theft - AppleInsider",
+      "summary": "Update your Claude install to kill Anthropic's data theft AppleInsider",
+      "source": "AppleInsider",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFvOHRPLVZmNW02WENuNUMxU21lc3JaR0R4MXdOUTc4QkJSR0ZSdmhuWEo0b1NWMUxVazJ5bXBtVUZ0M2pzdUlxTHhXX3RFd3VpTnRVVGJsd0ZuSUVmUVJZdlVfS2JnazZINGg3Y2lVLTRydENIQlhBeTdwbVI2bVl2WkxLT3ZxZXBjS3REMEhTSHJRMUJmTnpSdzJYcmFJ?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [],
+        "actions": [
+          "update"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
         ]
       },
       "seen_count": 1

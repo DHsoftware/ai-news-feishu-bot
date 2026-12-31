@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-28T10:05:56.888246+08:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-31T09:42:58.663371+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
@@ -17,8 +17,8 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 15,
-    "history_size_after": 15,
+    "history_size_before": 14,
+    "history_size_after": 14,
     "history_duplicate_count": 15
   },
   "raw_item_count": 72,
