@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:54:43.740799+08:00",
+  "updated_at": "2027-01-01T10:41:55.637625+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -4998,7 +4998,7 @@
           "coding_agent"
         ]
       },
-      "seen_count": 5
+      "seen_count": 6
     },
     {
       "first_seen_date": "2026-12-25",
@@ -6081,7 +6081,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-31",
@@ -6117,7 +6117,7 @@
           "inference"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2026-12-31",
@@ -6144,6 +6144,47 @@
         "actions": [],
         "topics": [
           "chip"
+        ]
+      },
+      "seen_count": 2
+    },
+    {
+      "first_seen_date": "2026-12-31",
+      "last_seen_date": "2026-12-31",
+      "canonical_key": "聚焦绿源集团link生态大会 开源鸿蒙原生车载智能体落地 双智生态开启增长新局",
+      "normalized_title": "聚焦绿源集团link生态大会 开源鸿蒙原生车载智能体落地 双智生态开启增长新局",
+      "normalized_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mT19iMmZfR25TT0x2RDFXUGt0blVWRWpEMWVkTHdOTmRFWElRNFVjbC1MZjVvTVNDS0lCMDg5MHg3LUlaa2Zfbl9SajVwODNTRDBKTGltS3lUNnlGWG1hRU9GdFkyNkdZcnUyeQ?oc=5",
+      "title": "聚焦绿源集团LINK生态大会：开源鸿蒙原生车载智能体落地，双智生态开启增长新局 - 中华网",
+      "summary": "聚焦绿源集团LINK生态大会：开源鸿蒙原生车载智能体落地，双智生态开启增长新局 中华网",
+      "source": "中华网",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mT19iMmZfR25TT0x2RDFXUGt0blVWRWpEMWVkTHdOTmRFWElRNFVjbC1MZjVvTVNDS0lCMDg5MHg3LUlaa2Zfbl9SajVwODNTRDBKTGltS3lUNnlGWG1hRU9GdFkyNkdZcnUyeQ?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "automotive",
+        "coding",
+        "coding_agent",
+        "opensource"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "opensource"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "automotive",
+          "coding",
+          "coding_agent",
+          "opensource"
         ]
       },
       "seen_count": 1
