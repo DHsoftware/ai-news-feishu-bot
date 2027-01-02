@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-02T09:58:56.924498+08:00",
+  "generated_at": "2027-01-02T10:40:17.460660+08:00",
   "timezone": "Asia/Shanghai",
   "fetch_status": {
     "source_count": 22,
-    "success_count": 21,
-    "failed_count": 1
+    "success_count": 19,
+    "failed_count": 3
   },
   "selection_config": {
     "target_learning_candidate_count": 1,
@@ -17,12 +17,12 @@
     "dedupe_days": 14,
     "retention_days": 30,
     "similarity_threshold": 0.82,
-    "history_size_before": 14,
+    "history_size_before": 15,
     "history_size_after": 15,
-    "history_duplicate_count": 14
+    "history_duplicate_count": 10
   },
-  "raw_item_count": 72,
-  "deduped_item_count": 26,
+  "raw_item_count": 66,
+  "deduped_item_count": 22,
   "filtered_item_count": 1,
   "curated_item_count": 1,
   "curated_items": [
@@ -57,8 +57,8 @@
     }
   ],
   "rejected_stats": {
-    "duplicate": 46,
-    "history_duplicate": 14,
+    "duplicate": 44,
+    "history_duplicate": 10,
     "same_source_limit": 0,
     "old_resource": 11,
     "similar_selected": 0,

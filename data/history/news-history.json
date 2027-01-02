@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:58:56.924498+08:00",
+  "updated_at": "2027-01-02T10:40:17.460660+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6224,7 +6224,7 @@
           "security"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2027-01-01",
@@ -6257,7 +6257,7 @@
           "workflow_automation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2027-01-01",
@@ -6287,7 +6287,7 @@
           "predictive_maintenance"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2027-01-01",
@@ -6331,7 +6331,7 @@
           "regulation"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "first_seen_date": "2027-01-01",
@@ -6372,7 +6372,7 @@
           "coding_agent"
         ]
       },
-      "seen_count": 1
+      "seen_count": 2
     }
   ]
 }
