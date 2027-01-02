@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:41:55.637625+08:00",
+  "updated_at": "2027-01-02T09:58:56.924498+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -6185,6 +6185,191 @@
           "coding",
           "coding_agent",
           "opensource"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01",
+      "canonical_key": "proof is the way for ai security",
+      "normalized_title": "proof is the way for ai security",
+      "normalized_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSS1yYVY0VmthNzgtR1d5cHNrbFZXako0aWE5bkVHeFBvT3VaRUFKcWliMnJ0NjVQTzJVOGQ4MDFsVFB5VHFpYThJMzFUb0JxTlBSWU9ORkQ0LWpxV3lyTmxweWVtejVxZVR0MXFJbnFDbFhfRFIyVTVLdjFwbEl1dw?oc=5",
+      "title": "Proof is the Way for AI Security - AI at Meta",
+      "summary": "Proof is the Way for AI Security AI at Meta",
+      "source": "AI at Meta",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSS1yYVY0VmthNzgtR1d5cHNrbFZXako0aWE5bkVHeFBvT3VaRUFKcWliMnJ0NjVQTzJVOGQ4MDFsVFB5VHFpYThJMzFUb0JxTlBSWU9ORkQ0LWpxV3lyTmxweWVtejVxZVR0MXFJbnFDbFhfRFIyVTVLdjFwbEl1dw?oc=5",
+      "category": "AI Agent",
+      "region": "global",
+      "source_group": "official_research",
+      "source_type": "research_paper",
+      "topic_tags": [
+        "agent",
+        "ai_agent",
+        "ai_research",
+        "company_research",
+        "security"
+      ],
+      "event_signature": {
+        "entities": [
+          "meta"
+        ],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "agent",
+          "ai_agent",
+          "ai_research",
+          "company_research",
+          "security"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01",
+      "canonical_key": "ai编程提效的底层逻辑与十大落地模块 从认知负荷到工作流改造",
+      "normalized_title": "ai编程提效的底层逻辑与十大落地模块 从认知负荷到工作流改造",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UYkpQY181MGZuTWZlQmFLZFVsbTR1REM5bE5tbzVPZnN5dGp2QzluYU5wcVZoY0EyNVhIZU04UGd4bUZUeXcxcW1KRXlyYlVpamZRalN4QVoza0RXcUlr?oc=5",
+      "title": "AI编程提效的底层逻辑与十大落地模块：从认知负荷到工作流改造 - CSDN",
+      "summary": "AI编程提效的底层逻辑与十大落地模块：从认知负荷到工作流改造 CSDN",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UYkpQY181MGZuTWZlQmFLZFVsbTR1REM5bE5tbzVPZnN5dGp2QzluYU5wcVZoY0EyNVhIZU04UGd4bUZUeXcxcW1KRXlyYlVpamZRalN4QVoza0RXcUlr?oc=5",
+      "category": "AI编程工具",
+      "region": "china",
+      "source_group": "ai_productivity",
+      "source_type": "news_search",
+      "topic_tags": [
+        "ai_transformation",
+        "coding",
+        "org_productivity",
+        "workflow_automation"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [],
+        "topics": [
+          "ai_transformation",
+          "coding",
+          "org_productivity",
+          "workflow_automation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01",
+      "canonical_key": "交通运维进入结果付费时代 但合同还没完全跑通",
+      "normalized_title": "交通运维进入结果付费时代 但合同还没完全跑通",
+      "normalized_link": "https://www.huxiu.com/article/4919163.html?f=rss",
+      "title": "交通运维进入结果付费时代，但合同还没完全跑通",
+      "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 在线率、修复时长和重复故障正在进入付款条款，但数据、回款、备件与长期成本，决定这套模式能否成立。 一台信号机坏了，过去采购方先看有没有派人、换没换件；现在合同还要回答，它坏了多久、在线率是多少、同一部件重复故障几次，以及这些数字是否足以扣款。考核分对应付款比例，履约保函、质保金和财政拨付前提可能同时出现在一份文件里。这是部分采购合同中的付款安排，不代表所有项目都采用相同条款，也不意味着财政资金已经按期拨付。 先把\"结果\"这个词收窄。本文说的是设备可用率、响应与修复时效、重复故障、数据质量等可考核的运行指标与过程责任，以及由此触发的扣款、解约和付…",
+      "source": "虎嗅",
+      "link": "https://www.huxiu.com/article/4919163.html?f=rss",
+      "category": "中国AI",
+      "region": "china",
+      "source_group": "china",
+      "source_type": "",
+      "topic_tags": [
+        "predictive_maintenance"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [],
+        "actions": [
+          "availability"
+        ],
+        "topics": [
+          "incident",
+          "predictive_maintenance"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01",
+      "canonical_key": "openai codex and chatgpt desktop sent local code to servers despite privacy settings",
+      "normalized_title": "openai codex and chatgpt desktop sent local code to servers despite privacy settings",
+      "normalized_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zMFZBVEppR1BYeUdENGhaZHVoTWY5eXc2alcxWl9PeWVTaldMdE1vQUNYa0JyNzRGUEFQYmEwU3ZPUXRERVV6SzF5Mms5cF82TzdMdEpvUQ?oc=5",
+      "title": "OpenAI Codex and ChatGPT Desktop Sent Local Code to Servers Despite Privacy Settings - OECD AI Policy Observatory",
+      "summary": "OpenAI Codex and ChatGPT Desktop Sent Local Code to Servers Despite Privacy Settings OECD AI Policy Observatory",
+      "source": "OECD AI Policy Observatory",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zMFZBVEppR1BYeUdENGhaZHVoTWY5eXc2alcxWl9PeWVTaldMdE1vQUNYa0JyNzRGUEFQYmEwU3ZPUXRERVV6SzF5Mms5cF82TzdMdEpvUQ?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "codex",
+        "coding",
+        "coding_agent",
+        "regulation"
+      ],
+      "event_signature": {
+        "entities": [
+          "openai"
+        ],
+        "products": [
+          "codex"
+        ],
+        "actions": [],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "codex",
+          "coding",
+          "coding_agent",
+          "policy_regulation",
+          "regulation"
+        ]
+      },
+      "seen_count": 1
+    },
+    {
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01",
+      "canonical_key": "weeks ahead of expected anthropic ipo deepseek launches autonomous coding agent to take on claude code",
+      "normalized_title": "weeks ahead of expected anthropic ipo deepseek launches autonomous coding agent to take on claude code",
+      "normalized_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXBscHNvYmNNV2RfZTJ0ZXlEanNzeUx6bVU1RW1UOThQcjhkRVdOMVl4bHlLZ3dDaUZFc3RiWE0xWHd0Y3RDU2ZUTVprR09fZHhheGg1Vm55NnFKYjZxeXItR2s1LVZWWVM0akEtbmNvSU9fYl9PVFpXWDc0b2o0SlkyVTd6MGRwTTd4S2RZb1loNkFuNnlUS0VDaUhtenU0R2V1cmVtUWFfbWFBem9VVmllMUxrNGlOdTMxaGs4dw?oc=5",
+      "title": "Weeks Ahead Of Expected Anthropic IPO, DeepSeek Launches Autonomous Coding Agent To Take On Claude Code - Stocktwits",
+      "summary": "Weeks Ahead Of Expected Anthropic IPO, DeepSeek Launches Autonomous Coding Agent To Take On Claude Code Stocktwits",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXBscHNvYmNNV2RfZTJ0ZXlEanNzeUx6bVU1RW1UOThQcjhkRVdOMVl4bHlLZ3dDaUZFc3RiWE0xWHd0Y3RDU2ZUTVprR09fZHhheGg1Vm55NnFKYjZxeXItR2s1LVZWWVM0akEtbmNvSU9fYl9PVFpXWDc0b2o0SlkyVTd6MGRwTTd4S2RZb1loNkFuNnlUS0VDaUhtenU0R2V1cmVtUWFfbWFBem9VVmllMUxrNGlOdTMxaGs4dw?oc=5",
+      "category": "AI编程工具",
+      "region": "global",
+      "source_group": "ai_agent",
+      "source_type": "news_search",
+      "topic_tags": [
+        "agent",
+        "agentic_ai",
+        "ai_agent",
+        "coding",
+        "coding_agent"
+      ],
+      "event_signature": {
+        "entities": [
+          "anthropic"
+        ],
+        "products": [
+          "claude_code"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "agent",
+          "agentic_ai",
+          "ai_agent",
+          "coding",
+          "coding_agent"
         ]
       },
       "seen_count": 1

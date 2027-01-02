@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T09:58:56.924498+08:00",
+  "timezone": "Asia/Shanghai",
+  "fetch_status": {
+    "source_count": 22,
+    "success_count": 21,
+    "failed_count": 1
+  },
+  "selection_config": {
+    "target_learning_candidate_count": 1,
+    "max_same_source_learning": 1,
+    "max_items_for_llm": 1
+  },
+  "history_dedupe": {
+    "history_path": "data/history/learning-history.json",
+    "dedupe_days": 14,
+    "retention_days": 30,
+    "similarity_threshold": 0.82,
+    "history_size_before": 14,
+    "history_size_after": 15,
+    "history_duplicate_count": 14
+  },
+  "raw_item_count": 72,
+  "deduped_item_count": 26,
+  "filtered_item_count": 1,
+  "curated_item_count": 1,
+  "curated_items": [
+    {
+      "title": "Codex CLI Release: 0.180.0",
+      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935 , #68944 , #68947 ) Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. ( #68884 ) Codex can follow long-running MCP tasks to completion and display live progress in the TUI and codex exec . ( #68372 , #68972 ) Start a new session, resume a thread by name or ID, or open settings while a turn is running. ( #68939 ) Open file links from either chat in split view, with local documents and media opening in the…",
+      "summary_source": "rss_content_encoded",
+      "summary_quality": "high",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "source": "OpenAI Developers",
+      "link": "https://developers.openai.com/codex/changelog/#github-release-493867928",
+      "language": "en",
+      "region": "global",
+      "source_group": "official",
+      "source_type": "official_doc",
+      "source_quality": "high",
+      "is_official_source": true,
+      "tags": [
+        "cli",
+        "code_review",
+        "codex",
+        "mcp",
+        "memory",
+        "official",
+        "workflow"
+      ],
+      "concept_hint": "MCP",
+      "score": 112,
+      "canonical_key": "codex cli release 0 180 0",
+      "dedupe_key": "codex cli release 0 180 0",
+      "selection_reason": "learning_high_score"
+    }
+  ],
+  "rejected_stats": {
+    "duplicate": 46,
+    "history_duplicate": 14,
+    "same_source_limit": 0,
+    "old_resource": 11,
+    "similar_selected": 0,
+    "google_or_youtube_deprioritized": 0,
+    "low_quality_learning_source": 0
+  }
+}

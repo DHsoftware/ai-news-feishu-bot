@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:41:55.637625+08:00",
+  "updated_at": "2027-01-02T09:58:56.924498+08:00",
   "timezone": "Asia/Shanghai",
   "retention_days": 30,
   "items": [
@@ -579,6 +579,54 @@
         ]
       },
       "seen_count": 2
+    },
+    {
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01",
+      "canonical_key": "codex cli release 0 180 0",
+      "normalized_title": "codex cli release 0 180 0",
+      "normalized_link": "https://developers.openai.com/codex/changelog",
+      "title": "Codex CLI Release: 0.180.0",
+      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #6893…",
+      "source": "OpenAI Developers",
+      "link": "https://developers.openai.com/codex/changelog/#github-release-493867928",
+      "source_type": "official_doc",
+      "source_quality": "high",
+      "summary_quality": "high",
+      "concept_hint": "MCP",
+      "is_official_source": true,
+      "language": "en",
+      "region": "global",
+      "tags": [
+        "cli",
+        "code_review",
+        "codex",
+        "mcp",
+        "memory",
+        "official",
+        "workflow"
+      ],
+      "event_signature": {
+        "entities": [],
+        "products": [
+          "codex",
+          "mcp"
+        ],
+        "actions": [
+          "release"
+        ],
+        "topics": [
+          "cli",
+          "code_review",
+          "codex",
+          "mcp",
+          "memory",
+          "official",
+          "terminal",
+          "workflow"
+        ]
+      },
+      "seen_count": 1
     }
   ]
 }
